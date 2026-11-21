@@ -37,12 +37,22 @@ It does **not** have CI runs, workflow files, or PRs, so we get those from the G
 
 The dataset is gated: accept the terms on its page, then run `huggingface-cli login`.
 
+## Run the pilot (about 50 commits)
+```bash
+python scripts/00_sample_agentpack.py 17
+python scripts/01_collect_workflows.py data/raw/commits.csv
+python scripts/02_collect_ci_runs.py data/raw/commits.csv
+python scripts/03_pilot_summary.py
+```
+Scripts 01 and 02 skip commits they already did, so if one stops halfway, just run it again.
+
 ## Pipeline
 | Step | Script | Output | Status | Owner |
 |---|---|---|---|---|
 | 1 | `scripts/00_sample_agentpack.py` | `data/raw/commits.csv` | started | Gian |
 | 2 | `scripts/01_collect_workflows.py` | `data/raw/workflows/` | started | Gian |
-| 3 | Collect CI runs per commit (`/actions/runs?head_sha=`) | `data/raw/runs/` | todo | |
+| 3 | `scripts/02_collect_ci_runs.py` | `data/raw/runs/` | started | Gian |
+| 4 | `scripts/03_pilot_summary.py` (pilot table) | `data/processed/pilot.csv` | started | Gian |
 | 3b | Find the PR for each commit (`/commits/{sha}/pulls`) for task-level RQ2 | | todo | |
 | 3c | Human commits from the same repos + time window | | todo | |
 | 4 | Label runs (skipped / U1 / U2 / U3) | `data/processed/` | todo | |

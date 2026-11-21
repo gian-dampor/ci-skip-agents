@@ -18,18 +18,20 @@ BEFORE RUNNING:
   1. Accept the terms on the dataset page (it's gated).
   2. Run `huggingface-cli login` once and paste your HF token.
 
-Run:  python scripts/00_sample_agentpack.py
+Run:  python scripts/00_sample_agentpack.py          (2000 per agent)
+      python scripts/00_sample_agentpack.py 17       (pilot: ~50 commits total)
 Output: data/raw/commits.csv
 """
 
 import csv
+import sys
 import re
 from collections import Counter
 from pathlib import Path
 
 from datasets import load_dataset
 
-PER_AGENT = 2000      # commits per agent. Start small, raise it once everything works.
+PER_AGENT = int(sys.argv[1]) if len(sys.argv) > 1 else 2000  # commits per agent
 MAX_PER_REPO = 50     # stops one busy repo from filling the sample
 OUT = Path("data/raw/commits.csv")
 

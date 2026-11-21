@@ -40,7 +40,11 @@ def get(url, params=None):
         r = requests.get(url, headers=HEADERS, params=params, timeout=30)
         if r.status_code == 404:
             return None  # repo deleted, or no .github/workflows folder at this commit
-        if r.status_code in (403, 429):
+        out_of_calls = r.status_code == 429 or (
+            r.status_code == 403 and r.headers.get("X-RateLimit-Remaining") == "0")
+        if r.status_code == 403 and not out_of_calls:
+            sys.exit(f"403 Forbidden for {url}. Check GITHUB_TOKEN in your .env file.")
+        if out_of_calls:
             # out of API calls: wait until the limit resets
             reset = int(r.headers.get("X-RateLimit-Reset", time.time() + 60))
             wait = max(reset - time.time(), 5)
@@ -80,11 +84,7 @@ def main(csv_path):
         print(f"[{i}/{len(rows)}] {row['repo']} {row['sha'][:7]}: {status}")
 
 
-# TODO (next step, try it yourself first):
-# Write a function `skip_rules(yaml_text)` that uses `yaml.safe_load` and returns:
-#   has_paths_filter        -> any trigger under `on:` has `paths` or `paths-ignore`
-#   has_concurrency_cancel  -> `concurrency: ... cancel-in-progress: true`
-# Watch out: PyYAML reads the key `on:` as the boolean True, not the string "on".
+# The skip-rule check (paths filters, concurrency) lives in 03_pilot_summary.py.
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
