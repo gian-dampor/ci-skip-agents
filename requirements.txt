@@ -1,0 +1,11 @@
+requests
+datasets
+huggingface_hub
+pandas
+pyarrow
+pyyaml
+python-dotenv
+scikit-learn
+scipy
+matplotlib
+jupyter
