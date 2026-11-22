@@ -45,7 +45,17 @@ python scripts/02_classify_repos.py            # sort repos by when CI starts
 python scripts/03_collect_ci_runs.py           # CI runs, only for useful repos
 python scripts/04_summary.py                   # numbers + labelled table
 ```
-Scripts 01 and 03 skip what they already did, so if one stops halfway, just run it again.
+### Part 2: recent commits (the main analysis now)
+GitHub deletes CI records on public repos after 90 days (since Oct 1, 2026), so 2025 commits
+(AgentPack, AIDev) have no CI history left. Plan approved by the TA (Nov 22): use AgentPack's
+**repos**, but collect their **last 85 days** of commits, tag agent vs human, then get CI runs.
+```bash
+python scripts/05_collect_recent_commits.py                     # needs repos.csv from script 02
+python scripts/03_collect_ci_runs.py data/raw/recent_commits.csv
+python scripts/06_summary_recent.py                             # agents vs humans table
+```
+
+Scripts 01, 03 and 05 skip what they already did, so if one stops halfway, just run it again.
 
 ### Why the repo filter (TA feedback, Nov 21)
 AgentPack commits are often on side branches with no PR. CI only runs on them if the repo
@@ -64,8 +74,8 @@ not just the official `[skip ci]` keywords. Check those by hand in `data/process
 | 3 | `02_classify_repos.py` | `data/processed/repos.csv` | done | Gian |
 | 4 | `03_collect_ci_runs.py` | `data/raw/runs/` | done | Gian |
 | 5 | `04_summary.py` | `data/processed/commits_labelled.csv` | done | Gian |
-| 6 | AIDev: PRs + their commits, same pipeline | | todo | |
-| 7 | Human commits from the same repos + time window | | todo | |
+| 6 | `05_collect_recent_commits.py` (agent + human, last 85 days) | `data/raw/recent_commits.csv` | done | Gian |
+| 7 | `06_summary_recent.py` (agents vs humans) | `data/processed/recent_labelled.csv` | done | Gian |
 | 8 | Label unnecessary runs (U1 / U2 / U3) | | todo | |
 | 9 | RQ1 + RQ2 analysis | notebooks | todo | |
 | 10 | Classifier (RQ3) + replay (RQ4) | | todo | |

@@ -9,14 +9,16 @@ API: GET /repos/{repo}/actions/runs?head_sha={sha}
      -> every workflow run GitHub started for that exact commit.
      Empty list = CI did not run on that commit.
 
-Input : data/raw/commits.csv, data/processed/repos.csv
+Input : a commits CSV (default data/raw/commits.csv), data/processed/repos.csv
 Output: data/raw/runs/<owner>__<name>/<sha>.json
 
-Run:  python scripts/03_collect_ci_runs.py
+Run:  python scripts/03_collect_ci_runs.py                              (AgentPack sample)
+      python scripts/03_collect_ci_runs.py data/raw/recent_commits.csv  (recent commits, script 05)
 """
 
 import csv
 import json
+import sys
 from pathlib import Path
 
 from github_api import get
@@ -44,9 +46,9 @@ def fetch_runs(repo, sha):
     return f"{len(runs)} runs"
 
 
-def main():
+def main(commits_path):
     repo_class = {r["repo"]: r["class"] for r in csv.DictReader(open(REPOS, encoding="utf-8"))}
-    commits = [c for c in csv.DictReader(open(COMMITS, newline="", encoding="utf-8"))
+    commits = [c for c in csv.DictReader(open(commits_path, newline="", encoding="utf-8"))
                if repo_class.get(c["repo"]) in USEFUL]
     print(f"{len(commits)} commits are in push-all / push-some repos")
     for i, c in enumerate(commits, 1):
@@ -54,4 +56,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(Path(sys.argv[1]) if len(sys.argv) > 1 else COMMITS)
