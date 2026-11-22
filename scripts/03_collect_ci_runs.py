@@ -21,6 +21,9 @@ from pathlib import Path
 
 from github_api import get
 
+# some commits have huge messages or file lists; let the CSV reader handle big fields
+csv.field_size_limit(2**31 - 1)
+
 COMMITS = Path("data/raw/commits.csv")
 REPOS = Path("data/processed/repos.csv")
 OUT_DIR = Path("data/raw/runs")
