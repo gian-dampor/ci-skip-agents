@@ -45,7 +45,7 @@ python scripts/02_classify_repos.py            # sort repos by when CI starts
 python scripts/03_collect_ci_runs.py           # CI runs, only for useful repos
 python scripts/04_summary.py                   # numbers + labelled table
 ```
-### Part 2: recent commits (the main analysis now)
+### Part 2: recent commits (the main analysis)
 GitHub deletes CI records on public repos after 90 days (since Oct 1, 2026), so 2025 commits
 (AgentPack, AIDev) have no CI history left. Plan approved by the TA (Nov 22): use AgentPack's
 **repos**, but collect their **last 85 days** of commits, tag agent vs human, then get CI runs.
@@ -57,7 +57,7 @@ python scripts/06_summary_recent.py                             # agents vs huma
 
 Scripts 01, 03 and 05 skip what they already did, so if one stops halfway, just run it again.
 
-### Why the repo filter (TA feedback, Nov 21)
+### Why the repo filter (TA feedback)
 AgentPack commits are often on side branches with no PR. CI only runs on them if the repo
 runs CI on **push to all branches**. Script 02 sorts repos into:
 `push-all` (best), `push-some` (only some branches, like main), `no-push` (PR / schedule / manual only),
