@@ -37,25 +37,36 @@ It does **not** have CI runs, workflow files, or PRs, so we get those from the G
 
 The dataset is gated: accept the terms on its page, then run `huggingface-cli login`.
 
-## Run the pilot (about 50 commits)
+## Run it
 ```bash
-python scripts/00_sample_agentpack.py 17
-python scripts/01_collect_workflows.py data/raw/commits.csv
-python scripts/02_collect_ci_runs.py data/raw/commits.csv
-python scripts/03_pilot_summary.py
+python scripts/00_sample_agentpack.py 300     # 300 commits per agent
+python scripts/01_collect_workflows.py         # CI rules, once per repo
+python scripts/02_classify_repos.py            # sort repos by when CI starts
+python scripts/03_collect_ci_runs.py           # CI runs, only for useful repos
+python scripts/04_summary.py                   # numbers + labelled table
 ```
-Scripts 01 and 02 skip commits they already did, so if one stops halfway, just run it again.
+Scripts 01 and 03 skip what they already did, so if one stops halfway, just run it again.
+
+### Why the repo filter (TA feedback, Nov 21)
+AgentPack commits are often on side branches with no PR. CI only runs on them if the repo
+runs CI on **push to all branches**. Script 02 sorts repos into:
+`push-all` (best), `push-some` (only some branches, like main), `no-push` (PR / schedule / manual only),
+`no-ci`, `repo-gone`. Script 03 only asks GitHub about commits in `push-all` / `push-some` repos.
+
+Script 02 also flags **custom skip logic** in workflows (an `if:` checking for "skip" or "ignore"),
+not just the official `[skip ci]` keywords. Check those by hand in `data/processed/repos.csv`.
 
 ## Pipeline
 | Step | Script | Output | Status | Owner |
 |---|---|---|---|---|
-| 1 | `scripts/00_sample_agentpack.py` | `data/raw/commits.csv` | started | Gian |
-| 2 | `scripts/01_collect_workflows.py` | `data/raw/workflows/` | started | Gian |
-| 3 | `scripts/02_collect_ci_runs.py` | `data/raw/runs/` | started | Gian |
-| 4 | `scripts/03_pilot_summary.py` (pilot table) | `data/processed/pilot.csv` | started | Gian |
-| 3b | Find the PR for each commit (`/commits/{sha}/pulls`) for task-level RQ2 | | todo | |
-| 3c | Human commits from the same repos + time window | | todo | |
-| 4 | Label runs (skipped / U1 / U2 / U3) | `data/processed/` | todo | |
-| 5 | RQ1 + RQ2 analysis | notebooks | todo | |
-| 6 | Classifier (RQ3) + replay (RQ4) | | todo | |
-| 7 | GitHub Action (advise-only) + demo | | todo | |
+| 1 | `00_sample_agentpack.py` | `data/raw/commits.csv` | done | Gian |
+| 2 | `01_collect_workflows.py` | `data/raw/workflows/` | done | Gian |
+| 3 | `02_classify_repos.py` | `data/processed/repos.csv` | done | Gian |
+| 4 | `03_collect_ci_runs.py` | `data/raw/runs/` | done | Gian |
+| 5 | `04_summary.py` | `data/processed/commits_labelled.csv` | done | Gian |
+| 6 | AIDev: PRs + their commits, same pipeline | | todo | |
+| 7 | Human commits from the same repos + time window | | todo | |
+| 8 | Label unnecessary runs (U1 / U2 / U3) | | todo | |
+| 9 | RQ1 + RQ2 analysis | notebooks | todo | |
+| 10 | Classifier (RQ3) + replay (RQ4) | | todo | |
+| 11 | GitHub Action (advise-only) + demo | | todo | |

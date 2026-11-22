@@ -1,92 +1,78 @@
 """
-Step 2: download the GitHub Actions workflow files for each commit.
+Step 2: download the GitHub Actions workflow files, ONCE PER REPO.
 
-WHY: CI-run records only tell us "CI ran" or "CI didn't run". The workflow YAML
-tells us WHY. For example, a `paths-ignore: ['**.md']` rule means a README-only
-commit is skipped by the config, not by the agent. We need this for:
-  - RQ1: config-skip vs agent-skip
-  - U1 label: "the commit only changed files the workflow doesn't build/test"
+WHY: workflow files are the repo's CI rules. The `on:` part says WHEN CI starts
+(on every push? only on PRs?). Script 02 uses that to decide which repos are worth
+looking at.
 
-We fetch the workflows *at that commit* (ref=sha), because workflow files change over time.
+WHY once per repo (not per commit): a repo's rules rarely change between commits,
+and this saves thousands of API calls. We read the rules as they were at the repo's
+latest sampled commit. If that commit is gone, we fall back to the repo's main branch.
 
-Input : a CSV with columns `repo` (like "owner/name") and `sha`
-Output: data/raw/workflows/<owner>__<name>/<sha>/<file>.yml
+Input : data/raw/commits.csv   (from script 00)
+Output: data/raw/workflows/<owner>__<name>/*.yml  + meta.json (what we found)
 
-Run:  python scripts/01_collect_workflows.py data/raw/commits.csv
+Run:  python scripts/01_collect_workflows.py
 """
 
-import base64
 import csv
-import os
-import sys
-import time
+import json
 from pathlib import Path
 
-import requests
-from dotenv import load_dotenv
+from github_api import get, get_raw
 
-load_dotenv()
-TOKEN = os.getenv("GITHUB_TOKEN")
-HEADERS = {"Accept": "application/vnd.github+json"}
-if TOKEN:
-    HEADERS["Authorization"] = f"Bearer {TOKEN}"
-
+COMMITS = Path("data/raw/commits.csv")
 OUT_DIR = Path("data/raw/workflows")
+API = "https://api.github.com/repos"
 
 
-def get(url, params=None):
-    """GET with simple rate-limit handling. Returns JSON, or None if not found."""
-    while True:
-        r = requests.get(url, headers=HEADERS, params=params, timeout=30)
-        if r.status_code == 404:
-            return None  # repo deleted, or no .github/workflows folder at this commit
-        out_of_calls = r.status_code == 429 or (
-            r.status_code == 403 and r.headers.get("X-RateLimit-Remaining") == "0")
-        if r.status_code == 403 and not out_of_calls:
-            sys.exit(f"403 Forbidden for {url}. Check GITHUB_TOKEN in your .env file.")
-        if out_of_calls:
-            # out of API calls: wait until the limit resets
-            reset = int(r.headers.get("X-RateLimit-Reset", time.time() + 60))
-            wait = max(reset - time.time(), 5)
-            print(f"  rate limited, sleeping {wait:.0f}s")
-            time.sleep(wait)
-            continue
-        r.raise_for_status()
-        return r.json()
+def latest_sha_per_repo():
+    latest = {}  # repo -> (date, sha)
+    with open(COMMITS, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if row["repo"] not in latest or row["date"] > latest[row["repo"]][0]:
+                latest[row["repo"]] = (row["date"], row["sha"])
+    return {repo: sha for repo, (_, sha) in latest.items()}
 
 
-def fetch_workflows(repo, sha):
-    folder = OUT_DIR / repo.replace("/", "__") / sha
-    if folder.exists():
-        return "cached"  # already done: lets us stop and restart safely
+def fetch(repo, sha):
+    folder = OUT_DIR / repo.replace("/", "__")
+    if (folder / "meta.json").exists():
+        return "cached"
 
-    listing = get(f"https://api.github.com/repos/{repo}/contents/.github/workflows",
-                  params={"ref": sha})
+    # 1) try the rules as they were at our commit
+    ref_used = sha
+    listing = get(f"{API}/{repo}/contents/.github/workflows", params={"ref": sha})
+    # 2) commit gone? try the main branch instead
+    if listing is None:
+        ref_used = "default branch"
+        listing = get(f"{API}/{repo}/contents/.github/workflows")
+    # 3) still nothing: is the whole repo gone, or does it just have no CI?
+    repo_found = True
+    if listing is None:
+        repo_found = get(f"{API}/{repo}") is not None
+        listing = []
+
     folder.mkdir(parents=True, exist_ok=True)
-    if not listing:
-        return "no workflows"
-
+    names = []
     for item in listing:
-        if not item["name"].endswith((".yml", ".yaml")):
-            continue
-        file_json = get(item["url"])  # this URL already includes ?ref=sha
-        text = base64.b64decode(file_json["content"]).decode("utf-8", errors="replace")
-        (folder / item["name"]).write_text(text, encoding="utf-8")
-    return f"{len(listing)} files"
+        if item.get("type") == "file" and item["name"].endswith((".yml", ".yaml")):
+            (folder / item["name"]).write_text(get_raw(item["download_url"]), encoding="utf-8")
+            names.append(item["name"])
+
+    meta = {"repo": repo, "repo_found": repo_found, "ref_used": ref_used, "workflows": names}
+    (folder / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    if not repo_found:
+        return "repo gone"
+    return f"{len(names)} workflows" if names else "no workflows"
 
 
-def main(csv_path):
-    with open(csv_path, newline="", encoding="utf-8") as f:
-        rows = list(csv.DictReader(f))
-    print(f"{len(rows)} commits to process")
-    for i, row in enumerate(rows, 1):
-        status = fetch_workflows(row["repo"], row["sha"])
-        print(f"[{i}/{len(rows)}] {row['repo']} {row['sha'][:7]}: {status}")
+def main():
+    repos = latest_sha_per_repo()
+    print(f"{len(repos)} repos to check")
+    for i, (repo, sha) in enumerate(repos.items(), 1):
+        print(f"[{i}/{len(repos)}] {repo}: {fetch(repo, sha)}")
 
-
-# The skip-rule check (paths filters, concurrency) lives in 03_pilot_summary.py.
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        sys.exit("usage: python scripts/01_collect_workflows.py <commits.csv>")
-    main(sys.argv[1])
+    main()
