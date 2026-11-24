@@ -3,8 +3,7 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-# big data files stay out of git; share them on OneDrive/Drive instead
+# raw data stays out of git (big, can be re-downloaded); share it as a zip.
+# data/processed/ (small result tables) IS pushed so everyone can see the results.
 data/raw/*
-data/processed/*
 !data/raw/.gitkeep
-!data/processed/.gitkeep
