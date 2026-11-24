@@ -47,15 +47,18 @@ and what patterns the messages have. We write the analysis script; the prof / TA
    pip install -r requirements.txt
    ```
    You should see `(.venv)` at the start of the line.
-4. Hugging Face login (AgentPack is "gated"):
-   - Make an account at huggingface.co, open the [AgentPack page](https://huggingface.co/datasets/nuprl/AgentPack) and click **Agree and access repository**.
-   - Make a **Read** token at huggingface.co/settings/tokens, then run `hf auth login` and paste it.
+4. **Get the data from Gian.** Only Gian runs the AgentPack scan (it needs a Hugging Face login).
+   He shares the results as a zip: unzip it so you have `ci-skip-agents\data\processed\...`.
+   You do **not** need a Hugging Face account or any token.
 
 **Every time you come back:** `cd Documents\ci-skip-agents`, then `.venv\Scripts\activate`, then `git pull`.
 
 ---
 
 ## What to run now
+
+> **Groupmates:** you don't run the scan. Use the results Gian shares (step 4 above).
+> The commands below are for Gian and the prof / TA.
 
 **Small run** (first 20,000 commits of each AgentPack file, about 380,000 commits):
 ```
@@ -65,7 +68,7 @@ python scripts/07_scan_skip_keywords.py --limit 20000
 ```
 python scripts/07_scan_skip_keywords.py
 ```
-**See the results so far** (while it runs, or after):
+**See the results** (anyone with the shared data can run this, no login needed):
 ```
 python scripts/07_scan_skip_keywords.py --summary
 python scripts/07_scan_skip_keywords.py --limit 20000 --summary
