@@ -28,8 +28,12 @@ Output:
   data/processed/skip_commits.csv    every commit with an official skip keyword
   data/processed/skip_possible.csv   other skip-like wording, to check by hand
 
-Run:  python scripts/07_scan_skip_keywords.py
-      python scripts/07_scan_skip_keywords.py --summary     (just print the results so far)
+Run:  python scripts/07_scan_skip_keywords.py                  (ALL of AgentPack: for the prof / Daniel)
+      python scripts/07_scan_skip_keywords.py --limit 20000     (small run: first 20,000 commits per file)
+      python scripts/07_scan_skip_keywords.py --summary         (just print the results so far)
+
+A small run and a full run save to different folders, so they never mix:
+  --limit N -> data/processed/sample_N/      no limit -> data/processed/
 """
 
 import csv
@@ -42,7 +46,8 @@ from collections import Counter
 from pathlib import Path
 
 REPO = "datasets/nuprl/AgentPack/train"
-OUT_DIR = Path("data/processed")
+LIMIT = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
+OUT_DIR = Path("data/processed") / (f"sample_{LIMIT}" if LIMIT else "")
 COUNTS = OUT_DIR / "skip_counts.csv"
 HITS = OUT_DIR / "skip_commits.csv"
 POSSIBLE = OUT_DIR / "skip_possible.csv"
@@ -64,6 +69,8 @@ def scan(stream, filename):
     n, hits, possible = 0, [], []
     with gzip.GzipFile(fileobj=stream) as gz:
         for raw in io.BufferedReader(gz, buffer_size=1 << 20):
+            if LIMIT and n >= LIMIT:
+                break  # small run: stop this file early
             n += 1
             if not QUICK_RE.search(raw):
                 continue  # no "skip" anywhere in this commit: nothing to check
