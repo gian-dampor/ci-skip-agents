@@ -19,6 +19,11 @@ notebooks/        exploration and charts
 
 ## Setup
 ```bash
+cd Documents
+git clone https://github.com/gian-dampor/ci-skip-agents
+cd ci-skip-agents
+
+
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 pip install -r requirements.txt
