@@ -18,6 +18,7 @@ Run:  python scripts/03_collect_ci_runs.py                              (AgentPa
 
 import csv
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -50,7 +51,10 @@ def main(commits_path):
     repo_class = {r["repo"]: r["class"] for r in csv.DictReader(open(REPOS, encoding="utf-8"))}
     commits = [c for c in csv.DictReader(open(commits_path, newline="", encoding="utf-8"))
                if repo_class.get(c["repo"]) in USEFUL]
+    # random order: if you stop early, what's done is still a fair mix of repos and agents
+    random.Random(42).shuffle(commits)
     print(f"{len(commits)} commits are in push-all / push-some repos")
+    print("Tip: you can stop anytime (Ctrl+C) and run the summary on what's done so far.")
     for i, c in enumerate(commits, 1):
         print(f"[{i}/{len(commits)}] {c['repo']} {c['sha'][:7]}: {fetch_runs(c['repo'], c['sha'])}")
 
