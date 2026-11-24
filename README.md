@@ -1,96 +1,110 @@
-# Unnecessary CI Runs Caused by AI Coding Agents
+# Do AI coding agents skip CI? (COIS-3060H group project)
 
-COIS-3060H group project. We study how AI coding agents skip (or don't skip) CI compared with humans,
-and build a classifier + GitHub Action that recommends when an agent commit can skip CI.
+**CI** (Continuous Integration) = GitHub automatically runs tests every time someone pushes a commit.
+Developers can tell GitHub to **skip** that, for example by writing `[skip ci]` in the commit message.
 
-## Research questions
-- **RQ1**: How do AI coding agents use CI-skip mechanisms compared with humans?
-- **RQ2**: How many unnecessary CI runs do agent iterations cause?
-- **RQ3**: Can existing CI-skip models accurately predict which agent commits can skip CI?
-- **RQ4**: How much CI could the tool save, and at what risk?
+We study **how often AI coding agents (Claude Code, Codex, Cursor) skip CI, and how they do it**,
+using the commit messages in the AgentPack dataset.
 
-## Folder layout
+---
+
+## Where we are now (Nov 24, 2026)
+
+The prof's direction: **use AgentPack, read ALL of it (not random samples), and look at the commit
+messages** for skip keywords. Find out what % of agent commits skip CI, whether the skip is explicit,
+and what patterns the messages have. We write the analysis script; the prof / TA can run it on the full data.
+
+| Step | What | Status | Who |
+|---|---|---|---|
+| 1 | Scan AgentPack commit messages for skip keywords (`scripts/07_scan_skip_keywords.py`) | script done, small run next | Gian |
+| 2 | Analyze patterns: which keywords, which kinds of commits, % per agent (script 08) | to do | |
+| 3 | Send script to the prof / TA (Daniel) to run on all of AgentPack | to do | |
+| 4 | Human skips for comparison (RQ3): from the AIDev dataset | to do, ask Daniel | |
+| 5 | Update the report (Part 3 data section) to match this plan | to do | |
+
+**Want to help? Put your name in the "Who" column and tell the group.**
+
+---
+
+## Setup (once per computer)
+
+1. Install Git and Python (Windows, in a terminal), then close and reopen VS Code:
+   ```
+   winget install --id Git.Git -e
+   winget install -e --id Python.Python.3.12
+   ```
+2. Get the code (log in with the GitHub account that was invited to this repo):
+   ```
+   cd Documents
+   git clone https://github.com/gian-dampor/ci-skip-agents
+   cd ci-skip-agents
+   ```
+3. Make the project's Python environment and install the libraries:
+   ```
+   Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+   You should see `(.venv)` at the start of the line.
+4. Hugging Face login (AgentPack is "gated"):
+   - Make an account at huggingface.co, open the [AgentPack page](https://huggingface.co/datasets/nuprl/AgentPack) and click **Agree and access repository**.
+   - Make a **Read** token at huggingface.co/settings/tokens, then run `hf auth login` and paste it.
+
+**Every time you come back:** `cd Documents\ci-skip-agents`, then `.venv\Scripts\activate`, then `git pull`.
+
+---
+
+## What to run now
+
+**Small run** (first 20,000 commits of each AgentPack file, about 380,000 commits):
 ```
-data/raw/         original data (prof's dataset, API responses). Never edit by hand.
-data/processed/   cleaned tables (commits, ci_runs, workflows, tasks)
-scripts/          Python scripts, numbered in the order you run them
-notebooks/        exploration and charts
+python scripts/07_scan_skip_keywords.py --limit 20000
+```
+**Full run** (all of AgentPack, about 63 GB to read, hours; for the prof / TA):
+```
+python scripts/07_scan_skip_keywords.py
+```
+**See the results so far** (while it runs, or after):
+```
+python scripts/07_scan_skip_keywords.py --summary
+python scripts/07_scan_skip_keywords.py --limit 20000 --summary
 ```
 
-## Setup
-```bash
-cd Documents
-git clone https://github.com/gian-dampor/ci-skip-agents
-cd ci-skip-agents
+It does **not** pick commits at random: it reads each file from the top. If it stops, run the same
+command again and it continues with the next file.
 
+**What you get** (small run in `data/processed/sample_20000/`, full run in `data/processed/`):
+| File | What's in it |
+|---|---|
+| `skip_counts.csv` | for each AgentPack file: how many commits, how many skip commits |
+| `skip_commits.csv` | every commit with an **official** skip keyword (explicit skip) |
+| `skip_possible.csv` | other skip-like wording that GitHub does NOT treat as a skip, to check by hand |
 
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-pip install -r requirements.txt
-```
-Make a GitHub token (Settings > Developer settings > Personal access tokens, read-only public repo access is enough)
-and put it in a file called `.env`:
-```
-GITHUB_TOKEN=your_token_here
-```
-`.env` is in `.gitignore`, so it never gets pushed. **Never commit your token.**
+Official skip keywords (from [GitHub's docs](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/skip-workflow-runs)):
+`[skip ci]`, `[ci skip]`, `[no ci]`, `[skip actions]`, `[actions skip]`, `skip-checks: true`.
 
-## Data
-Agent commits come from **AgentPack** ([nuprl/AgentPack](https://huggingface.co/datasets/nuprl/AgentPack)),
-given to us by the prof. It has `agent, repo, sha, description, patch, date`.
-It does **not** have CI runs, workflow files, or PRs, so we get those from the GitHub REST API.
+---
 
-The dataset is gated: accept the terms on its page, then run `huggingface-cli login`.
+## Rules for the repo
+- **Code goes on GitHub, data does not.** `data/` is too big; share it as a zip if needed.
+- **Never upload your `.env` file or any token.** (It's already blocked by `.gitignore`.)
+- Before you change anything: `git pull`. After: `git add .`, `git commit -m "what you did"`, `git push`.
 
-## NEW (Nov 24, prof's advice): skip keywords in ALL of AgentPack
-Stick with AgentPack and look at commit **messages** (they are never deleted, unlike CI records).
-No GitHub calls, no workflows needed for this step.
-```bash
-python scripts/07_scan_skip_keywords.py            # streams all 19 files (~63 GB), smallest first, resumable
-python scripts/07_scan_skip_keywords.py --summary  # print results so far
-```
-Outputs: `data/processed/skip_counts.csv`, `skip_commits.csv`, `skip_possible.csv` (check by hand).
+---
 
-## Run it
-```bash
-python scripts/00_sample_agentpack.py 300     # 300 commits per agent
-python scripts/01_collect_workflows.py         # CI rules, once per repo
-python scripts/02_classify_repos.py            # sort repos by when CI starts
-python scripts/03_collect_ci_runs.py           # CI runs, only for useful repos
-python scripts/04_summary.py                   # numbers + labelled table
-```
-### Part 2: recent commits (the main analysis)
-GitHub deletes CI records on public repos after 90 days (since Oct 1, 2026), so 2025 commits
-(AgentPack, AIDev) have no CI history left. Plan approved by the TA (Nov 22): use AgentPack's
-**repos**, but collect their **last 85 days** of commits, tag agent vs human, then get CI runs.
-```bash
-python scripts/05_collect_recent_commits.py                     # needs repos.csv from script 02
-python scripts/03_collect_ci_runs.py data/raw/recent_commits.csv
-python scripts/06_summary_recent.py                             # agents vs humans table
-```
+## Old approach (on hold) — `scripts/old/`
 
-Scripts 01, 03 and 05 skip what they already did, so if one stops halfway, just run it again.
+Before the prof's advice, we tried to get **CI run records** from GitHub for agent commits.
+Don't run these unless we decide to go back to it.
 
-### Why the repo filter (TA feedback)
-AgentPack commits are often on side branches with no PR. CI only runs on them if the repo
-runs CI on **push to all branches**. Script 02 sorts repos into:
-`push-all` (best), `push-some` (only some branches, like main), `no-push` (PR / schedule / manual only),
-`no-ci`, `repo-gone`. Script 03 only asks GitHub about commits in `push-all` / `push-some` repos.
+What we learned (useful for the report):
+- **GitHub deletes CI run records after 90 days** on public repos (since Oct 1, 2026,
+  [changelog](https://github.blog/changelog/2026-10-01-actions-retention-now-covers-checks-runs-and-statuses)).
+  AgentPack is from 2025, so its CI history is gone. Commit messages are NOT deleted, which is why
+  we now use messages.
+- Of 673 AgentPack repos we checked: 24% deleted, 37% no CI, only 10% run CI on every push.
+- In the last 85 days of 72 repos: agents never used `[skip ci]` (0 of ~4,000 agent commits).
 
-Script 02 also flags **custom skip logic** in workflows (an `if:` checking for "skip" or "ignore"),
-not just the official `[skip ci]` keywords. Check those by hand in `data/processed/repos.csv`.
-
-## Pipeline
-| Step | Script | Output | Status | Owner |
-|---|---|---|---|---|
-| 1 | `00_sample_agentpack.py` | `data/raw/commits.csv` | done | Gian |
-| 2 | `01_collect_workflows.py` | `data/raw/workflows/` | done | Gian |
-| 3 | `02_classify_repos.py` | `data/processed/repos.csv` | done | Gian |
-| 4 | `03_collect_ci_runs.py` | `data/raw/runs/` | done | Gian |
-| 5 | `04_summary.py` | `data/processed/commits_labelled.csv` | done | Gian |
-| 6 | `05_collect_recent_commits.py` (agent + human, last 85 days) | `data/raw/recent_commits.csv` | done | Gian |
-| 7 | `06_summary_recent.py` (agents vs humans) | `data/processed/recent_labelled.csv` | done | Gian |
-| 8 | Label unnecessary runs (U1 / U2 / U3) | | todo | |
-| 9 | RQ1 + RQ2 analysis | notebooks | todo | |
-| 10 | Classifier (RQ3) + replay (RQ4) | | todo | |
-| 11 | GitHub Action (advise-only) + demo | | todo | |
+Old run order (for reference): `00 → 01 → 02 → 05 → 03 → 06`, all in `scripts/old/`
+(these need a GitHub token in a `.env` file: `GITHUB_TOKEN=...`).

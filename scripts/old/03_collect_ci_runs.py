@@ -12,8 +12,8 @@ API: GET /repos/{repo}/actions/runs?head_sha={sha}
 Input : a commits CSV (default data/raw/commits.csv), data/processed/repos.csv
 Output: data/raw/runs/<owner>__<name>/<sha>.json
 
-Run:  python scripts/03_collect_ci_runs.py                              (AgentPack sample)
-      python scripts/03_collect_ci_runs.py data/raw/recent_commits.csv  (recent commits, script 05)
+Run:  python scripts/old/03_collect_ci_runs.py                              (AgentPack sample)
+      python scripts/old/03_collect_ci_runs.py data/raw/recent_commits.csv  (recent commits, script 05)
 """
 
 import csv

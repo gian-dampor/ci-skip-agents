@@ -14,7 +14,7 @@ https://docs.github.com/en/actions/how-tos/manage-workflow-runs/skip-workflow-ru
 Input : data/raw/commits.csv, data/processed/repos.csv, data/raw/runs/
 Output: data/processed/commits_labelled.csv + printed summary
 
-Run:  python scripts/04_summary.py
+Run:  python scripts/old/04_summary.py
 """
 
 import csv

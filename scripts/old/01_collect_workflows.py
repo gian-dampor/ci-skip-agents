@@ -12,7 +12,7 @@ latest sampled commit. If that commit is gone, we fall back to the repo's main b
 Input : data/raw/commits.csv   (from script 00)
 Output: data/raw/workflows/<owner>__<name>/*.yml  + meta.json (what we found)
 
-Run:  python scripts/01_collect_workflows.py
+Run:  python scripts/old/01_collect_workflows.py
 """
 
 import csv

@@ -18,8 +18,8 @@ BEFORE RUNNING:
   1. Accept the terms on the dataset page (it's gated).
   2. Run `huggingface-cli login` once and paste your HF token.
 
-Run:  python scripts/00_sample_agentpack.py          (2000 per agent)
-      python scripts/00_sample_agentpack.py 17       (pilot: ~50 commits total)
+Run:  python scripts/old/00_sample_agentpack.py          (2000 per agent)
+      python scripts/old/00_sample_agentpack.py 17       (pilot: ~50 commits total)
 Output: data/raw/commits.csv
 """
 

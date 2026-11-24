@@ -20,7 +20,7 @@ We also look for skip rules inside the workflow files:
 Input : data/raw/workflows/   (from script 01)
 Output: data/processed/repos.csv
 
-Run:  python scripts/02_classify_repos.py
+Run:  python scripts/old/02_classify_repos.py
 """
 
 import csv

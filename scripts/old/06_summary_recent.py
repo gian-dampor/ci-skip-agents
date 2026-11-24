@@ -17,7 +17,7 @@ And for commits where CI did NOT run, our best guess why:
 Input : data/raw/recent_commits.csv, data/processed/repos.csv, data/raw/runs/
 Output: data/processed/recent_labelled.csv + printed table
 
-Run:  python scripts/06_summary_recent.py
+Run:  python scripts/old/06_summary_recent.py
 """
 
 import csv

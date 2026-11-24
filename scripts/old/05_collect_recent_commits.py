@@ -27,7 +27,7 @@ Input : data/processed/repos.csv
 Output: data/raw/recent_commits_all.csv   (everything we saw)
         data/raw/recent_commits.csv       (agent + sampled human -> use this next)
 
-Run:  python scripts/05_collect_recent_commits.py
+Run:  python scripts/old/05_collect_recent_commits.py
 """
 
 import csv
