@@ -42,6 +42,15 @@ It does **not** have CI runs, workflow files, or PRs, so we get those from the G
 
 The dataset is gated: accept the terms on its page, then run `huggingface-cli login`.
 
+## NEW (Nov 24, prof's advice): skip keywords in ALL of AgentPack
+Stick with AgentPack and look at commit **messages** (they are never deleted, unlike CI records).
+No GitHub calls, no workflows needed for this step.
+```bash
+python scripts/07_scan_skip_keywords.py            # streams all 19 files (~63 GB), smallest first, resumable
+python scripts/07_scan_skip_keywords.py --summary  # print results so far
+```
+Outputs: `data/processed/skip_counts.csv`, `skip_commits.csv`, `skip_possible.csv` (check by hand).
+
 ## Run it
 ```bash
 python scripts/00_sample_agentpack.py 300     # 300 commits per agent
