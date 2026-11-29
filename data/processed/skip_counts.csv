@@ -1,0 +1,20 @@
+file,agent,commits,skip_commits,possible
+cursor-202505.jsonl.gz,Cursor Agent,232,0,0
+codex-202505.jsonl.gz,Codex,452,0,0
+claude-202504.jsonl.gz,Claude Code,11531,3,8
+cursor-202506.jsonl.gz,Cursor Agent,5112,0,1
+claude-202505.jsonl.gz,Claude Code,20850,5,45
+codex-202510.jsonl.gz,Codex,46211,0,220
+cursor-202510.jsonl.gz,Cursor Agent,13542,0,2
+cursor-202508.jsonl.gz,Cursor Agent,26452,2,2
+claude-202506.jsonl.gz,Claude Code,118876,25,111
+codex-202508.jsonl.gz,Codex,161667,5,277
+codex-202507.jsonl.gz,Codex,144691,0,592
+codex-202509.jsonl.gz,Codex,148403,1,482
+cursor-202507.jsonl.gz,Cursor Agent,50158,0,0
+claude-202507.jsonl.gz,Claude Code,238565,79,197
+codex-202506.jsonl.gz,Codex,168476,1,599
+claude-202510.jsonl.gz,Claude Code,94407,50,122
+cursor-202509.jsonl.gz,Cursor Agent,39773,12,13
+claude-202509.jsonl.gz,Claude Code,267721,124,220
+claude-202508.jsonl.gz,Claude Code,319045,101,212

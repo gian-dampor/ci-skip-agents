@@ -1,0 +1,901 @@
+repo,sha,agent,repo_class,skip_in_message,n_runs,ci_minutes,conclusions,outcome
+beegan/hosted-messenger,db7d6a7b56ad2fff6fc78f976943f409bd78b896,Claude Code,no-ci,False,,,,
+MementoRC/llm-pytest-analyzer,a3bdd1e605edb2bdf2f4700ef100237cccbafdc8,Claude Code,push-some,False,0,0,,not run (other)
+getsentry/sentry,0ff5ec32b205f81207e01871c1fdc5f88a3dc0a4,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+MementoRC/aider-mcp-server,37cfb8a2630506d768296a4c86a115e3e0aab093,Claude Code,push-some,False,0,0,,not run (other)
+ashwinkorra3186/B-Cube1,7952b8a572f1e93b0c08df93824256dca4e96ac3,Claude Code,repo-gone,False,,,,
+Pavonify/pavonify,023c3f007ed46d6de78a71540392b7777094e0a1,Codex,no-ci,False,,,,
+mhaasler/ShopwareVectorSearch,0b9646dc90554a25144f8a7c317de6aeb4caf577,Cursor Agent,no-ci,False,,,,
+sxfoster/yuma-bread,ba9014c3f657714c9907f8378b1dcffa2756bef9..c2d3809e374c37891dc93eae61b63ce71585dc7b,Codex,no-ci,False,,,,
+shubhamtaywade82/dhan_scalper,9c99c81835f55507e1103d53189a4cc39f5cd889,Cursor Agent,push-some,False,0,0,,not run (other)
+olliethedev/ui-builder,886d5dc2b332f36beb576064c987bbb6cfb71a0f,Cursor Agent,no-push,False,,,,
+nicetpad2/NICEXAUUSD,1085bcda3d5741154f13ebd40073f2e05dd35b47..1f29fa65fea700a5e780dbfaa4741b00ff290b22,Codex,no-ci,False,,,,
+wang1zhen/mpv_conf,d7ee4157ef8502695dada8638ebc279f0547843e,Claude Code,no-ci,False,,,,
+risingwavelabs/risingwave,44082f221637158580d937d136c69f6206c642bc,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+arockwell/local_newsifier,4aa9e4fc7169bfde1d4aa7abf8f5e2e3ec47d968,Claude Code,push-some,False,0,0,,not run (other)
+assaka/catalyst,3353f5c1e288aece7f98b19c1a7101742f688baa,Claude Code,repo-gone,False,,,,
+remyroche/Ares,0060c573e362b78ffa22bb571eb306cbf6fd048e,Cursor Agent,push-some,False,0,0,,not run (other)
+drunkenberger/briefboy2,ee8b977d873d9feb32087b28d9e3918aa87394bc,Claude Code,repo-gone,False,,,,
+vladimirslife/new,67db2907b41544400ba6a3d93ab9884a024528f8,Cursor Agent,repo-gone,False,,,,
+zenml-io/zenml,2781e4d345f62062dcb492747aed1810d91549a6,Claude Code,push-some,False,0,0,,config-skip (likely)
+Jakedismo/KuzuMem-MCP,05255ab58b055dcef13a51140f29654754dc5b05,Cursor Agent,no-ci,False,,,,
+bluzky/prana,7df709ef2e756b8a7f69e307c2112e2924e1f6f0,Claude Code,no-ci,False,,,,
+AcashaOrg/Synergy-Vantage-LLM,95c1aaf2498207e53d9cff009d0f8f6f39839085..e796ba0db0270440a9404821d6d30a055e5a2c55,Codex,push-all,False,0,0,,not run (other)
+compil3r/energia_mestrado,a84c6c372ba2fd6bb72118126161267e3e367dbe,Cursor Agent,repo-gone,False,,,,
+NotINeverMe/stig-auto,c64d0be3d8fafd1212b594829fc93495fd6e2bfc..f656f5a26afaab63a1b3e67ecf695c37c0e1d199,Codex,push-some,False,0,0,,config-skip (likely)
+dp-web4/ACT,64a5317c0334c7568511454464480f3bf938f076,Claude Code,no-ci,False,,,,
+Jaroslav-Horakovsky/firemni-asistent,7c15cf7abbc91d0a38e73d73ff8346d553c176cb,Claude Code,repo-gone,False,,,,
+juniorrrrr345/LANATIONV2,bb398f1de4ab06f163fecee3e77f765ba628298f,Cursor Agent,repo-gone,False,,,,
+bbody/bbody.github.io,1d9e48095cd0eaafb8ae97709de65cdd3f46b1de,Cursor Agent,push-some,False,0,0,,not run (other)
+Cor9Kase/badetjommi,483406936de61fab4d913b36abdf5da3844f5d6f..224cb76a88bdb7d7026d859ea5874dd2a6c01494,Codex,no-ci,False,,,,
+asd54035403/ad-platform,d6d98790ac48ca27985e8b534d924d6f9e6f984b,Claude Code,no-ci,False,,,,
+cicero78M/Cicero_Web,35004de64ec973271c1312a7df8ed2e9b9e09de4,Codex,repo-gone,False,,,,
+invoke-ai/InvokeAI,91afe7884a9321ec2cc63cb5094ebaaa41b83aee,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+AdrielC/graviton,ac20f2cef256750df317c2263df581fc9845cff0,Codex,push-some,False,0,0,,not run (other)
+Fr0z3nRebel/image-toolbox,b07cad715b6e1c7d38b20481eea48b9e8ce09e74,Cursor Agent,no-ci,False,,,,
+fenrick/service-ambitions,a4a3f3af60244117e9faff744a7c11bec06b61b6,Codex,push-some,False,0,0,,config-skip (likely)
+DavidCapener182/incommand,8b75cecd97dc405b55e37ea1f41c3424eafa8e70,Cursor Agent,repo-gone,False,,,,
+sloppymo/years-of-lead,e5c3e4f28948808f664ce8750395954383cb7038,Cursor Agent,push-some,False,0,0,,not run (other)
+osmond/flora-science,930d34fa803521822428cc387e0c7965eb8f547c,Codex,push-all,False,0,0,,not run (other)
+arakawak223/family-talk,563686fed6ed2116e03f20860fd0c974e0303589,Claude Code,no-ci,False,,,,
+begoneskadedjur/kundportal,297574d8b681b96609e18d4fd4d651abb735d219,Claude Code,no-ci,False,,,,
+astroryan/shopify-sdk-graphql-java,608637603e7fbbe8c0edb263645feec8b3f3f013,Claude Code,push-some,False,0,0,,not run (other)
+erikveenhuis/ideal-octo-computing-machine,b7eadc4ad97ef9f5121bd2e109f658a8cc5c0e96,Cursor Agent,push-some,False,0,0,,not run (other)
+bbuchsbaum/imfeatures,5b314a0875028bb11bdb3ff4f4988fa9e874b558..3da4d602eae95d9ce022bd6a83c80a754486c8c8,Codex,push-some,False,0,0,,not run (other)
+groupthinking/self-correcting-executor,12b79ee44af80985f920a8907e51b14f1bf030a0,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+neuroexpert-web/NeuroExpert,6beaaa36d2b60a862180793c6985f85342bf3933,Cursor Agent,push-some,False,0,0,,not run (other)
+groupthinking/self-correcting-executor,0962691eac483085c16e50eb58e46a56e0991df4,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+larock22/sidekick-cli,d4266bfef68fe90c787edef5cd1bb4ccf56cf634,Claude Code,push-some,False,0,0,,not run (other)
+christophschoeni/vacation_app,9cb5b56d102f7941a978f204ea25912f2cc2d78e,Claude Code,no-ci,False,,,,
+tokubot83/staff-medical-system-v2,cec4fcdfc09425d4dedd5f6c16d8d7e6bf4a7c57,Claude Code,push-some,False,0,0,,not run (other)
+RTlene/AT-MMBS,64c211b4e6ea0435888309f8ea819ace58c70f2e,Cursor Agent,no-ci,False,,,,
+ashwinkorra3186/B-Cube1,9fd029ee0b74f9b11bca89467c666678406fc5ef,Claude Code,repo-gone,False,,,,
+biwakonbu/specmgr,74d54c8383eb4dc1e81cfe89f55894615517cc7d,Claude Code,no-ci,False,,,,
+reyxyz1/Test,2d5d641552f25e88c4f9092ef02bbb6168fc7e92,Cursor Agent,no-ci,False,,,,
+ist-h-i/todo-generator,d9cd95a6ec71c67cdf57f9a30d05ba7498db71d6,Codex,repo-gone,False,,,,
+kyuhyi/ai-vibe-coding2,28979c305d34cfbfb15174b0666ff4639b622dfd,Claude Code,no-ci,False,,,,
+yiyezhilan/gaussian-splatting-lightning-difix,eca6cce6c9d5590fc44b8a6c0afff449525ab826,Codex,no-ci,False,,,,
+bg-git/auricle-next,559219966d64a8d875c415c43f9be6dd3bd51a1e,Codex,repo-gone,False,,,,
+dmorazzini23/ai-trading-bot,c9c43036f1c8e2b3f6f326cd5ccbd99668efee73,Codex,push-all,False,0,0,,not run (other)
+ashwinkorra3186/B-Cube1,d3931e6ce91000fa50139ba5335286ef6985c926,Claude Code,repo-gone,False,,,,
+rhicksrad/NBA,42cda6fbac78e5c3f875c66ac7f251f746f1cf12,Codex,push-some,False,0,0,,not run (other)
+DOURADOMORBECK/vep-nextjs,0cb2f5a8e538e0e4fb7af42f79e2a0ef68c2361f,Claude Code,repo-gone,False,,,,
+remyroche/Ares,bb25b8b8e291bb86a6090cd5c71b68cf765bb3a5,Cursor Agent,push-some,False,0,0,,not run (other)
+b-vitamins/energy-transformer,e42d698456522bba284500c72dc01c45b8f26438..901abae4490fdda8f87dda4af2709c9bda201ff9,Codex,repo-gone,False,,,,
+pittcat/leetcode-rust,30d2aec7ed07f4dbfc769a98ac76bd166eeab369,Claude Code,no-ci,False,,,,
+bbuchsbaum/manifold_hrf,37447511bd318b40e22e7dc0836c879ad7f2617e..456a6da4856cb7447a5d10d718c226fb5daee99d,Codex,push-all,False,0,0,,not run (other)
+clcriswell/DR-RD,e56f206043c91cb1ac840c6cd3368e8e93025bb4,Codex,push-all,False,0,0,,config-skip (likely)
+JoeLorenzoMontano/b2b-sales-platform,2d0cebb0a4cfc8829b316d9e7b8e671cd76eb747,Claude Code,push-all,False,0,0,,not run (other)
+Amsamms/ghg_reporting_system,30f6bf615ff326d0b46c17d599312358f24c1bd4,Claude Code,no-ci,False,,,,
+nathanvale/orchestr8,5499faa0d4912e0b202a958ceb3a91d2d59e24b2,Claude Code,push-some,False,0,0,,not run (other)
+zaynesmith/traveling-overtime-jobs,69685831a48a51b9907437fa75bf7acbc8cc053f,Codex,push-some,False,0,0,,not run (other)
+aspinall/word-up,88d048f9137e1442f4229b609b9564c7351424dc,Claude Code,push-some,False,0,0,,not run (other)
+nicetpad2/NICEXAUUSD,665669d086e55cb9fce3b8d57ad2a0aab0427976..16778dd2bb616132c5419ee634f1e34074bf3369,Codex,no-ci,False,,,,
+artsenius/artsenius.github.io,512dc30b2f2f8ec249fb7c127101016eb843b837,Cursor Agent,push-some,False,0,0,,not run (other)
+finpromptu/website,c44d76c25677dfd9a6536a3a0c19cebe377c02e9,Cursor Agent,repo-gone,False,,,,
+fermga/Teoria-de-la-naturaleza-fractal-resonante-TNFR-,df970f7a6bf54f1150770d3b71245e69f2c82c2a,Codex,push-all,False,0,0,,config-skip (likely)
+bastelix/sommerfest-quiz,036dbc2e4874f7c10a67ab65f33f6f2205b0f2db,Codex,push-some,False,0,0,,not run (other)
+modelabcl/modeta,67caa483812c084dfc9ad5f283285502396bcb32,Claude Code,no-ci,False,,,,
+Nex2i/dripiq,d8dae00db56198ecbf091738259844712d122d24,Cursor Agent,repo-gone,False,,,,
+RowanDark/Glyph,e25511a2e706fabe18569863165cb6eb5798cfc0,Codex,push-some,False,0,0,,not run (other)
+thirdweb-dev/js,376bdb23d22eeaccf4fa96f82e312c3a62cde518,Claude Code,push-some,False,0,0,,config-skip (likely)
+slynnykusbk-glitch/contract_ai,39abee85fbceb955fce9869965318e6cd2609e8d,Codex,push-some,False,0,0,,config-skip (likely)
+JThorium/Bogos,b54d4b1a58ad7f02eca8ab7f12fdb90abb1fd26d,Cursor Agent,push-some,False,0,0,,not run (other)
+sm0ke7-dev/search-visibility-v2,dc486c8f8927db911755b1798b210050ad3ef701,Claude Code,no-ci,False,,,,
+lazur2006/finance-suite,03c00556b87a500eeb5be43215c99dfbda350242..bcdec9539eac33b27f4cde4aa6234137d94a5541,Codex,repo-gone,False,,,,
+TimeWalkOrg/TimeWalk_Music,8c5e6330ce5110a1645b5f24593bd80b2a47a79f,Cursor Agent,repo-gone,False,,,,
+mwatom/NoctisPro,05f6ab11ad01af6cb2f81378f45cd620efc5299a,Cursor Agent,push-some,False,0,0,,not run (other)
+ashwinkorra3186/B-CUBE,b12fa99307606704ce04391f9f57a81704b88ce4,Claude Code,repo-gone,False,,,,
+thakoreh/code-visualizer,92ec08bf37ef712dde6d543c0a4275446974105a,Cursor Agent,no-ci,False,,,,
+riskiriandi/dashboard,9f3d83e2af0fc38548ebe8f46a0a293d0255d2fc,Cursor Agent,no-ci,False,,,,
+Aditya220906/Aaryaman-Randi,06b7ce7954fd950b126badfda5f9ab4d6dda8960,Cursor Agent,repo-gone,False,,,,
+Kelvin2602/quan-ly-dashboard,4831d57511a6b03038adbbb62d854a98d31c323b,Cursor Agent,no-ci,False,,,,
+lukasmoellerch/bg-nextjs-test,02e8a300b7dd51a2a420103d34c1c56ae0d55195,Cursor Agent,repo-gone,False,,,,
+tanepiper/teskooano,46994de64b396e9ee9b71b56d20ab6a58f3a711a,Cursor Agent,repo-gone,False,,,,
+MementoRC/aider-mcp-server,e70a7130c07c9aa059065c08ef9b84c4984a9594,Claude Code,push-some,False,0,0,,not run (other)
+bbuchsbaum/manifold_hrf,f72e8b658db35fae16ed895f6060b5b751947ce3..cedf6f61c7f5b38a83a2e8b1a11a6445b461ceed,Codex,push-all,False,0,0,,not run (other)
+asofia888/sage-love,8c07637a4994143a8236b1fbf51f880d2900f72b,Claude Code,push-some,False,0,0,,not run (other)
+KristopherKubicki/norman,81f0fa6631864b48552ca4af403fc4aa82cd5978..d84aa09f5cfa45a42ee18fd12fab439f7c412464,Codex,repo-gone,False,,,,
+QiMata/ansible,cadb9f46cdccd11e98fbf7b2c367e00d7fc54f20..27b37dd08a12d199b8aab4c24b8e9484d263ec93,Codex,push-some,False,0,0,,not run (other)
+krzemienski/shannon-mcp,d2d2dca6cf2e66ade0645146f6036a71abfc8dfa,Claude Code,no-ci,False,,,,
+sam-goodwin/alchemy,9b2d33c38a38060e135d5fdc203196bb4545e895,Cursor Agent,push-some,False,0,0,,not run (other)
+n-ambassador/RogueSweeper,be08e5abe83b734a0f15ac9864d8df0f6c999d97,Claude Code,no-ci,False,,,,
+ashwin-ant/github-mcp-server,9affbc55e9adb27daa0c039fae0d136d9ed9aa88,Claude Code,push-all,False,0,0,,not run (other)
+UltimatePea/chinese-ocaml,6971f579b1a8e28b413b8c4d9fd29a4f78f67c9a,Claude Code,push-some,False,0,0,,not run (other)
+zippupmain/zippup-app,eac70b4905b07d5a40c38abf95e783f359b9ccf2,Cursor Agent,push-some,False,0,0,,not run (other)
+DaniloPelusci/geovaneBrignight,cb02c1437c8b0f01f53aa5992153e426f835ab3e,Codex,no-ci,False,,,,
+arockwell/emdx,342e544f0aa2746ee335178717ab5ecc0fad113b,Claude Code,push-some,False,0,0,,not run (other)
+andrewrbrady/motive-archive-manager,0c396cc310b767ff251dccad0b6aa90b7fbac78f,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+vincentventalon/UniversalS3Client,c1b544b7449fe776c7e16dc4a9b5dc07b8952250,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+jeffreyp/goread2,e4ea90fe597ac221de272f0c9922eccbd99d6609,Claude Code,push-some,False,0,0,,not run (other)
+n8n-io/n8n,b0156b4b239e154bed860ec69818f61ac080b4ad,Claude Code,push-some,False,0,0,,config-skip (likely)
+scottfalconer/gist-memory,27cdec4e74fca402922814a3aa8c65de37e155ea..1b2e2a97932cda87dd7aefbbfcec0fe54e852f42,Codex,no-ci,False,,,,
+Jan-H2M/sponge,23e68b3f0ce74ee9c0a8317f8233c8cc2fd275a6,Claude Code,no-ci,False,,,,
+atsushimemet/ichidan-dokusho-rec,64998524527f971d5acf28dd3e8e3e846321d7a7,Cursor Agent,repo-gone,False,,,,
+Halil777/Worker-Hour-Backend,d25aabfdc024386ce9fee3eea5e4ff166dc75f60,Codex,repo-gone,False,,,,
+hkrishna42/portfolio,217ac566d62950846028d18201daac01dc11c18e,Cursor Agent,no-ci,False,,,,
+sennaoyuki/format_Site_2_-structure,1d48bc205cc3b5df55a7bfbabe96bd2a1bbfb06f,Claude Code,repo-gone,False,,,,
+skanehira/mori,a79279e966355746c3149874ea16d86f2edd20d4,Claude Code,push-some,False,0,0,,config-skip (likely)
+osmond/flora-science,31d93c49b216d5508ec50b841866c4e2c3150619,Codex,push-all,False,0,0,,not run (other)
+bardyaxy/Restaurants-,93bdd30a450f19bc872d945876d13a41af4a96a2..0c56e42637f975c7913c69fec6a3d24ec8b6f058,Codex,repo-gone,False,,,,
+yifeihsu/Bad-Data-Detection-and-Identification-in-PSSE,53aecdd2b8f4381b31ee35640008248cd7ac1f75..81f50799086a4bec4ff6a52b8fc0910690294e0b,Codex,no-ci,False,,,,
+Verified-zkEVM/ArkLib,08180cd98b6272ad228b4898997d2fea0602b0d8,Cursor Agent,push-all,False,0,0,,not run (other)
+garryshtern/network-device-upgrade-system,2143859321395b58790408e229766eb936865e1e,Claude Code,push-some,False,0,0,,not run (other)
+settlemint/asset-tokenization-kit,cbf6590a4f0721a8c25c0680747b0a268febe07c,Cursor Agent,repo-gone,False,,,,
+cxchajon/website-fish-keeper,ee04055285ff72a9c1dd4bcb91172286dbd63516,Codex,push-some,False,0,0,,not run (other)
+pushpak1300/ai-chat,0ba01ed92a5d8f41b182d4edca2cd06450c41111,Cursor Agent,push-some,False,0,0,,not run (other)
+ritty65/cashu.mecustomized,609f9040359fee267b11f24bd2509a8128d194cd..222bf8f8fb513771a4bdfb7c8d352cd0596e425c,Codex,push-all,False,0,0,,not run (other)
+Unge-Vil/Unge-Vil-Website,b37335f2828c3d007540b1f427434efab052dfd2,Codex,no-push,False,,,,
+aalejandroaraujo/mhtp-plugins,ff5fa72b851c0e34fe536151cdf350b3b38b9e8a..6a592e8603efe5c3c7be381e26fb47b6c626b670,Codex,repo-gone,False,,,,
+asantanna/DNNE-UI,739eecd9998274440003cfcab6688b6b4ca587ba,Claude Code,push-all,False,0,0,,config-skip (likely)
+rafilkmp3/resume-as-code,aad0a67fea195e28be65a7111dd4ca6946ee3e10,Claude Code,push-some,False,0,0,,not run (other)
+nurkert/porticle-gun,41197625de33d175217f30262ddd858a4bda5273,Codex,push-some,False,0,0,,config-skip (likely)
+Treystu/SovereignComms,4294bc99bc47aed67975f2580a30bbb790c579f7,Codex,push-all,False,0,0,,not run (other)
+sunborn23/prompt-router,09514ac5069ae38cadd82d26a0999023491948b4,Codex,no-ci,False,,,,
+eoxley/Blociq,2abdbeeb778905d9a92464a1dcdda2c88db78339,Claude Code,repo-gone,False,,,,
+Wesius/minions,e36ae64416730231baa5cb2084c887ce49576f82,Cursor Agent,no-ci,False,,,,
+sparklight-kim/vibe-coding-doodle,cc5c0eaae45851d41947566ce6c9363e5e0d8790,Cursor Agent,no-ci,False,,,,
+mphilips22/SillyTavern,d9a21ebcc01c06466a713ad2b6d99168e2272e02..6776ade6fbae3869bc3799e2fa480ab496c174a8,Codex,push-all,False,0,0,,not run (other)
+MementoRC/aider-mcp-server,d4784dad94aef6e7729b45cd30fdd32689d8edce,Claude Code,push-some,False,0,0,,not run (other)
+keithfry/visor-android,c349f25ffdae01fd2289abd81171d77d6b481fba,Claude Code,no-ci,False,,,,
+starlinenetworks/starlinetworks,004199e9c67caca6b81cc6673dabcbeac5210c16,Cursor Agent,no-ci,False,,,,
+privatescanbv/krayin-laravel-crm,904fd0a213b84d15a02f06115cd43f2df5155dbf,Cursor Agent,push-all,False,0,0,,not run (other)
+beatovk/entertainment-planner,0c6c3bff053423579e096236757c5e9e6629b81b,Codex,push-all,False,0,0,,not run (other)
+vosechu/lpena_neighborhood_map,5ec0d5b84bc0c57ffc42be5baa286e230fca936c,Cursor Agent,push-some,False,0,0,,not run (other)
+pillepelle-123/www_backend_web,ab77e4cf37136790e803f703a8646d885108519b,Cursor Agent,push-some,False,0,0,,not run (other)
+bearcove/home,a212e09fceaaded8f9998bba8841b4fe50bb0653,Claude Code,push-some,False,0,0,,not run (other)
+mhdiofficial/PAIA-test,bf83322fdb62c88f77a26bc9aa7f02835c8d637a,Codex,no-ci,False,,,,
+Hugo9809/camera-power-planner,9bf9868074bd4e1158d011165db351a446f8fcdf,Codex,repo-gone,False,,,,
+devdomcom/apache_superset,c480fa7fcf9325056a7ae4d1fe5a14289db101d6,Claude Code,repo-gone,False,,,,
+ashwch/auto-uv-env,918bd2feb68d0e640ed523bde97849cdef6d8238,Claude Code,push-some,False,0,0,,config-skip (likely)
+asarupPrism/prismhealthlab,488a784b8a8044657fab3d297d91336d818790e2,Claude Code,no-ci,False,,,,
+sjamesmx/web,566a952ce50200089c434b29f6fce0452b624d0f,Claude Code,no-ci,False,,,,
+thelarryrutledge/nvlp-app,8fddec81fd41e7eb08e90c3ff9f53bbfd9526fd2,Claude Code,repo-gone,False,,,,
+Zion-Holdings/zion.app,9ec60be47edad7c59ab467aad369e638972d5e85,Cursor Agent,no-push,False,,,,
+gavingmiller/ocr-screen-shot-app,147e65cceba57d2794aa728189abdc56f41e3bab..3d50b515b685550a986e818092ac57d947171ca9,Codex,no-ci,False,,,,
+y-asahik/BOSHOKU_Lobe,30b0684772d870f055f50f8087d675ee37bc1a47,Claude Code,repo-gone,False,,,,
+beatovk/entertainment-planner,d07be6009634288d3a8a465827705cd48591a72c,Codex,push-all,False,0,0,,not run (other)
+timvancann/my-dad-rocks-nextjs,b736320ce0e5cfa65241459585ab45c29d882a57,Claude Code,repo-gone,False,,,,
+obivannecenobi/rabota2,c2271da415616a5fb0d15f6f1dd930505e694713,Codex,no-ci,False,,,,
+msribeiro2010/filmesSeries,287902556c232c1ba64f9047958e57ac85ab0c31,Cursor Agent,no-ci,False,,,,
+disruptio-org/CNE,1a7ff75bd76cb4ead8620c7284843242b9cd2edd,Codex,no-ci,False,,,,
+MementoRC/aider-mcp-server,459ce1ade07757c47c8236afc004cce5b9813fc5,Claude Code,push-some,False,0,0,,not run (other)
+davidnettles25/nad-app,62fea438ee69e1e32a0e72d4a748550f20ab5275,Claude Code,no-ci,False,,,,
+bbuchsbaum/stance,9be4dd518a2ad9b53690953b1a7a47d3d86df527..070498f95ebc944b9ba4e6b6d16a5b8a4d9cf1a5,Codex,push-all,False,0,0,,not run (other)
+Chin2411/24,7645031407a3e9f7ac7c370e2f7757aad7a193fa..2d2e829091dbfc57acda4b30eb80e4a14bfec9d4,Codex,no-ci,False,,,,
+gmendonc/sleeper-mcp-server,2215b745d2f5a20b60019342779f54c9850e5c4b,Claude Code,no-ci,False,,,,
+Donggull/ea_plan_05,08d6efb6be104b40b0637aa699985d08bab9d0cb,Claude Code,no-ci,False,,,,
+yshrsmz/ticketflow,6df34fdf8a9733dd6c6bb19599d6031b37bcd136,Claude Code,push-some,False,0,0,,not run (other)
+BibleChorus/BibleChorusNextRepl,2d0f87a3c89e6b21ac5ef9aba2bc372b2e45ffe7,Cursor Agent,push-some,False,0,0,,not run (other)
+tmlittau/QuASAr,baaa75d6c2aef2809bb987db71e6dd758b9f5abf,Codex,push-all,False,0,0,,not run (other)
+sunshaoxuan/bobtla,55d8a30aa8e1e7e96316c2913857ab9893412db6,Codex,push-all,False,0,0,,config-skip (likely)
+kwbts/citebots,7e20bee934b2e1fe682681a02728f229f4307f34,Claude Code,repo-gone,False,,,,
+Le-Bonnet-Digital/billeterie-maido,55867356bbe3bb1e90400ef555e22cd47a4b6192,Codex,repo-gone,False,,,,
+sloppymo/emotional-wellness-api,ad3db12b96bd7916b4caa5f64cada6830ab1e0e8,Cursor Agent,push-some,False,0,0,,not run (other)
+mferraretto/VendedorPro,190f1473cff1d9a8ed22a2dd463fdda491f5f976,Codex,no-ci,False,,,,
+ashley-perkins/litlens-v2,f04706cca99b6aca882aeaff51f9f5f062ed13d7,Claude Code,no-ci,False,,,,
+manuguilbert9/classemagique,6d1ff08123887abe23abf6682b5ed73a12ce2d8d,Codex,no-ci,False,,,,
+franzenjb/bivariate-choropleth-tool,0687245a76d4926e4cd5057be9ffb1a5a4c263a8,Claude Code,repo-gone,False,,,,
+nicetpad2/NICEXAUUSD,0752c73c565eaa423ae12bde76968ea705023f5a..009fda63f428cce84f95e392e42c34e5a45469c0,Codex,no-ci,False,,,,
+arockwell/local_newsifier,8e4daf97e399a9314b5fbe0deeceb8d59354a30d,Claude Code,push-some,False,0,0,,not run (other)
+cicero78M/Cicero_V2,2ffbe3f1a572b21ad54697c790584bd64bf9652d,Codex,no-ci,False,,,,
+srourslaw/intelligent-finance-platform,ed94623f9892b975a9b50147c05ab52558e93453,Claude Code,repo-gone,False,,,,
+SebWell/shadcn-calendar,584bfc0a7e7251dd17c9749c7f532035042a7a15,Claude Code,repo-gone,False,,,,
+kaenozu/ClStock,8ad4102a858c5958f7dddf0b82fa7d2d6784c104,Codex,repo-gone,False,,,,
+TimbVald/mem-s-planify,fe1e98030fccd47962d813d86631cdbeb1feda48,Cursor Agent,no-push,False,,,,
+aski-p/deadlock-new,3179bb29b0d58ab1af10023501477cb58f2e189a,Claude Code,repo-gone,False,,,,
+aski-p/kakao-skill-webhook,40285efe78dbae21f44cda5b2cc4af8a2e4c9369,Claude Code,repo-gone,False,,,,
+sangderenard/Turing,b16ddf08d242afd5a4bc833fe8bf68a025638e6c,Codex,push-some,False,0,0,,config-skip (likely)
+artsenius/artsenius.github.io,acca7e4f52bc0af270076579842cd56a77adffc7,Cursor Agent,push-some,False,0,0,,not run (other)
+RobertBergman/csharp_agent,81e2cbf523a1c5d2ba40c464ee49cda5646a7891,Claude Code,no-ci,False,,,,
+ElLuchoMan/restaurante-back,f468fcbfe8608c92fdfb349a63a48b398384d9aa,Codex,push-some,False,0,0,,not run (other)
+YeudaBy/crispai,ed14419655907b12db37f034f06fcdb5fef52a11,Cursor Agent,no-ci,False,,,,
+CryptoJym/ceoofone,345788a5b01563e2bcc6a8142b0d010768f72ff1,Cursor Agent,push-some,False,0,0,,not run (other)
+Arnarsson/exec,5fc59d7ddcc59cbc5932eed189c9d2b7929deaea,Cursor Agent,no-ci,False,,,,
+annel0/mmo-game,d1e10bb80cfc229389c1af495a67ed24afe741f9,Cursor Agent,push-some,False,0,0,,not run (other)
+caro-2025/smileeverydamnday,5e940e7b5ce8c9b2ab9040214fdbd45ff5220917,Claude Code,no-ci,False,,,,
+VektorSm/soksline-proxy-store,524c7670130442a2d98f8ce312727d0b739975c6,Codex,push-all,False,0,0,,not run (other)
+Triglavis/website,2570a4b3392bbb095117454b6e10718568ce09ec,Claude Code,repo-gone,False,,,,
+kaenozu/ClStock,600c94087072aa52c35d10f227320d576e08942f,Codex,repo-gone,False,,,,
+Aditya220906/Aaryaman-Randi,d88d2ce4e01af6fae3bb5db3bced0fc7cf34e96e,Cursor Agent,repo-gone,False,,,,
+OpenSprinkler/OpenSprinkler-App,57712306bfd58d6bd7e735a127f26d95233e7aa6..6d51797ea241c49645e2f3c747befa6d09e8d5d0,Codex,push-some,False,0,0,,not run (other)
+bopoadz-del/diriyah-ai-demo,a921f111ad632c28de6eafe34ebe348a87f4547a,Codex,repo-gone,False,,,,
+keithfry/dress-android,a6078f3cc5bad90ff02a7b5f2c4d5e811f3ece99,Claude Code,no-ci,False,,,,
+getsentry/sentry-docs,e490b206df5e0d75fca8220ecfa31b458dbe737e,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+cicero78M/Cicero_Web,394134b133d4d0d5717c41e597c1eabc02dbf92b,Codex,repo-gone,False,,,,
+timvancann/my-dad-rocks-nextjs,c4a4a3186e10cd24490d2fe8f0c2a8690620eb27,Claude Code,repo-gone,False,,,,
+Eibon7/roastr-ai,d026c6853f32b0a8e4e9e960de5ca33d748a622d,Claude Code,push-some,False,0,0,,config-skip (likely)
+weslien/grit,927a964acca1a95a043643ff779721d36ae07b5a,Cursor Agent,no-push,False,,,,
+K7LY/Extdate,73fdca7000b0ea9fb8b39f0ae1e659e18b6f39b2,Cursor Agent,repo-gone,False,,,,
+nasif-cloud/opb,772b713f98a3218039bff88b7a37dfa452d4190e,Cursor Agent,repo-gone,False,,,,
+affpro/vps-deploybot,51e248dbe13a38081273705dd85a912fff1f329d,Claude Code,no-push,False,,,,
+adamritter/pageql,886350e93ed52e116189ae993f659b03cc4db90c..0fcfb10250d860d479051420a3ac51413f1f2af9,Codex,push-some,False,0,0,,not run (other)
+Zombinator85/SentientOS,cbba30139f78fc983dd12e5ed732d2ac5ab24613..768734a5d2acac09ab3be0a435b832697f20bc23,Codex,push-all,False,0,0,,config-skip (likely)
+MaximeRazafinjato/POC-SIG,0b67865b817bb8bf9e3a9a171b0cc387525beb26,Claude Code,no-ci,False,,,,
+liam-hq/liam,aded201cf53c16cf054fa78adb20b61bc8b2a98d,Claude Code,push-all,False,0,0,,config-skip (likely)
+kwabena-offei/Tv-Share-Backend,0c45ebefcf0cec4be1a3f622e54eff3aa9533690..27eb70135e1531b1b0d583704df25e0975f1e1b2,Codex,no-ci,False,,,,
+FreddyE1982/_marble,4ffe4dbf003e48b6ab55882ac00d802320498b1e,Codex,no-ci,False,,,,
+arthur-debert/txxt,73e7f6e811a64afb770eb2012f7b1c990dcf008d,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+Leo-LiHao/Leo-LiHao.github.io,6848575ff767ac578b748ad9e973b40f9fd98175,Claude Code,no-push,False,,,,
+faelsou/dash-mov,3e047110dc5a35403e2d33fabc654c784e915cc0,Codex,no-ci,False,,,,
+GDG-on-campus-NCUE/csie_web,02e287eeca0893cdd198db4883d88c2e3eaa39d8,Codex,repo-gone,False,,,,
+chhinhsovath/plp-tec,a8a377ebc5cdb40e1acad5a694bb75e661758a1f,Claude Code,repo-gone,False,,,,
+arockwell/local_newsifier,1f3e0a4e0e9cc76162e0529a9f66386b6eae2609,Claude Code,push-some,False,0,0,,not run (other)
+Dawn-kim-official/mona,647af1e2378d33c4ef0713fe75f66c1b4d0e82d3,Claude Code,repo-gone,False,,,,
+sxfoster/yuma-bread,e235e27d70ce9c35715eae7d64d5ca441eb63f52..145f40bd6421f593ed32f6c82d8db40b6c0ab705,Codex,no-ci,False,,,,
+Danialgharaie/mutant-landscape,3b461d515c206cd79cd937bb4c1933142e97f103..9db8349d61d9185656f881c1d231c791c4ff8dc5,Codex,no-ci,False,,,,
+Pombaldir-com/cms-pombaldir,178132c4f85081fd10aa7d3e4ea1c25ca4d0c517,Codex,no-ci,False,,,,
+loganrenz/rubix-cube-solver,583ae912f5ef57b9709c6e890575c2c195fb172d,Cursor Agent,repo-gone,False,,,,
+robbrooksddm/get-card,5bd9053a1815511f63b02291c46915f6bbf1f822..d8adb84ce0f6468a0c1df34985ec47960de27786,Codex,repo-gone,False,,,,
+solclarus/pgstation,928e929a4bc9fa86ee03f6a534c2b3a497fac323,Claude Code,repo-gone,False,,,,
+Wesius/minions,d83be0eec7e081137519c825054c996d9089f4ca,Cursor Agent,no-ci,False,,,,
+beatz174-bit/shift-recorder,ee4179ce0f0d8d0ff05c7b7fb7517daa0a8641af,Codex,repo-gone,False,,,,
+KopetanZ/poke-sugoroku,32f635f3ae379d65fa97e8a7c1ef234fbb6570e2,Claude Code,repo-gone,False,,,,
+aditroosi/troosi,8902af0b2a213aba8c7c2392285a7104c659cd63,Codex,no-ci,False,,,,
+HemantKumar822/promptify-ai-spark,981cdcb80fd5bd4bbccd868da6f9ac5c23d96f30,Cursor Agent,repo-gone,False,,,,
+mgllanos24/Leave-Management-System,a6715b2a4a2cf65b19ecf75cfee6f84ee43e29f6,Codex,no-ci,False,,,,
+Gkrumbach07/odh-dashboard,13f3e01f62d04cc92a5816749b1b0a2515b4cefd,Cursor Agent,push-all,False,0,0,,not run (other)
+Flash-dev-sudo/queue,eadd2510562b88a68c42b0d3494b5e82e5e4d443,Claude Code,no-ci,False,,,,
+jordanpartridge/jordanpartridge.us,d6494c88f682ad17e966958ecd0bb77ee1e0f6b8,Claude Code,repo-gone,False,,,,
+ZerxXxes/openrct2_gym,7cee44cd5db23d35db5b1a46ce0ce5aadfb41b8c,Codex,no-ci,False,,,,
+k2works/case-study-game-dev,f0de969975a115b6d36d321184493f9d93f3e185,Claude Code,push-some,False,0,0,,not run (other)
+chuitang/selenium,6d0a3a98bf766afd1b8fddd144bc48df7a628ec0,Cursor Agent,push-some,False,0,0,,not run (other)
+sloppymo/years-of-lead,72dcb9f7848e26775935f1a3dcc963e9464f5b6b,Cursor Agent,push-some,False,0,0,,not run (other)
+nicetpad2/NICEXAUUSD,54478636e677fbfa247b33aa64cc8c811d38a910..2d0e603a198defffe97310d88704c5e709e36654,Codex,no-ci,False,,,,
+andrema2/Nutify,3219aa875baa755f5c83bbc46f100f731509b62a,Claude Code,repo-gone,False,,,,
+jimternet/sfs,300270c2ce0e2148e361fc3d77b9f50855600c67,Cursor Agent,push-some,False,0,0,,not run (other)
+circlemouth/Codex-Wrapper,09b0475eda66b0b1740fe7178e2001e71ee7e575,Codex,no-ci,False,,,,
+mattpocock/total-typescript-monorepo,1bb7dcaaff7a3c92ad948f89a61784f6e7011dca,Cursor Agent,push-all,False,0,0,,not run (other)
+shared-codex/karsu-backend,2e0cefabf7f4894d57d1e0930206e9837cf1e86f,Codex,push-all,False,0,0,,not run (other)
+novak22/incremental,37980910c52fc1665a25aba7c495f48cbc1d5f47,Codex,push-some,False,0,0,,not run (other)
+ritty65/cashu.mecustomized,1fd2b22027f95cc659eb7400f9dea6065cc9c2c9..9274f090cadf41113bfb220746aece0aba7b4c1d,Codex,push-all,False,0,0,,not run (other)
+scrappyAI/Toka,5598dbd64e05d122899f1c6d2562e082f43350ab,Cursor Agent,repo-gone,False,,,,
+arthur-debert/txxt,ea212b4d3d2676f727bdcc90d522c109936f11fc,Claude Code,push-all,False,0,0,,config-skip (likely)
+arockwell/emdx,ca51c84eddd323900e3b80983c96194012d3dc41,Claude Code,push-some,False,0,0,,not run (other)
+theGholland/gmail-ai-responder,54c6f293246f4b55a214c338d294d702c67cb3eb,Codex,no-ci,False,,,,
+aski-p/kakao-skill-webhook,e7fb33679a777c705db31d2cc56cdab84c732081,Claude Code,repo-gone,False,,,,
+sheep1986/ucc-energy-claims,a08e6354c689bbff200ce7fe0d5a34f119d51076,Claude Code,no-ci,False,,,,
+scrappyAI/Toka,07f9dcc83834c27d32f152a90d1479041157a8b1,Cursor Agent,repo-gone,False,,,,
+nicetpad2/NICEXAUUSD,ab122ca64a51f9da4c2767f04aa281ea3235191f..1fe3767aa2034790a237f775e50210195335c477,Codex,no-ci,False,,,,
+Joelpillar51/Adashi,18cb51b243a92204480cde11bbc0496ad89c0ff1,Cursor Agent,no-ci,False,,,,
+beriman/Codexswi,9a60765088172a54c7b07229d89249bc2319724c,Codex,repo-gone,False,,,,
+stevemcghee/centralcoastswim.com,3ab5c8b034184b433fcca99e49e86037ba9d5c26,Cursor Agent,push-some,False,0,0,,not run (other)
+SymbolicML/DynamicExpressions.jl,84ac1c3d3146480d0e3fcc59665f1933f8ea98de,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+arjunprajeev/CSN_dbms,20c5c052233d0f23250e62c81522355016cca945,Cursor Agent,no-ci,False,,,,
+gitpod-io/gitpod,a736c1b83bd781786af0da705d0acebabfba7862,Claude Code,push-all,False,0,0,,config-skip (likely)
+nandtjm/runpod-kiss-video-api,97c3bfd44493b57b1752404ea51987cf51923ca0,Claude Code,push-some,False,0,0,,not run (other)
+arockwell/local_newsifier,8bc4771de22e3d326f45938f5d3f53f1b3e9e385,Claude Code,push-some,False,0,0,,not run (other)
+MaximCincinnatis/TINC,dac4273c5e1af9ae228dd9d11e60655ae9ff767a,Claude Code,repo-gone,False,,,,
+asleep-ai/listener-ai,b995a026f76182d939fd9fd8b9f93c5b509bb2df,Claude Code,no-push,False,,,,
+danfeder/esnyc-lesson-search-react,219095596acecf572b0e725e20ad494d293707b3,Claude Code,push-some,False,0,0,,config-skip (likely)
+asa1984/dotfiles,1450152b44b0079472183a6ba808c964f2a0753c,Claude Code,no-push,False,,,,
+aaronthehef/lookupcontractor,0ff6fdb6ab4a61a48e7d295bb8431a37083810f5,Claude Code,no-ci,False,,,,
+behole/wg-health,4043b1003bfefe5d1a9b573120504db0f37720eb,Claude Code,no-ci,False,,,,
+shiba4life/fold_db,1dfb32bb2987a018ed57cfd33ef20bdfe37b6b6a..70050b7b98771c0428252d3c374977d4aacbc92b,Codex,push-some,False,0,0,,not run (other)
+zorguiala/DomDom,acebeaf0d2be0bcaa87fca874b01f187f42f75e8,Cursor Agent,no-ci,False,,,,
+getsentry/sentry-build-academy-guide,e3720d56911ee9840d050d25b919e6b3148688c5,Cursor Agent,no-ci,False,,,,
+mgllanos24/Leave-Management-System,277d04acdf55e68c56486432783c82a91b74cff2,Codex,no-ci,False,,,,
+mulkymalikuldhrtech/my-bolt.diy,567b015f95f6d201f227428bccaa286b8898e1ac,Cursor Agent,repo-gone,False,,,,
+UnstoppableSwap/core,e5678053d8f7a97765f31c8568e959edca6d8b5e,Cursor Agent,push-some,False,0,0,,not run (other)
+tur4l999/boltnew,eaea9a0d8d33d0cf00a4b028cca54850fc84ab6b,Cursor Agent,repo-gone,False,,,,
+solarmarius/ragatuit,2b030f93cb0c55be4d0d04b56bed216d2924fb87,Claude Code,push-some,False,0,0,,not run (other)
+jongjinchoi/claude-code-guide-nextjs,46e4d5bbea6877d4428baa0dbe8782a830a51a6d,Claude Code,no-push,False,,,,
+dashort/ride,43676a20b7e6c9e25c032634ca14bc18ddf873fa,Cursor Agent,no-ci,False,,,,
+arishboteco/Inventory-App,8a9eafa1e87e43a9a05da3004638b4810a5cf9be,Codex,push-all,False,0,0,,not run (other)
+arockwell/local_newsifier,e78fc29d38844d4283750046c684f78354200dbe,Claude Code,push-some,False,0,0,,not run (other)
+KingOfTheAce2/BEAR_AI,c23135fd06b91b4cb1e2f7e7853e702ba8560eee,Codex,repo-gone,False,,,,
+DaltonCalford/ScratchBird,283c3f16cf879d19271328d383e5fdb2a64540f2,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+zippupmain/zippup-app,893165295fb86bfe322849409f6ab65924d337fe,Cursor Agent,push-some,False,0,0,,not run (other)
+RedHatInsights/clowder,0845c2cd2c29da97f640225da06334c911563b15,Claude Code,push-some,False,0,0,,config-skip (likely)
+luna-assistant-ai/luna-proxy-web,090272355a8442209065203d2e5b3977890deeec,Claude Code,repo-gone,False,,,,
+jordanpartridge/jordanpartridge.us,46d8752622155326beeca793bb1b82c138e39b74,Claude Code,repo-gone,False,,,,
+AmamiyaRenO/Voice_Agent,07251dbacb1771d937d006afd468e3ad92712260,Codex,push-some,False,0,0,,not run (other)
+JoeInnsp23/claude-glm-wrapper,15b3e0b12de6f50fa4ad8d5e701c9cc626ce18a9,Claude Code,no-ci,False,,,,
+Zombinator85/SentientOS,6b88ec9929768e27c16972e5846fbbc8facf795e..ff60ac043c37c50f04fe5ea0fe43e8e24026dc5b,Codex,push-all,False,0,0,,config-skip (likely)
+tribe-taiwan/restaurant-roulette,57ba2c36826281b1c89c7ff0ab86a1a072806162,Claude Code,repo-gone,False,,,,
+chirag1969/GrossProceed,96560fb20f0b6216eee496dc01b16624ec246dbd,Codex,repo-gone,False,,,,
+asedra/dex_agent,0bc7ff381e69b5378c9f04696237cdde15ee30bb,Claude Code,no-ci,False,,,,
+leadprojectcp-create/catering,bb2f4bd4ffc0810debacf99c6bdfc7bd25da34b0,Claude Code,no-ci,False,,,,
+paiml/ruchy,fe01defb745dad2404c2815aad817c6df2df4512,Claude Code,push-some,False,0,0,,config-skip (likely)
+danyssoares/forms-workflow-angular,962e5bafee870bfd31d898c634d482fa86096b95,Codex,no-push,False,,,,
+MementoRC/llm-pytest-analyzer,3e422a708576ba0cbf4ee7c92c0fc27f58513cec,Claude Code,push-some,False,0,0,,not run (other)
+zvika-finally/ai-codekeeper,d49a01336231377d0d966cbbf3ce70903914852a,Claude Code,no-push,False,,,,
+pon-1234/platinum-management,d4af329779e342dda6cd9ffebbc46dab76beb5ef,Claude Code,repo-gone,False,,,,
+larsakeekstrand/fishingwaters,6bbce5b02764a57ec98265c8b8a64dde3d6a170d,Claude Code,repo-gone,False,,,,
+sonatakca/monopoly,4df5a15ecf7fe27ec5315c023a76cea2a496965a,Codex,no-ci,False,,,,
+tanepiper/teskooano,653b6524134ac95d3c7f30ed28468d92cb4015e5,Cursor Agent,repo-gone,False,,,,
+yonatan895/Yonti-os,b4e685e150132cd722d61d6a907c7ca9ed53633d..86de938065e959b976f91bf7724313dbfe54525c,Codex,no-push,False,,,,
+kharioffeh/catalyft-performance-hub,0b656f6fc4a1f4ca12516e2581c5d0929012f861,Cursor Agent,push-all,False,0,0,,not run (other)
+Kelvin2602/quan-ly-dashboard,9adf01ac5e185adc51982777b1c55b52fdaa776c,Cursor Agent,no-ci,False,,,,
+shadowbrypto/solana-dashboard,66d7df0cc97e9801137b6a6f9d3914eda463f01b,Claude Code,no-ci,False,,,,
+10aburnett/WHP-promo-codes,e8961518da03b937ff542eef2a1e17e4bd11b865,Claude Code,repo-gone,False,,,,
+ncomputers/vms26,8a8cb96b2173ca8e66f816c4ea307fffb964f9fe,Codex,repo-gone,False,,,,
+Nex2i/dripiq,84ce08037fda256eb4d5499c02e309cec86070b9,Cursor Agent,repo-gone,False,,,,
+Mitachi-H/dreamdive_emotive,f2e172109945ed92526404bf91cc06ab82c839ca,Codex,no-ci,False,,,,
+signalrandom/Paxx,09af7d4d8f288777e38bc302145e443397ce4f68,Codex,repo-gone,False,,,,
+garimto81/slack-report-automation,d895df071a9fd48aaa35b2def9914db11a15ebb0,Claude Code,repo-gone,False,,,,
+johann-DP/CRM,67be4f1eeff6a5a916a6f335c00e60496ab9bedb..67201325a90ef137b3dd7a6e088a0ddbcd93ba9e,Codex,repo-gone,False,,,,
+asce0110/aimagica,230712e0cb939629c824773fdca102ff5d376589,Claude Code,no-ci,False,,,,
+explicit09/LINK-X,709bde15f346ebcaf1c066e2cf4220747d6b2485,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+realspaceeagle/realspaceeagle.github.io,56dbf259235afec39e907bc9ba1c623b4b74f51b,Claude Code,repo-gone,False,,,,
+fermga/Teoria-de-la-naturaleza-fractal-resonante-TNFR-,3a2754c6be03af1ca6741a45f489dd7058851d26,Codex,push-all,False,0,0,,config-skip (likely)
+arunclementcristiano/finsight,fd04ed01ed3ca45595cb421c54b1eca021c78366,Cursor Agent,no-ci,False,,,,
+bobthecomputer/Jbheaven,fbf00ec2010b7e09c48aadb4d7edb8a48e8f7d12,Codex,push-some,False,0,0,,custom-skip (check)
+NickLewanowicz/anki-translation-maker,39c2c7a7f3548e27de02645c10169abe1b90d4cb,Cursor Agent,push-some,False,0,0,,not run (other)
+MovieAddict88/CineMax,5bd1692dbcf13848863376c4897e41c1e5b52f54,Cursor Agent,no-ci,False,,,,
+rongarede/denglian,218df98abb424bdd913e49cbfc874e26649864d1,Claude Code,repo-gone,False,,,,
+kurihiroi/web-shell,7b2006607c2978362afb742e1cd9f52604d1a2a4,Claude Code,push-some,False,0,0,,not run (other)
+mferraretto/VendedorPro,58276ad519df6675c7649347eb875e30470067d6,Codex,no-ci,False,,,,
+zackees/fastled-wasm,8718f70e77bcb4da14746c8af01ed0a4d629e4b2,Cursor Agent,push-all,False,0,0,,not run (other)
+lawsonM525/sprite-sheet-generator,844be138dbd61625f5e83d2a39f048ae053c6254,Codex,no-ci,False,,,,
+slynnykusbk-glitch/contract_ai,98693d6232652908923ee1e7cbaafad55e577683,Codex,push-some,False,0,0,,config-skip (likely)
+petersancho/SoftlyPlease-BE,261fcdf031684edcd07056b9b549780800a403c1,Cursor Agent,repo-gone,False,,,,
+JLG-WOCFR-DEV/WP-liens-morts-detector,691b75af3c39d38d874e317799255671649e9f19,Codex,no-ci,False,,,,
+BrittanyDanforth/purchassshandl,bffda4245083c609362a7233e76e610a9110bdac,Cursor Agent,no-ci,False,,,,
+moshelog/stockagent-alerts,c2fe0dad58a4f02ccdaf4a386fc8730aedd3ed7e,Claude Code,no-ci,False,,,,
+arockwell/emdx,5f6534cb860709bb947f7ed84c45bc549ae84dc8,Claude Code,push-some,False,0,0,,not run (other)
+iamplus-trimabk/simflo-mcp-rag,bdb03dcec9faec22e35ffdd88fcc354a1455d227,Claude Code,no-ci,False,,,,
+setsuna113/Geo_process,f4ff02a6850f4ad620b29efe616ecd427846e105,Claude Code,no-push,False,,,,
+harmonic-society/refine-jewelry-reform,ed85d0455b5967938a88c9e01a78d148cc39128e,Claude Code,repo-gone,False,,,,
+haydencbarnes/jira-time-tracker-ext,9bf45ccc15407c45cf0374d61a5c6460b0ba2df1,Cursor Agent,no-ci,False,,,,
+adrianwedd/cv,f22395788e322691dd38905d2eab98430662119c,Claude Code,push-some,False,0,0,,not run (other)
+VictorBarreyre/jj-app,3941e8b57605b45521957f18224abb45b9ce3bfb,Claude Code,no-ci,False,,,,
+kunaljaykam/sakai,d390add0edbac568ee10fbc7ada2c7f0bd8d8d4a,Claude Code,no-push,False,,,,
+JLG-WOCFR-DEV/WP-Sitepulse,971b680cdc80f3cd5fbbd0ada9b29410f05650f8,Codex,no-ci,False,,,,
+jackyyang1121/engineerhubweb,a339df4da93185a12f4dea46991aa44f1bdf726b,Cursor Agent,repo-gone,False,,,,
+ItchyMichi/Holiday-Planner-JP,8ca376d6beada684ae5512bcfd930410a22321d1..d3683cbcd63ba972fedc17818761bd918e3c61f1,Codex,no-ci,False,,,,
+lukasmoellerch/bg-nextjs-test,bfde80aba05036161ab8417fedb37cf1e900cf41,Cursor Agent,repo-gone,False,,,,
+yamashirotakashi/technical-fountain-series-support-tool,361aadb0ddb5593ca82fc75b9622007ddd865f8f,Claude Code,repo-gone,False,,,,
+Rushil-s/aura-byt-digital-forge,b198d10a804a8f0a23b7d38d25f51d8bae94ac4d,Cursor Agent,repo-gone,False,,,,
+lucking7/snells,9aae3614d0200dbe83fffbe803ac4d60386e33b0,Cursor Agent,repo-gone,False,,,,
+aslldab1/Auto-GPT,83dbcd11e4f22a85dd68d1822c2009b34e1b9451,Claude Code,push-some,False,0,0,,config-skip (likely)
+MementoRC/aider-mcp-server,885674110efc373ffb40474bfa757c988a68b97d,Claude Code,push-some,False,0,0,,not run (other)
+asofia888/sage-love,150199ac6eac0d711d96f66799f60b918bd84b9d,Claude Code,push-some,False,0,0,,not run (other)
+X1Aaron/budget-app,9952d57c26be6e7fad261dc42159fac7fef5b976,Claude Code,no-ci,False,,,,
+arockwell/emdx,ea3032471ac94cfee25031e1319da5d648afa873,Claude Code,push-some,False,0,0,,not run (other)
+StraightUpSearch/niheatingoilcom,872d07c77125103421d3fa851b78a6255cbdc338,Cursor Agent,no-ci,False,,,,
+ryancinsight/kwavers,2840ce6d86f66f577dd0a650b9762b6b4c9ae8fe,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+asofia888/sage-love,fd76cd1468127301705e9fc3cc7db2a222570e8f,Claude Code,push-some,False,0,0,,not run (other)
+kiang/tainan.olc.tw,f510885f0df99744cb0d2f7b19ea266cec9162f0,Claude Code,push-some,False,0,0,,not run (other)
+Kvkthecreator/rightnow-agent-app-fullstack,c023703c52c4752a502bc0d6cdc42454e519002e,Claude Code,repo-gone,False,,,,
+kurihiroi/web-shell,1560a55e51213c179beb81ea3fc6ffccc05d46ba,Claude Code,push-some,False,0,0,,not run (other)
+TonPlaygramBot/TonPlaygramWebApp,2513932fd30eed579840f633909029136725c1df,Codex,no-push,False,,,,
+JLG-WOCFR-DEV/WP-Supersede-CSS,027c8a3384a8e3e9d8a6f2b0e861286a5ce92e26,Codex,push-some,False,0,0,,not run (other)
+MementoRC/llm-pytest-analyzer,99df40604adcbd8daadc0ca1611fc7726aa38efb,Claude Code,push-some,False,0,0,,not run (other)
+UltimatePea/chinese-ocaml,e2c7f266187b75d71ea580c13a13db18ac791875,Claude Code,push-some,False,0,0,,not run (other)
+MementoRC/aider-mcp-server,edae1d2e794262bfcacfa0e3b0d0dbd44b73a391,Claude Code,push-some,False,0,0,,not run (other)
+Challakruthika/banker-prediction,8493cc615c41afd76ee296fc341383d93a572721,Cursor Agent,no-ci,False,,,,
+hulaizh/finance-conferences,4c8de47c235b5c063b157e0097c4811228cad28c,Claude Code,no-ci,False,,,,
+bzsanti/oxidizePdf,2aa2fca2cd61524bb7872fac35928ecf7c971678,Claude Code,push-some,False,0,0,,not run (other)
+stack-auth/stack-auth,26c92163d089bfddfa399bb437037e19561a1216,Cursor Agent,push-some,False,0,0,,not run (other)
+alangunning/doc-ai-analysis-starter,85053d5d6332c84b46f4ad114d0795f6a0959ae9,Codex,push-all,False,0,0,,config-skip (likely)
+asim800/chatLangGraph,0c2d4d01e81573bc0f0a389779ca52737fe23e67,Claude Code,no-push,False,,,,
+nurkert/never-up-2-late,1aea85f0fce5cc378639072c2c403b5989226a3f,Codex,push-some,False,0,0,,not run (other)
+LionartBR/sirep2,7fb6df52b8a5591ae6dfc0064f5f7d23ef349908,Codex,repo-gone,False,,,,
+zalmanollech/Tangent-Platform,942664e52c14f1575ce9fa6232a737b4d786ef11,Cursor Agent,no-ci,False,,,,
+Goodgulf91/DevePolers,794a075264f28e3d7af31dda80ce5b7578d90ac2,Cursor Agent,repo-gone,False,,,,
+elie222/inbox-zero,4cdc31464aeb203991fa2a49ecab7310eaeae1c0,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+KristopherKubicki/norman,26db92298cc10462da5335aa1278482095c6390f..5cef1357102be42dacb3cf5e3548025cc139c2f9,Codex,repo-gone,False,,,,
+RyosukeMondo/cc-task-manager,ea1fc26bc88b74dbbaca1401ac03912d7c5284b3,Claude Code,push-all,False,0,0,,config-skip (likely)
+johnw188/github-issues-asana-tasks-action,873271d8b98a15f3ade75863fc990ce03abe683b,Claude Code,no-ci,False,,,,
+arthur-debert/txxt,4c9af7ad1868f37abf6b510795fd2c5270cce571,Claude Code,push-all,False,0,0,,config-skip (likely)
+arockwell/emdx,da1939a751254fb30aacd396f765720c9835ab64,Claude Code,push-some,False,0,0,,not run (other)
+rcbiscuitsbelfast-prog/MIFF-Make-It-For-Free,06ad9f42aea7430c60d51d08456bc189842ab209,Cursor Agent,push-all,False,0,0,,not run (other)
+Mohagag609/Curoser-edited-flask,02f71b709190399b685997b334eddb92107fd0e4,Cursor Agent,no-ci,False,,,,
+sukhdevr898/MedicoAI,cdbd5cd67e4295ff6f5172f1a12a73a7118808a3,Cursor Agent,no-ci,False,,,,
+naoto714714/browser-games,1570f60e30835f575df474dab773a7c35f4db312,Claude Code,no-push,False,,,,
+drquandary/Testingforlorn,16ea52afe49ccb944828aebf7eb54eb4e8bd0b20,Cursor Agent,no-ci,False,,,,
+thelarryrutledge/nvlp-app,c2cae5b690df1189188418be9eb70b510db765f3,Claude Code,repo-gone,False,,,,
+alangunning/doc-ai-analysis-starter,3d9d172fcd54822bbc6b5c52e4c65ee072c5b27b,Codex,push-all,False,0,0,,config-skip (likely)
+Thabonel/unimogcommunityhub,152eecb800ff7640532b9f8d718598bc2d99f159,Claude Code,repo-gone,False,,,,
+UltimatePea/chinese-ocaml,c824c76e9644f0f7438781eb07d82c67e36274bd,Claude Code,push-some,False,0,0,,not run (other)
+asafabramov/agent001,c17a776b582fee134fe93a98e9735b1e3b1a8fdc,Claude Code,repo-gone,False,,,,
+synergyai-nl/svelte-langserve,430824afa4c2361b9fbc1f3a1cda0585062bdaaf,Claude Code,push-all,False,0,0,,config-skip (likely)
+StraightUpSearch/niheatingoilcom,a52268e82e63d2b6db8a840bada4575262e6dd08,Cursor Agent,no-ci,False,,,,
+MontrealAI/AGI-Alpha-Agent-v0,7675a72f7cb261e8cdb875d3d4835fcaf2eb6b1e..cc41bc5727083790c933e738350a2c4d9d59ccfe,Codex,push-all,False,0,0,,config-skip (likely)
+vincentkoc/dexscraper,19450abf09b92d772db6aef219aea346856fd338..88f866b718b2225f59df577776ebc24015f4078e,Codex,push-some,False,0,0,,not run (other)
+kelexine/azubimark,d196215834a5966758e45b7d879778162a35f8ac,Cursor Agent,no-ci,False,,,,
+rhinos0608/codecrucible-synth,807fde4ff9f07fc78f680eb71921d7ed298d14ac,Codex,repo-gone,False,,,,
+lazur2006/finance-suite,bd3d8490c6286b661f6c15cbf26b3adfde6cbda4..6bf436a86dd0a4a70ee8307747669487f850bd86,Codex,repo-gone,False,,,,
+loraatx/loraatx.github.io,3a2db18007b56f4abc493e766ffb78d76ce09fc2,Codex,push-all,False,0,0,,config-skip (likely)
+jordanpartridge/jordanpartridge.us,573c76d36066e4642053d3cd6a68b9465546775d,Claude Code,repo-gone,False,,,,
+MementoRC/aider-mcp-server,e786cb7033226a5484a5f564492b5d1e3e9cdd33,Claude Code,push-some,False,0,0,,not run (other)
+kuzmany/mautic,9c6a190a80c34c08d1dcc3dd16c9e713043fd82d,Claude Code,push-some,False,0,0,,config-skip (likely)
+SatoryKono/ChEMBL_data_acquisition,6629b66ae7a299027ff4da1df1fef75e6afecac7,Codex,push-some,False,0,0,,not run (other)
+danieleschmidt/spike-snn-event-vision-kit,4d4d9116e95a734cd35fb0fce604bc27f04fceb5,Claude Code,no-ci,False,,,,
+pagclassic/INCOIS,393a20cb6d0a8aa0e973f20b5b2f1b0d21775a2c,Cursor Agent,no-ci,False,,,,
+Laurent-Pannetier/chassesautresor-local,1f8ded33b73af2db0f85640c0f07fbc6b23931b0,Codex,no-ci,False,,,,
+joseanes/gaslands-garage,f8afe0c4c12469f3180152de34b18978f9987b04,Claude Code,push-some,False,0,0,,not run (other)
+UltimatePea/chinese-ocaml,bfff55df568b3bcd41b1294a08224ef844e43d80,Claude Code,push-some,False,0,0,,not run (other)
+dmduran12/personal-site,2e3ce10b680c7fc2175626d4bb736be20e26adf5..f9cc7bcc44e26d9939527cf903c6cc9e40cada95,Codex,repo-gone,False,,,,
+jaumet/avook-pwa,f766d24f37dd640bf0926949503bdc1226ec3391,Codex,push-some,False,0,0,,not run (other)
+Luca1905/whatchamacallit,b11bd767d09a6614bcc5134ec392d5eadd9fec0e,Cursor Agent,no-ci,False,,,,
+selva77z/SoulJourneyV2.0,c68750784bac8a505494d3ad2b1ba2570911de9c,Cursor Agent,no-ci,False,,,,
+arockwell/emdx,80d58a834c69d5289c9ce1a10b7532aaf2c1743f,Claude Code,push-some,False,0,0,,not run (other)
+zenml-io/zenml,9285c4d6f96291cd93f79a7c2c3bbcae0c307be7,Claude Code,push-some,False,0,0,,config-skip (likely)
+zenml-io/zenml,e633564a088784b7d9029a270b02ce291aa44f26,Claude Code,push-some,False,0,0,,config-skip (likely)
+RCK777-BALL/WorkPro3,1929cb43aae819078ab4c91592a0d27f4a16a24d,Codex,repo-gone,False,,,,
+kunaljaykam/sakai,b8f0596cc2c8e7cc337966d1e2a7ba2e02d3ce46,Claude Code,no-push,False,,,,
+pyrex41/p_schedule,9ca94459e5a89640faf00275710a24ecb6af3cb3,Cursor Agent,no-ci,False,,,,
+jackyyang1121/engineerhubweb,220b3a2c287ba8f2c3764c342331ee2029fa561a,Cursor Agent,repo-gone,False,,,,
+toffguy77/mattermost,bfb15ab17905472628cb2069ac02c896e80e41dc,Claude Code,push-some,False,0,0,,config-skip (likely)
+Gibbbyt/Petabytee,48c8f04cb404f116c5e310f54a6d06326b8ffa1e,Cursor Agent,no-ci,False,,,,
+MaxwellCalkin/CUDA_SGP4,d908db4f85d2757702c3993c80d68594fa383870..96b01f992ab39a000721c82685596a8cec4b97d4,Codex,no-ci,False,,,,
+expressionneuroscienceinstitute/insight,ee2b9b5d110d8df1e488a45312eaa1d51800678a,Cursor Agent,repo-gone,False,,,,
+hirorocky/TypEngQuest,d5b16de15d331ac8923653ec148a250b6036d25e,Claude Code,no-push,False,,,,
+jonathan-politzki/your-memory,384eaaeed5ee18bd4fa0e50efdc1e4f6bacecb52,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+FastLED/FastLED,dceef76294a390c54f58b37c192ab0663bbd3fa9,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+MontrealAI/AGI-Alpha-Agent-v0,a42ae616c8bc640511db190d111c552bf969ff74..5076e5020608942ac3e4e9b1809b63eb743cc5cf,Codex,push-all,False,0,0,,config-skip (likely)
+cartridge-gg/controller,43b8c348a0f71ff5a042378e224611cb5487c2eb,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+david-devsecops/tech-signal-x,b058844596598c0ca3e9347816bf780d1a652cbe,Claude Code,repo-gone,False,,,,
+mhandousa/TacTecwebsitenew,cf95f5233f091e1e7e80a787ece6f900b2f2fdfd,Codex,no-ci,False,,,,
+ritty65/Fundstr,b1f10b640b17575206b39ec2e33dce5804d68592,Codex,push-all,False,0,0,,not run (other)
+Natangry/FantasyColony,90c3bcadaf292f3adfe6acccd4674c5ede2f104a,Codex,push-some,False,0,0,,not run (other)
+rasikasrimal/reimann-integration,39eb37b40919b6764958fb2bc9d8176a962a3821,Codex,push-some,False,0,0,,not run (other)
+aski-p/kakao-skill-webhook,c893468e78589670a40c2eb62151109e5386a39e,Claude Code,repo-gone,False,,,,
+anchapin/ModPorter-AI,2eccc4f0b2643d098529762f42aa5428694797c0,Claude Code,push-all,False,0,0,,config-skip (likely)
+Jumps710/cruto,424a130f42a60f7cbde0fc7a716524f2deae1a4e,Claude Code,repo-gone,False,,,,
+adamritter/pageql,6279d1aaa12c662fed7e0f5f604a6d86b9068af0..03c937d9ccd9473cb4f16fb722d0449a7ddf2641,Codex,push-some,False,0,0,,not run (other)
+kharioffeh/catalyft-performance-hub,5b451c2bd1f780f247257733b9abf3f190b00e7f,Cursor Agent,push-all,False,0,0,,not run (other)
+zstrangeway/ai-scaffold,89d4679b87d913c7bf008109e8873aaffe666196,Cursor Agent,repo-gone,False,,,,
+yarik-sg/atlas-taman-gpt,13e64e1d54389d2f08ac3d6339634b01dec48426,Codex,no-ci,False,,,,
+AnthusAI/Plexus,9d357d70a7b83fa02a96ba6c1da1360570928457,Cursor Agent,push-all,False,0,0,,not run (other)
+FXCOOP/wayzo,aead0b04421b5ea3d30add775d0deb237310b317,Cursor Agent,no-ci,False,,,,
+autonomys/auto-portal,e2a64a95de05eb19da18ab6f1c1d489bb43ffddf,Cursor Agent,push-some,False,0,0,,not run (other)
+arthur-debert/treex,51720925febd4d40c76b70a8335554b8761bc806,Claude Code,repo-gone,False,,,,
+Longele/FusionX,07a4c3c957d4ba72cf12b081be129b9287eaba68,Codex,no-push,False,,,,
+vibe-log/vibe-log-cli,b15990a184673ba40e83ea31955a4e82e674463a,Claude Code,push-some,False,0,0,,not run (other)
+Aman-Pandey1/PMS-backend,8fb8e3b5a77d90cbd512a9d986b739c029e15ee6,Cursor Agent,repo-gone,False,,,,
+arockwell/local_newsifier,159cb50128cb003a44961aa4df3218c13b106915,Claude Code,push-some,False,0,0,,not run (other)
+Luca1905/whatchamacallit,1b5bab8eada6f2c2f84bb73018ef542cdd58576a,Cursor Agent,no-ci,False,,,,
+kuznetsov363/key,1fcc638efc36fc804516eaf3f9c32fc936732bf0,Cursor Agent,no-ci,False,,,,
+acertainKnight/project-thoth,d665ca0ddc1a7aead2b87ed02c77792f50e73702,Cursor Agent,push-some,False,0,0,,not run (other)
+ashwin-ant/claude-code-action,3c6a85b54b18961be6af7495bd63c6df25b3eb11,Claude Code,push-some,False,0,0,,not run (other)
+accesstechnology-mike/drumclick.app,66ccaf63aaa18f99e91d842461bf928c544be85e,Cursor Agent,no-ci,False,,,,
+langfuse/langfuse,24c8966478f60a09c9748106c9c544c0712473a7,Cursor Agent,push-some,False,0,0,,not run (other)
+zackees/fastled-wasm,32182a45d8f08e519e1394df5c5792ab26226813,Cursor Agent,push-all,False,0,0,,not run (other)
+Chin2411/24,6507466b627e3e6ee1d6d1d98bc454f89d4cdba3..19f3bb2e388a5e8e7480823fd6ccf980f91126a6,Codex,no-ci,False,,,,
+arockwell/local_newsifier,d327654f19d55fe51e5491b91d48c9cfffd83e4d,Claude Code,push-some,False,0,0,,not run (other)
+wdberkeley/redpanda,5174aba6a9daf9dd6ee593c4533589d92e859de7,Claude Code,repo-gone,False,,,,
+RhettCreighton/tor,1604bc1d4978fb34dbbc69e6a6ebed5425137a23,Claude Code,no-ci,False,,,,
+pest88-spec/kehuntcuda,dbd314921c2e352d00a724a99995a0510a8d08a4,Claude Code,push-all,False,0,0,,not run (other)
+WouterArtsRecruitin/prompt-gym,e0c8196e4c7d6c357fb40d556f47595e998d8221,Claude Code,no-ci,False,,,,
+Duartois/Duartois,1068a5d8d373c924ecc51e8d4a17630bd2e83182,Codex,no-ci,False,,,,
+olliethedev/ui-builder,759add3a3095ac29aac7cf703576eff30a2a002b,Cursor Agent,no-push,False,,,,
+tmlittau/QuASAr,c72eeb8124ea06a77cb28a159e0ea7724efa94d1,Codex,push-all,False,0,0,,not run (other)
+ARB4ME/arb4me-unified,41d748407cddee27a6446af6c699d9ad370997ee,Claude Code,no-ci,False,,,,
+charlie0421/picnic-app,563f166c01f2217f741c6f08a77af61535e19beb,Cursor Agent,no-ci,False,,,,
+you-sk/simple-3d-maze,577b835b549a1b19a923ec3b3436110c65235f51,Claude Code,no-ci,False,,,,
+asedra/dex_agent,5ea730cd7dd50e85c42c8370ae015d1ab859c81d,Claude Code,no-ci,False,,,,
+limitedcoffeetime/algebra-app,a12b2698cdf3e4dad3a0e4de34a63611a3e9ebc3,Cursor Agent,no-push,False,,,,
+Zhaal/JDR,1cb7f11345af11ce091afee536c9e1832bad8a18,Codex,no-ci,False,,,,
+MinBZK/poc-machine-law,15556981ffc52a4c20c38d193c1a8ce8805adf05,Claude Code,push-some,False,0,0,,not run (other)
+mengw15/texeraFork,75c69ed0154f63df5dd3b2680014eaa918878cfe,Claude Code,push-some,False,0,0,,not run (other)
+CMU-17313Q/nodebb-f25-sickfault,4b7549560e4eee23d8241431a5c63a98666741ce,Claude Code,push-all,False,0,0,,not run (other)
+HaymayndzUltra/AdvancedRules,a27e1f1cd88e11ad9e4dde1d446ca953df4b76cb,Cursor Agent,push-all,False,0,0,,not run (other)
+robbrooksddm/get-card,520f02239d3adbd3ff8a6636c72db702cc097ab5..e2b4ee6ea6548f4a4c058ee755cd5ab642e5a8e0,Codex,repo-gone,False,,,,
+juandymc/ml-greeks-pricers,3ff6b1f551631d54f6969f108f6d17091188b1a0..1935c988d1964ea2ebc7fe30c7198b550b3ee3b2,Codex,no-ci,False,,,,
+asshat1981ar/project-chimera,a880cbe4b88934bd584aa11213de960f86b72802,Claude Code,push-some,False,0,0,,not run (other)
+aski-p/kakao-skill-webhook,fdc12f74f9698f86fd06703918ba7d50c37020c0,Claude Code,repo-gone,False,,,,
+jordanpartridge/jordanpartridge.us,74ccc236d68741feff8f3e159adcef095df389ba,Claude Code,repo-gone,False,,,,
+Hugo9809/camera-power-planner,61a4c6207710caf4199fb6594b379f8b2eecd541,Codex,repo-gone,False,,,,
+aski-p/deadlock-new,512e0ab4b3cb3fb15f5cbcd74423d889ec67db86,Claude Code,repo-gone,False,,,,
+sagearbor/archiveProcessingAgent,16a4ab2f2f73a6266f848f7de323dbd723f59554..5fc9be7a59bb91eaef1de9bd3b8e4820df3f4ce8,Codex,no-ci,False,,,,
+astralblue/gitig,26d0a95f1f19624ae5b8f794298be02e7b38b64c,Claude Code,push-some,False,0,0,,not run (other)
+anchapin/ModPorter-AI,86bd2cc777a8d84594c6a90c41948a76d342af4a,Claude Code,push-all,False,0,0,,config-skip (likely)
+bastelix/sommerfest-quiz,8b4a046cdfbbe524f59fd3c8c4be14a1fb2022cb,Codex,push-some,False,0,0,,not run (other)
+joseanes/gaslandsgarage,0ca32d2a4d2c05667d2720656db3a2fbbd6277a6,Claude Code,push-some,False,0,0,,not run (other)
+UltimatePea/chinese-ocaml,20bcba8a1f735c594f42e78b502e7d1e96dda61d,Claude Code,push-some,False,0,0,,not run (other)
+ElenaRevicheva/atuona,15dfd1753633a5e12bd5f1e99a685dfbcae7addb,Cursor Agent,no-ci,False,,,,
+aski-p/kakao-skill-webhook,660809de1bf08daa680c52c9d3bb000b894b0479,Claude Code,repo-gone,False,,,,
+dmaher42/kids-chore-tracker,c60472000044b0672a79ff1d01f46be369d083ae,Codex,no-ci,False,,,,
+vladimirslife/new,2c1ad6c2c1bc124e3f29bf0c676eb921d22cdf66,Cursor Agent,repo-gone,False,,,,
+WithModulabs/n8n-mcp,8fd8c082ee8fac37010323f638af94321cfd2e97,Claude Code,push-some,False,0,0,,config-skip (likely)
+tishun/n8n,8f60b52533878a8c43b1985243787ae8f8e7a0f5,Claude Code,push-all,False,0,0,,config-skip (likely)
+vaxann/apartments,ad346c67a625f396a8e324a125e4aa9973185d50,Cursor Agent,push-some,False,0,0,,not run (other)
+Juan-BMR/OrganiChart,424893d1b1b41a839f25e52bb5882641b5848bf8,Cursor Agent,push-some,False,0,0,,not run (other)
+assassinliujie/VideoLingo,8bb77b9c2092310c0dcf2d5d7ec45e24fc2b7cfd,Claude Code,repo-gone,False,,,,
+MementoRC/aider-mcp-server,a7d532dc0fb02c2d54af8267762825949fbfadfb,Claude Code,push-some,False,0,0,,not run (other)
+synapsecns/sanguine,dd9f0a3d4f68c9e3a45fa78eb21477985e6ac174,Claude Code,push-all,False,0,0,,config-skip (likely)
+melodyfschwenk/dissertation-study,3ebe72197b56c036b89c82ddba8852f8d3d21ca6,Codex,no-ci,False,,,,
+goofmint/sheet-db,5b60061c55ac950ba482d60194c761fd2a4cfc7e,Claude Code,no-ci,False,,,,
+RyanHuang781245/UO_MDR,18425078b20ab22be5d226fd34c86023c9f6614f,Codex,no-ci,False,,,,
+nathanvale/orchestr8,8bd1d048efc38264a0505996b223cb95705744b3,Claude Code,push-some,True,0,0,,agent-skip
+sheacoding/Pyra,adae878a9a156791dc5830ddc04fffbe207ffb58,Claude Code,no-ci,False,,,,
+ajayrakde/github-kanha-210925,0c4d9eaa653a96189d8cb50b53a6c6bdb4112157,Codex,no-ci,False,,,,
+willhs/footsteps,0e23944c623afa07883b0ad15ca176059645c33a,Codex,push-all,False,0,0,,not run (other)
+GeorgeWebDevCy/gn-password-login-api,a77b55fda5b0b3ee056026023ae25f48b55e98f1,Codex,no-ci,False,,,,
+time4Wiley/learn-to-think-basic,1e651ffc06fb84bdb90d59d6e5c8fe62c60a38c3,Cursor Agent,no-ci,False,,,,
+psokolov25/VisitManager,be282101725d2522af9fb1be5a526cd84827af5a,Codex,repo-gone,False,,,,
+dalepurvis1991/agent-swarm,5970095cd5bcf9960e1f0417e08daa673651e21f,Cursor Agent,repo-gone,False,,,,
+anchapin/ModPorter-AI,57f0a5cdc338121c88ebdab9716f748ea43ab271,Claude Code,push-all,False,0,0,,config-skip (likely)
+happy-3/GPS-Logger,ee92519415013c3f46f3cf2945cdbb8bef56f66a..7e47a354cbe66b85f1d41f154776e9d6586f1d66,Codex,no-ci,False,,,,
+tmlittau/QuASAr,02c8f57770b170f518807a56c7431429c78a096c,Codex,push-all,False,0,0,,not run (other)
+TonPlaygramBot/TonPlaygramWebApp,b79819aad8b5d40eaffb92cd6cb34aa2cc67e6fa,Codex,no-push,False,,,,
+cosemurciano/bookcreator,959c5da5a7f8abdb9ee4aca106acbf92225e1025,Codex,no-ci,False,,,,
+asihuas/PLUGIN-WA4U,bba0a4ae335daae93b0b659c92b686a2d218ef2a,Codex,no-ci,False,,,,
+joseanes/gaslandsgarage,f3290b1fa733d195a5006b02db3497af15a18252,Claude Code,push-some,False,0,0,,not run (other)
+nurkert/porticle-gun,9969f5c03539b240c3c0141eb30a934754fd0608,Codex,push-some,False,0,0,,config-skip (likely)
+Lumiwealth/lumibot,805e7b74c5ce85edffd7b09916a4afe63f9758ae,Claude Code,push-some,False,0,0,,not run (other)
+garryshtern/network-device-upgrade-system,40f102e4d819d66c0881d757d576b39dd7c57e68,Claude Code,push-some,False,0,0,,not run (other)
+ashwin-ant/claude-code-action,907b3d8bbecca6b022f6b232d628c82a430f0664,Claude Code,push-some,False,0,0,,not run (other)
+ryancinsight/kwavers,1faf81c0dadbd626a6db5eff3fea68556f2b5d03,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+XOXNO/rs-lending,8314cb9588bd92ad1c35fad27f3a587a85586878,Cursor Agent,push-some,False,0,0,,not run (other)
+arthur-debert/txxt,5c946775e31ed24aae771e4a576daa360aef5ba0,Claude Code,push-all,False,0,0,,config-skip (likely)
+Vicmoou/Bookshelfy,dfe861750433a847e17f2916281b47497cbf3276,Cursor Agent,repo-gone,False,,,,
+getsentry/sentry,46384eb2509c5ff8cdb1fad3e4420bafefeeb829,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+asce0110/aimagica,c26d1442cd61d6dea56d91181c0793334b4999d0,Claude Code,no-ci,False,,,,
+appydave-templates/starter-nextjs-convex-ai,3d457a37cd479b8bb6fb374ccafe069480eed353,Claude Code,push-some,False,0,0,,not run (other)
+remyroche/Ares,40e0bdbdb7d21e84d50d6466c10496fb47c90f8e,Cursor Agent,push-some,False,0,0,,not run (other)
+stanleyrya/chunky-dad,b0b188955719280e0ad62d7e4144f9a823a5ec26,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+ai-enterpriseai/vault,9bbc7020256cb56ff598c539104d40e3a1104396,Cursor Agent,no-ci,False,,,,
+thakoreh/code-visualizer,ea780b38555233cb9bfaee417fd1a057e062cc5c,Cursor Agent,no-ci,False,,,,
+jahongirdev1/TestCa,fc1e7bfa131062f93b069b82d7b0fd0eab86d319,Codex,no-ci,False,,,,
+SirSuhayb/sun_age,1450440a2a502218a793fe8b9ed06141f1fbef10,Cursor Agent,push-some,False,0,0,,not run (other)
+dummythical/Jollibee,e45ce4030003d460c6423fd2cd83f3542529ae67,Codex,no-ci,False,,,,
+umutkkgz/KAIRA-de-tr,b81d70519564302eb6f283ac44c7b5e0dcb39762,Codex,no-ci,False,,,,
+remyroche/Ares,151a3786bb5485f567f82f4e4ca9620759ae2fee,Cursor Agent,push-some,False,0,0,,not run (other)
+liuguanlancy/thesis_lancy,6f77a9397e006b1be5e4e28b047b73f2e1d87b1f,Claude Code,no-ci,False,,,,
+sunyushuang/cr-test,405a65b1309a97c3ccc2faff25784a1da049727a,Cursor Agent,no-ci,False,,,,
+jordanpartridge/jordanpartridge.us,ff5346120d0c47860f889255496b6eea1cb1052b,Claude Code,repo-gone,False,,,,
+vmf20288/footprint,99e659242ba5b338c32e07570d489a3c4405f0b5..cd50b5e92a78ab05d1dd45191532facae84fc1de,Codex,no-ci,False,,,,
+MaxMood96/gitpod,a736c1b83bd781786af0da705d0acebabfba7862,Claude Code,push-all,False,0,0,,config-skip (likely)
+splanck/vento,e59b27d12773a6a94aad3aea753191e5726edfa7..568cb87f52ae140b065761f289b827ce836acea2,Codex,push-all,False,0,0,,not run (other)
+FXCOOP/wayzo,d46da4a1df3ac7ec541fbd1351e0c18c4a32f30e,Cursor Agent,no-ci,False,,,,
+max14051993-coffee/.github.io,236fb0f7765eae9d13a236c0a32f4ac914585a3c,Codex,repo-gone,False,,,,
+pranav1999debug/MyCodes,5897de9a669080f849bd9e81de32004b8a237285,Cursor Agent,no-ci,False,,,,
+im-danyl/shutr-studio,c4012ee0846a01a6d265d784acd72dd99e5823b5,Claude Code,no-ci,False,,,,
+scottmsilver/trail,e96775a6ee5a3705be7ac6499aefad781425f9ba,Cursor Agent,push-all,False,0,0,,not run (other)
+asim800/finchat,28d84c4039baf470a5a08049908457412b660e53,Claude Code,no-ci,False,,,,
+sympy/planet-sympy,d347c63b1e780e0d33b1b59aec634cff095150d2,Claude Code,push-some,False,0,0,,not run (other)
+Rih0z/Miru,26a59b865bcfe10928200da0644ded5a301e9835,Claude Code,no-ci,False,,,,
+pavelsur07/app-service-finance,635bfcb78f4472ab5d63b53687253e5a36c25ede,Codex,push-some,False,0,0,,not run (other)
+getsentry/sentry-docs,536b500d267b7a273b55cd19e75e87e761fe8f62,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+thirdweb-dev/js,376bdb23d22eeaccf4fa96f82e312c3a62cde518,Claude Code,push-some,False,0,0,,config-skip (likely)
+olatunjiezekiel21-netizen/Seifun,e8004312044d78e4357f8814fe992f7bcf4d497e,Cursor Agent,push-some,False,0,0,,not run (other)
+sudoahidalgo/CNs,5406ab70de157c638c211f0f06d22dc49c62b7f2,Codex,repo-gone,False,,,,
+asce0110/aimagica,c5118550535324e34f5445378f5490231213a192,Claude Code,no-ci,False,,,,
+gravishankar/SATify,7c304cec17fd02e9cb16cba8a9806887efd5a1cf,Claude Code,repo-gone,False,,,,
+ferrarif1/RoundOneLeger,53fb5535b6b3cda2ac92df2fb4de0a88cd279dac,Codex,repo-gone,False,,,,
+ar-io/ar-io-node,52ac780e8b9638d97ffb3af7a6495cc6cb13d332,Claude Code,push-all,False,0,0,,config-skip (likely)
+alexjbuck/rollcall,ef5aabb403a4acff7398da56add7dfeb3b9265f4,Cursor Agent,no-ci,False,,,,
+asouza/jornada-desafio-checkout-hotmart,4d4edde5a5e931ff920adb6834a7447a44135f85,Claude Code,no-ci,False,,,,
+Soraclee/eas_render,ba3a8798a65db438fdd3f3bd9d3a4ee4ab731496,Cursor Agent,no-ci,False,,,,
+fedeinigo/preciario-web,0e0795d7b85d80724975a673502dfd5179eec934,Codex,no-ci,False,,,,
+b-vitamins/energy-transformer,526a12a01612333b7959114cbae6ba8700af89df..4d431b00e809885573a2db0459d2a2adcd57883d,Codex,repo-gone,False,,,,
+arishboteco/Inventory-App,547486b2250e11dfa576d8409d80e402e37b9168,Codex,push-all,False,0,0,,not run (other)
+SebWell/shadcn-form,75cc4fb8793fdc8e8d4c5dc7ef9c70ea6a1b1ca5,Claude Code,repo-gone,False,,,,
+bopoadz-del/diriyah-ai-demo,27179b7da6dcabf544af6b76e36ff5d9d47d8269,Codex,repo-gone,False,,,,
+HD220/project-wiz,64a5a4e1338d495ba6d4474b02ade350b08cb83a,Claude Code,no-ci,False,,,,
+Kazgul1987/PF2e-Combat-Log,57e4651476da7d99d7218a5a158c0b508939148c,Codex,no-ci,False,,,,
+whitelabels89/magicmirror,734a07e944e6ccc0cc1db142fd2360876f4b9cbf,Codex,repo-gone,False,,,,
+plusplusoneplusplus/shortcuts,ebe2803c1c40789878ac92e3c55a95d0d0ddf590,Claude Code,push-some,False,0,0,,not run (other)
+devyjones991-ai/inventory-app,fabeb013415e3f6ac855df72c521e020baec9700,Codex,push-all,False,0,0,,not run (other)
+davidnettles25/nad-app,cc06752c94b96912fd12b2b683bb8f0630586915,Claude Code,no-ci,False,,,,
+expressionneuroscienceinstitute/evolve,f74a45e3bab74913a9d14fed7d2becb6aba25b9b,Cursor Agent,repo-gone,False,,,,
+RCK777-BALL/WorkPro3,145a686442db965f310909b3d9060f6de58e0d77,Codex,repo-gone,False,,,,
+tdespenza/grove-ledger-x,76623895f4ff6f7449a719f612d75068228d83d8,Codex,repo-gone,False,,,,
+Rand-Cat/tldraw,1d46ba21a04dc317546c03a11b74c1752e050eab,Codex,push-some,False,0,0,,not run (other)
+hoshdog/threadr,833e10839aa77a13d0b35ae72de90802d3f7be16,Claude Code,repo-gone,False,,,,
+MartianDominic/memecoin-trading-algo,cf58f735cdd3d168e95c57988bff1b23f98604b2,Claude Code,repo-gone,False,,,,
+otosorapapa/takken_3,8a41d4558f6386b43a2c3a9269e650ab11022306,Codex,push-all,False,0,0,,not run (other)
+Leznerr/mco2-flood_control-r,9a10d792d438e46a535c2cddca7022aaacd2b655,Codex,no-ci,False,,,,
+Zion-Holdings/zion.app,dede46221104e76a79e50332b1167dcbbb14d154,Cursor Agent,no-push,False,,,,
+syjn99/prysm,11ca766ed629723ad185817070604f96db89e9ac,Claude Code,push-all,False,0,0,,not run (other)
+hellasleeper108/malware-detection,9b8da18a3c1b2eac8f9bdaa853dd9993357e6888,Claude Code,no-push,False,,,,
+PvtMilo/WMS_demo,642f2d6ffb19505cd37b02ae1528698a32a4b394,Codex,no-ci,False,,,,
+lazy-fortran/fortfront,c21ab60e97a641c01920e58d8ebe012571548472,Claude Code,push-all,False,0,0,,not run (other)
+loculus-project/loculus,a3ba1c2dd3a8f2d06b889797c988fe5b3f36ff7f,Claude Code,push-all,False,0,0,,config-skip (likely)
+somatothing/sparky-under-auths,60a0296c3cecdd0fa7580246159e170b2cb76abe,Cursor Agent,repo-gone,False,,,,
+Teirdalin/Precinct-DebugTools,4d3aae15e2f92083567371cd3b608189a97f1cd1,Codex,no-ci,False,,,,
+asa1984/dotfiles,045606c6c8a2781ff979cfb9a4c81ff32b93f319,Claude Code,no-push,False,,,,
+ptbandeira/kapunka-new,5365b32b62d4e00282f08d1fa6011bd801fe9365,Codex,repo-gone,False,,,,
+qgec-n8n/DC-Performance-Coaching,880aec3d3c25bfc32d6fc2e252dfe088c07a7538,Codex,repo-gone,False,,,,
+ItchyMichi/Holiday-Planner-JP,8aae146ee58a8b942bcc510e1a1f559e7cd8568e..a0f6104cda98c30639c11c37eb0779879f2d1886,Codex,no-ci,False,,,,
+irfndi/ArbEdge,fdd9184c0943d599b0fd29ce7c3bf1784e9ef4ff,Cursor Agent,push-all,False,0,0,,not run (other)
+Rih0z/Fitloop,3dbcdcb75ae1ff2ac171ef2bd7ebd1bfe3fac0c8,Claude Code,no-ci,False,,,,
+fatoslala12/capitalrise,ce5970fa8d7a461ba5aee2bbc970443b5e374776,Cursor Agent,repo-gone,False,,,,
+victorjgomez/Challenge-Library-Reservation-Notification-System-Spring-Boot,ce4850e9a038648cceb91168f40d644f5a398209,Codex,no-ci,False,,,,
+adrianosoaresx/ProjetoHubx,60256fa059ebebfeb5205d1d6fcf9cac6e042872,Codex,repo-gone,False,,,,
+kuzmany/mautic,b8a53b746989cc1c69012fca6544afa69ff33c32,Claude Code,push-some,False,0,0,,config-skip (likely)
+at6132/sim,8bf0fbaed0803d9676165e6dfe3674a27be01733,Cursor Agent,no-ci,False,,,,
+cnrosu/AutoHelpDesk,8011f96c707bebf1dcf444a450e0dcbd58360ba6,Codex,repo-gone,False,,,,
+DandaAkhilReddy/ReddyFitClub_Website,2ef8c8c5655b8b3da922503673f253caac95136d,Claude Code,push-some,False,0,0,,not run (other)
+lprhodes/cht,5c8c8496b34ac14bed59fb2a14611b60f944ec1b,Cursor Agent,no-ci,False,,,,
+jordanpartridge/jordanpartridge.us,be01482f2b325536f766854c200669bb451d32d5,Claude Code,repo-gone,False,,,,
+Meziane-kettouche/ERM2,a7a26ec12ad49cc034f7d8603c0c90d4296baa0b,Codex,no-ci,False,,,,
+BudgetAppV2/karmacash,abe70a40a69e1a92d382a9c38ca39f0de267d6d6,Cursor Agent,no-ci,False,,,,
+NotINeverMe/stig-auto,b44bb8401c45c3ac89db118badeff789b4999363..ff0c8a4e1049549f1a5b125dc709edbfa7a64cbc,Codex,push-some,False,0,0,,config-skip (likely)
+okimar42/Sentiment-Analysis,7e05f77ca133c73ef28e8653e99769a6ff121f7d,Cursor Agent,push-some,False,0,0,,not run (other)
+krhebbar/ui,c20a317da50e7c778dba56143c8b6e4943238252,Cursor Agent,repo-gone,False,,,,
+Nadanalogaa/Thillaikadavul,28fc7d0f3583e7075c5bce14d2b199047a6d6ed3,Claude Code,no-ci,False,,,,
+appydave-templates/starter-nextjs-convex-ai,b5d8205e265d7a836ee0a73e523210159f5a4c05,Claude Code,push-some,False,0,0,,not run (other)
+nonstopjazz/ilearn-blog-lms-on,d36021031c1fa81f769de3a4755166677d3fd6a5,Claude Code,no-ci,False,,,,
+radixdlt/radix-incentives,b5b552f09da428c94b0ead57ab7102db79f1f617,Claude Code,push-some,False,0,0,,not run (other)
+MementoRC/aider-mcp-server,f6c920b58ba7b668066005d82784c9cd11e31d7f,Claude Code,push-some,False,0,0,,not run (other)
+boeightai/rubiks-algorithm-translator,8e5a03fc5ed5c32aaa5622fd30887add7474211e,Claude Code,no-ci,False,,,,
+OperativeX/processmind,129da6cf985d2ea420351798dee977e5be93b014,Claude Code,repo-gone,False,,,,
+Jakedismo/KuzuMem-MCP,e0e2c6e7cfa455118209014520e661fd58c0d334,Cursor Agent,no-ci,False,,,,
+tkgshn/ocr-test-public,216c13c33cd9a3c7b0fa9800f17798dc02821568,Claude Code,no-ci,False,,,,
+liam-hq/liam,59c7aef8ff0f47608b42b68a4827b7c3a43ed16c,Claude Code,push-all,False,0,0,,config-skip (likely)
+MementoRC/aider-mcp-server,8c38c4931a500949ec125a3367857fa5b6d2e790,Claude Code,push-some,False,0,0,,not run (other)
+tigrisdata/tigrisfs,5911c2d76967cebc32ef0a3ccb34984fdca54115,Claude Code,push-some,False,0,0,,not run (other)
+grandcanyonsmith/cancel-flow-demo,89a65116674a91e0f5d358571ce183acaa56a29c,Cursor Agent,repo-gone,False,,,,
+kwbts/citebots,a7f7d260e25fa514e6bd544a3211e160dbff0b1a,Claude Code,repo-gone,False,,,,
+JOTIBI/MCServerinstaller,c540fda8d82dbbec09cfc2ac9b549471adeeb641,Cursor Agent,no-ci,False,,,,
+oven-sh/bun,9a3d5207b7034f5e58f2b108d24d88d39c0fcc5f,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+is0060hf/qa-web-system,d3f1fb81459c2a4bb4f57c2e203ee6408707c2d6,Cursor Agent,no-ci,False,,,,
+kasperience/kdapp,20a3e1a88579d35499c28c3b73bf7f52554f0c3a,Codex,no-ci,False,,,,
+asd54035403/ad-platform,4ce95055ef8346e88b20409ec22496bf53b49f30,Claude Code,no-ci,False,,,,
+adamritter/pageql,5b548a3a6cec5fbbd501254a6e7a359f88286db3..3f617c1141e6614982e6212be11639c68657efd7,Codex,push-some,False,0,0,,not run (other)
+franpass87/FP-Newspaper,80ec5350563c87998114d27cfbcbb836a4c13944,Codex,repo-gone,False,,,,
+sadique-zangoh/helo,b0647ca6237661bcbd5c39014c19b25813008a2e,Claude Code,no-ci,False,,,,
+lazy-fortran/fortfront,898beb8a0f951143eda2b570e174b3171e5aa708,Claude Code,push-all,False,0,0,,not run (other)
+arvindeva/sortr,83d74716e3a80d914afb8a5dba7791c84f44dc1c,Claude Code,no-ci,False,,,,
+melasser22/newLms,39b28dc937a619d9dbf01f276c3e87220e29dc17,Codex,push-some,False,0,0,,not run (other)
+yeboc-tech/dasy-web,4da74fa01dd792f4a2cf828be42d01c4d5ef8371,Claude Code,repo-gone,False,,,,
+joshuafuller/locutus,3c95ba0345b3a23a94cce148c3ba87e54e976865,Claude Code,repo-gone,False,,,,
+thekingleo527/CyntientOps-cursor,f13a7338308e8997b635aa809b1a54c0b5bbb841,Claude Code,repo-gone,False,,,,
+tisayama/rsudp,3c7077a0c3efc2fd99b97e1f68cd2a33361dd993,Claude Code,push-some,False,0,0,,config-skip (likely)
+Deimantx/IdleJules,173378f19693a80434474da334f96aa6d5d6b61c,Cursor Agent,no-ci,False,,,,
+getsentry/sentry,ba64dd511f246f5ae90f2fdd256b6bba7dc0698c,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+luisfelipesena/sistema-de-monitoria-ic,3aec4038e0e7c191f285bd52b62d7592fc07c2ad,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+ItchyMichi/Holiday-Planner-JP,71563ef21a5f8734957ee5a64dc5b43fcd4fc0a6..00c536fec55568e21c84a1be59c1d3f172037af1,Codex,no-ci,False,,,,
+satoshi-kemmotsu/blog,cbbe42d01b217546a039f067bf9fce7531647e60,Claude Code,no-ci,False,,,,
+ncomputers/vms26,3bd1b5d482481d52964c0d5877619b47b7c71638,Codex,repo-gone,False,,,,
+adrianwedd/cv,031b91a12df03b1e271e5c20b9569fe5f4d10cfb,Claude Code,push-some,False,0,0,,not run (other)
+DaltonCalford/ScratchBird,44fdc5cde457acdf8ea8710955279ff4e74605bf,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+eunwol1991/eunwol1991,3d7455d2e0f6561559541b15f240f1c78e76304c..57752b5d7ef2c412a1993a0a92880b4e335bddec,Codex,no-ci,False,,,,
+osmond/flora-science,8ddd1d5fed2ad687bdb71ad9ac634cd582285a30,Codex,push-all,False,0,0,,not run (other)
+xk44/comfy-journey,be06c7bf660f4414d36a09bb1d586b687e4c8784..7dd84098309b7f4156bb9e11c3014e435137320f,Codex,repo-gone,False,,,,
+philippedubost/reviseo,38d62b282bb10bdaaf3e8044f9a566acc89686cf,Cursor Agent,no-ci,False,,,,
+BLKOUTUK/news-blkout,6101368229e6446c4fe0823abac270a615cc7370,Claude Code,no-push,False,,,,
+kenjireds08/bungu-squad-arena,410c58bd84587943f447cc30e0d8be10c0ee7433,Claude Code,repo-gone,False,,,,
+urstory/wow_addon,3410acf514563b12c4deb0ec9ebc54ccbfeb23ff,Claude Code,repo-gone,False,,,,
+ashrafosman/deltasharing_function,f5b336c9f968349507a90f7519969bd79746a134,Claude Code,no-ci,False,,,,
+rossy8417/kamuicode_meta,715f37ed765fc3b720666e02472a17d8843f22e5,Claude Code,no-push,False,,,,
+QiMata/ansible,8294a1d045d8fe86dd1a463eb185ac9cb00bc14a..07a950314a0ce4151ebaea3e348099522370cc38,Codex,push-some,False,0,0,,not run (other)
+aalyae/plan,2f814d4b68c20ff2ac831246d2f514319e2fa3b4,Cursor Agent,no-ci,False,,,,
+ksinha49/scout,c9b9da897412a33ca490a1eaee524c2ba8754b53,Codex,repo-gone,False,,,,
+qushbdug/Pottagrm,ce22092f4fdf003dafdf8585ec5c5f05493b80fc,Cursor Agent,no-ci,False,,,,
+Kelfezond/creature-battler-bot,1d683f3369312bc8c0a89e56076bf5b5ee53ae50,Codex,repo-gone,False,,,,
+splanck/vento,8125578531c11e706ba1a5e1308c8378632ddde4..321a3c208741e5434f75fb225e2cecbcd3a08359,Codex,push-all,False,0,0,,not run (other)
+kojjob/ofie-web-api,5c8afa3f30f8e67809c7876ed6c6f2515803b867,Claude Code,push-some,False,0,0,,not run (other)
+asdf03/memo-todo,92b6e5b24ee674b2ef4df2fe3f9fc13abbe63dba,Claude Code,no-ci,False,,,,
+lilyxseo/HematWoi,9c96f45659205d86afed0c5d119745278533da3d,Codex,push-some,False,0,0,,not run (other)
+ceedaragents/cyrus,286ec77ed1f61cf774efa0d74974200efd4a2acd,Claude Code,push-some,False,0,0,,not run (other)
+YeudaBy/crispai,182014b1d4dd04cc3d1a9282ac5913d954fb9b0c,Cursor Agent,no-ci,False,,,,
+wassimsalib/superset-multi-tenant,4a556f4ac46cfcb8abaa49afe8c966f749842335,Claude Code,push-some,False,0,0,,config-skip (likely)
+guysolan/thetis,e3331025512b5bda88c86bb9978883ea2ec74d44,Cursor Agent,no-ci,False,,,,
+mattermost/mattermost-mobile,974f2419ef041c82ec75b4b71d0f9336296792ff,Claude Code,push-some,False,0,0,,not run (other)
+dsigitovich/learnus,0cd8713df96077eb07592a6ef61a40e5c31c4bce,Cursor Agent,no-ci,False,,,,
+Tapedynamics/landingpagephoto,afbc6660114cddf578a9db1182e72dbfdeb5a340,Claude Code,no-ci,False,,,,
+tribe-taiwan/restaurant-roulette,5921da5cf696c718a32147b307c03557124ab853,Claude Code,repo-gone,False,,,,
+mail4arasu/tradebot,a4bb9b3247aafa1361af417ba013c9ca310a785d,Claude Code,repo-gone,False,,,,
+Fr1ngg/remnawave-bedolaga-telegram-bot,f420e07a24541b1c8e2a8e9d7d014c27228f963a,Codex,push-some,False,0,0,,not run (other)
+debbieMary/test,c33b1f28963d575ce5847d97edb44029cb09035d,Claude Code,no-ci,False,,,,
+Davinci444/sigma-project,dcb2c5dd3c7c368ebf79734d6773e21f2b8cdf1c,Codex,no-ci,False,,,,
+vltpkg/vltpkg,f37eea81072ed56eae65eb54e7114b28a75026e1,Cursor Agent,push-some,False,0,0,,not run (other)
+privatescanbv/krayin-laravel-crm,a5b9497e38cc90137e4d43266b51632f566ac1d5,Cursor Agent,push-all,False,0,0,,not run (other)
+skojaku/adv-net-sci,007803398f29463c825f13c680936f94bbed9ccf,Claude Code,push-some,False,0,0,,not run (other)
+kenancosic/eRents,8cdb95390649b99449720c2996f495a9c219fe14,Cursor Agent,no-ci,False,,,,
+MontrealAI/AGI-Alpha-Agent-v0,ebd9c541c8327d25197dac20874e8fdc27f05775..8d4265479c27ad37641f7488ec3945e8d98eb5d9,Codex,push-all,False,0,0,,config-skip (likely)
+arockwell/local_newsifier,ea8c1e14004fbee634cbe8da35bc38e4e74abcf5,Claude Code,push-some,False,0,0,,not run (other)
+asce0110/aimagica,016a0cbacf6b36d09098593161a1e239d13ab379,Claude Code,no-ci,False,,,,
+SRHSoulja/piptip,4a2098da9a64162f9410bf4d88ed4f24489ee857,Claude Code,push-some,False,0,0,,not run (other)
+alovladi007/louis-antoine-portfolio,f0f46dc32974fe13661a264f963e3dd0769338c0,Cursor Agent,push-some,False,0,0,,not run (other)
+bbuchsbaum/manifold_hrf,c7e9aa6d8f639e1950b13c0ef5e87581055d451a..e7054d4b5b220d200e4b78e9d0793785300de557,Codex,push-all,False,0,0,,not run (other)
+orhanagirdag/Praat,126f47feb682e696a9ce31de8210730447e7e18e,Codex,no-ci,False,,,,
+Wesius/minions,db1bab2f6efe7439b857cafa6482308ac3a244d1,Cursor Agent,no-ci,False,,,,
+cryptosaverdiamond-netizen/linkedin-kpis-ext-,158461b02a8d3f1695cf4738eef09e09b2f6faba,Cursor Agent,no-ci,False,,,,
+cxchajon/website-fish-keeper,71724355451f97e35c7b02813b3d445bcbaa80f7,Codex,push-some,False,0,0,,not run (other)
+ashebanow/secretspec,5c0d8e0afde8879fdd0e59eb423a3e8c5eaa6eb2,Claude Code,push-some,False,0,0,,custom-skip (check)
+Fr1ngg/remnawave-bedolaga-telegram-bot,67650666fcfa3e9e0818ded2ca4a9b4017b79b2c,Codex,push-some,False,0,0,,not run (other)
+anyrxo/creatorkarro-clone,d18dcee742c4dac2a0441d4f672afe09b9f0f0dc,Claude Code,repo-gone,False,,,,
+Zion-Holdings/zion.app,efd85e279c374efd3f42a37bc6b3e93d7053e172,Cursor Agent,no-push,False,,,,
+elide-us/elideus-group,c1c88f052aba275be1111a75e1cd0aed2c0e0032,Codex,push-some,False,0,0,,not run (other)
+Quentin-Leblanc/midnight-pact,267fbd44335ee176bf83ea12633400df353368a9,Cursor Agent,no-ci,False,,,,
+cakahlul/krasnaya-ploshchad,dd1201eafd933da45f9c0deb3efa4ef111af073e,Cursor Agent,repo-gone,False,,,,
+kuplulumert/cfd_app_handbook,8a0c675a4cc386b214059f33135bf4751da75b78,Cursor Agent,no-ci,False,,,,
+h3ro-dev/lawyerofone,d03bbc2363c84262cb9d783d43b583408cc572b5,Cursor Agent,push-some,False,0,0,,not run (other)
+pengdows/pengdows.crud,c5c2cb4b832b1382e1be767f6bc9135c76e64a95,Claude Code,no-push,False,,,,
+SethPaul/saga-soa,8cbf5c9551142dcf45214fb7bf61be17a2fd664f,Cursor Agent,repo-gone,False,,,,
+jorgepsendziuk/fpsi,ee5d3bd83dd1830b949fdbd5cd06d485e0b13cd5,Cursor Agent,push-some,False,0,0,,not run (other)
+ascasso/thymeleaf-asset-dialect,26fd6fc0e13484f0377993f6203648b8520c4dd4,Claude Code,no-ci,False,,,,
+Quentin-Leblanc/midnight-pact,8574bbd4254b70a1e472e36a98b5da5a287a6f02,Cursor Agent,no-ci,False,,,,
+LKosters/AdaptAI,55ae79968e9ca97ed2fe3c342be556584eed8d30,Cursor Agent,no-ci,False,,,,
+alovladi007/CREOLE---AYITI-Traditional-Knowledge-Digital-Library,897dd51517c5e8e3c1706cb4916f774fedec00e2,Cursor Agent,repo-gone,False,,,,
+asofia888/wellness-aroma-advisor,c0a2a86cb3ab1065e67af968c7448109eb3097e5,Claude Code,repo-gone,False,,,,
+modernpacifist/i3-scripts,c6d781d0751b099191cf243237283cd7855884d2,Cursor Agent,no-ci,False,,,,
+remyroche/Ares,79a66280024c15b5901ea839da53ab5dfe68f42c,Cursor Agent,push-some,False,0,0,,not run (other)
+jthweny/samsung,8a6cda9a1cf2f410066a5f4d88efa491e84d38e7,Cursor Agent,repo-gone,False,,,,
+Fr0z3nRebel/image-toolbox,dab999dfc35e8e5d89aeb712ab369a191e9fcc92,Cursor Agent,no-ci,False,,,,
+Singabyte/essen-facebook-messenger,a3b73a10cfc1e6006d3009e3344dd52ba7d3dd97,Claude Code,repo-gone,False,,,,
+nagyv-team/local-orchestrator-tray,09bc21cff52a1b9b7f2722037162e65f856ede4d,Claude Code,push-some,False,0,0,,not run (other)
+cakahlul/krasnaya-ploshchad,4afabebb750087ecde868ac3619318c7ae229656,Cursor Agent,repo-gone,False,,,,
+splanck/vento,20f3647927a31d9b703c0bc5c32391859274bde1..e2282d9a7daa467d2de78975fa71f64b6cc57e58,Codex,push-all,False,0,0,,not run (other)
+FXCOOP/wayzo,d4ab5043863cde3dee9dc3b349319a720730844d,Cursor Agent,no-ci,False,,,,
+chhinhsovath/plp-tec,097642dfead4c5126f728750f35b6e2a1675458b,Claude Code,repo-gone,False,,,,
+Zion-Holdings/zion.app,b870da9c28939691f1603c931cf3cddc40ad4902,Cursor Agent,no-push,False,,,,
+snadboy/docker-revp,4552b9779fff344f40b4fb7ec28dbc1509f510cf,Claude Code,push-some,False,0,0,,not run (other)
+langflow-ai/langflow,872f88e0267e4c342aeed93e294aacf6f7ad9c13,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+sporcu28/dilekcepro-groq-ap,b35fdc0e0f7a43e0c8e86c7546d6ac0651e0f7e1,Cursor Agent,no-ci,False,,,,
+getsentry/sentry-academy-workshop,f248544a99900b07879daf316724b3f3e6b45875,Cursor Agent,no-ci,False,,,,
+nicetpad2/NICEXAUUSD,7727f3bbbe213547e19908c84185085f6f907e36..a3d6ec7d707bfee0cb097c88e9c1c81c14b345b3,Codex,no-ci,False,,,,
+rize-network/app-studio-web,25fb0ca79b687489dfb47d06c1f09578b38002cc,Codex,no-ci,False,,,,
+SVH-Store-GmbH/Malte_Webshop_Final,328ad2cce45463ae241af03d0fa7774b518d8e65,Codex,no-ci,False,,,,
+haydencbarnes/jira-time-tracker-ext,11b48b5076e2f99b0f6fad3589fe3466788c9c14,Cursor Agent,no-ci,False,,,,
+stack-auth/stack-auth,be0f6338acb01a968ac0ef68e97c0812a439dc0c,Cursor Agent,push-some,False,0,0,,not run (other)
+sympasic/zmh-generator,c2a01bdd8488b56b4b2d4182ea975226ba69b97b,Cursor Agent,no-ci,False,,,,
+Hugo9809/camera-power-planner,d456a7edce4bf63c5b3c8db35e75783e81e32218,Codex,repo-gone,False,,,,
+wmonighe/bestballranks,f4b6090fb8dd2c1956a641668689378f9f883900..75d619dc03c1d669345872b698782ad0a974113f,Codex,no-ci,False,,,,
+StraightUpSearch/niheatingoilcom,215d55ce95e1299d82b0f5169e5fcf8801c3eda5,Cursor Agent,no-ci,False,,,,
+remyroche/Ares,fd58d4b56998dce7c660afa9046a7715b29a5728,Cursor Agent,push-some,False,0,0,,not run (other)
+UltimatePea/chinese-ocaml,498ee0b64a7beadc07235426d02c824236962c22,Claude Code,push-some,False,0,0,,not run (other)
+armmmo/langchain-starter-conc,e4a41f1500da4322c187abd389e34bd59d970700,Cursor Agent,no-ci,False,,,,
+joseanes/gaslandsgarage,e5f9d9e178b8edffd6a024a4859cd077084378b0,Claude Code,push-some,False,0,0,,not run (other)
+Wandeon/fleet,fdd7587bfbdc275e5bf500990ac98b6e241d10f2,Claude Code,repo-gone,False,,,,
+gavingmiller/ocr-screen-shot-app,b2480e138c6b5568a3c09d83f16acc5fef19d207..0a0b8ece6cfef0d3b2ee4f5886345d4218c46ab5,Codex,no-ci,False,,,,
+sxfoster/yuma-bread,c0bdda4ee47b44928eb43a7d259695623d9754be..92e6d75abc46271737b1932838273b6eb6ca3ec8,Codex,no-ci,False,,,,
+fmolinagomez/LightWeightCardPrototyping,0446f3912c0846a0b6afb3ddbb766693157a49a3,Codex,push-all,False,0,0,,not run (other)
+mhandousa/TacTecwebsitenew,bd120d4d4e502295b84de38928ec7097cdb728c9,Codex,no-ci,False,,,,
+zekusmaximus/SMAIRS,5903fdaef215745a65854ee03a0bf3c94a6c8502,Codex,push-some,False,0,0,,not run (other)
+FreddyE1982/_marble,9c5fb8ac2a672fa73bdb799305d1b10ea529ae70,Codex,no-ci,False,,,,
+ttracy007/cognitive-mirror-frontend,26745f65baf6c91a1d4a483754ebd4734f628d02,Claude Code,no-ci,False,,,,
+kwyjad/Spagbot_metac-bot,deb1acc7c0f8b2c990ebb8f71382470303bafc40,Codex,push-some,False,0,0,,config-skip (likely)
+tambo-ai/tambo-cloud,19e395c204d13af8986810098aedba091e26a908,Cursor Agent,repo-gone,False,,,,
+MementoRC/llm-pytest-analyzer,5137401b3c3ca93e9213cf239aed50732d8d76a1,Claude Code,push-some,False,0,0,,not run (other)
+ashwch/auto-uv-env,d5f56b311b5c5b580fae71eac5107da6d83bec86,Claude Code,push-some,False,0,0,,config-skip (likely)
+rory-opanai/marketing-image-gen,f5cd3b7c4d3c28f827082dfb22c7e60e00e7a4e7,Codex,no-ci,False,,,,
+eternnoir/claude-code-webui,acb82f5652f1069fe01dd7938aaa296935b1093c,Claude Code,push-some,False,0,0,,not run (other)
+arvindeva/sortr,91dc8b3201afdd7a631936cccfca58c1dc382cfd,Claude Code,no-ci,False,,,,
+evosoftwares/domino-royal-match,33b99778bf4e322cba32793e9652c276aae56fbb,Cursor Agent,no-ci,False,,,,
+pyrex41/p_schedule,2664a7c07e56282d7739afd50217e6590e5daa33,Cursor Agent,no-ci,False,,,,
+umutkkgz/KAIRA-de-tr,924073942375aee29ec7e4a56d3c88a3615dd316,Codex,no-ci,False,,,,
+supermax-33/superfile-backend,984cd373e4d67cbd37ca1a93f16cce5600d34ca2,Codex,no-ci,False,,,,
+LAION-AI/school-bud-e-frontend,feedf37c163c8c2c1b16a118442499c2079d3e92,Cursor Agent,no-ci,False,,,,
+clcriswell/DR-RD,78f487d7716d47106914a341406f2f74bb48b165,Codex,push-all,False,0,0,,config-skip (likely)
+bbuchsbaum/manifold_hrf,f0f1251ae7b50274e8285eb5c4577c0b3220f9c9..b331828917340a537d8aa566b6d6d469c8969f20,Codex,push-all,False,0,0,,not run (other)
+clenisa/optimal-dashboard-v2,e1c643b5bd8a06d66c3acfd693ddf73540f1e507,Cursor Agent,repo-gone,False,,,,
+Diandreas/job-light,28ed9246929d08978d5c5ad01d4b6570347786ef,Cursor Agent,no-ci,False,,,,
+Zombinator85/SentientOS,bc9dee0fce2177fc9a6a5ef659ac470444c8b2d0..54f2cf4fa5a8d383ab8bcf4766b6ed14baf62a51,Codex,push-all,False,0,0,,config-skip (likely)
+jhontesl7372/metamask-extension,2162f310be840da2d500670ffd1a1861009acf4b,Cursor Agent,push-some,False,0,0,,not run (other)
+Luca1905/whatchamacallit,13b840669a5ffc5b70d76ed65de7054777feeb99,Cursor Agent,no-ci,False,,,,
+Demi-urge/menace_sandbox,b2578af3f9a8e1022f07185633ad19e232b39b3a,Codex,repo-gone,False,,,,
+amahmoodi1379-glitch/psynex-exam,dda8e11e0ef759ed7636102bad35097594c58797,Codex,repo-gone,False,,,,
+wmoralesdev/wmorales-v2,a80576c5c18ade46b6ba2cb97e634a0bae2437ec,Cursor Agent,no-ci,False,,,,
+chribo00/etiketten,f64a70663f6fdc92009ace12404071e1cffaa11b,Codex,no-ci,False,,,,
+pranaysuyash/Waste-Segregation-App,6cc95e5455a72f292862deffdc69ee2a8ae7c28a,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+quickDESIGNnl/213ll-ybmailerengine,26b4fafcc635354608f5431f5f28db18d34b4575,Codex,no-ci,False,,,,
+FastLED/FastLED,12f3aca7019c6de23e293ba29b3ad8dc6af82caf,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+Dino03/opdownloader,2f80eda95e552dcc009817c8600278df7c7ba16c,Codex,repo-gone,False,,,,
+keephq/keep,9b5385e850389d5d2a331b5b2ded39ec7f11a320,Cursor Agent,push-all,False,0,0,,config-skip (likely)
+sporcu28/dilekcepro-groq-ap,801d5c259eff8071d22a36eea250bf96af85d244,Cursor Agent,no-ci,False,,,,
+jakecastillo/better-conventional-commit-cli,26837c787cb791ff1cbf79ceb7acae45d645b647,Codex,repo-gone,False,,,,
+getsentry/sentry-cocoa,80f1b2ab55c89fc24bb0a8961c3ae241a9b942ac,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+artemmail/CalorieJournal,64cd29094ad2c16a9c88ff1dce3ddce4b9311cdc,Codex,no-ci,False,,,,
+boguckicollection/kartoteka_server,4ae39c0838b357cbef55a0bafc9c9bdc2e95df8b,Codex,no-ci,False,,,,
+sam-goodwin/alchemy,003a1a877d00a6570e5bafebeadc3104a827da9e,Cursor Agent,push-some,False,0,0,,not run (other)
+Jakedismo/KuzuMem-MCP,ca9082d6fecd04939276bd25b77bef53152d9d06,Cursor Agent,no-ci,False,,,,
+TheScootAI/PumpBuzzer2,8b5ceb2d35487a2c486c5b1345c154ee98776585,Cursor Agent,repo-gone,False,,,,
+austinemuangstubbs/Sidebar,61118537ac3b94e28077d4fd275539d921ffb0b1,Cursor Agent,no-ci,False,,,,
+Cor9Kase/badetjommi,4ee2474316edcef96696f6d8d7c151da2db96d3b..d5abb2b153a4c0ae8f2cff33dd9400e03980b9ec,Codex,no-ci,False,,,,
+nick-rajwade/bcmai-api-swe,60149077907b0f8ec90ba6534cb7452587949796..610ececadd05fb6ca3cacaab081283efa5658efb,Codex,no-ci,False,,,,
+jwsls-dev/FlowPlater,aa765e743a84516ff3aeba0de2736ee9f758cd44,Cursor Agent,no-ci,False,,,,
+patwua/heroBooks,6697def42091343f9e66ccd699244f31d005a5d6,Codex,push-some,False,0,0,,not run (other)
+davidmadmin/Custom-CSS-JS-im-Frontend-Hammer-Shops,bfa6618e40f88100f2a712169ae6e3517c968d85,Codex,repo-gone,False,,,,
+beatz174-bit/shift-recorder,c6866a677b9d0b062e47e022ecf853f1471867e5,Codex,repo-gone,False,,,,
+Nex2i/Polygloss,40b057d6d82b5780fc6b84b748b8ccd5c3f54744,Cursor Agent,no-ci,False,,,,
+sparklight-kim/vibe-coding-doodle,5334fcebb768edb08510cb547084ccda029f7fa6,Cursor Agent,no-ci,False,,,,
+cheesypeas/freq-game,ca8570634f9b39e1315a69333b20d545579ab3ca,Cursor Agent,push-some,False,0,0,,not run (other)
+77Ezra1/personal-ezra,e13c709cd38acab0582e1bdbe5b0622b3e6b2d1d,Codex,repo-gone,False,,,,
+Fr0z3nRebel/image-toolbox,cd6d497f1e814f837eb7234eb5e88ed17b810759,Cursor Agent,no-ci,False,,,,
+leoxavier3914-arch/rbagenda,7f284ef436d2d6d56b0c82c000ce316d095735de,Codex,no-push,False,,,,
+vincentventalon/UniversalS3Client,79d513db049745fa2a59dc94acd39745b6ee6b0b,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+fff122/SPlayer,eb39b81d8d60cb0b833c1d62fe3afa234d320249..4d2fe06a9a48a285e5edf8a9d1e028e78ba75967,Codex,push-some,False,0,0,,not run (other)
+Zion-Holdings/zion.app,994a38667b91b1c24048cc4108f7c2924b860b7f,Cursor Agent,no-push,False,,,,
+traccar/traccar-web,a396d86685a6c1510e96dd4bb28f73368aadb38a..1b3f5b09613bfcb0a1457143cfc196beaf16717e,Codex,push-some,False,0,0,,not run (other)
+MontrealAI/AGI-Alpha-Agent-v0,3680ac2eb27af9acf45cabea8531f6d90095f9ff..544f5c7a2adc2b68851487bff0c4a8b1616e736d,Codex,push-all,False,0,0,,config-skip (likely)
+lucasmarcelin0/petorlandia,493df6610a745a72b4fffb66040b7731ccc617a9,Codex,push-some,False,0,0,,not run (other)
+Zion-Holdings/zion.app,b02e64a5cf065e2c86d89bc1dff3e20ec0b7c58d,Cursor Agent,no-push,False,,,,
+mitgandhi/Mesh_open_foam,78637404d14ebb533c28fa9f825b329859415099,Codex,repo-gone,False,,,,
+remyroche/Ares,80cafc35b85cd67ef1c433b2e5d6d8236281bbe9,Cursor Agent,push-some,False,0,0,,not run (other)
+JThorium/Bogos,5c437d1de8bfb7802f6b0fad4c25d46365da1667,Cursor Agent,push-some,False,0,0,,not run (other)
+sirbeurb3irb/COP-SYS,cc1bdf3cbd56a216cf4cc5971c1577b67d13c18b,Cursor Agent,push-some,False,0,0,,not run (other)
+yonatan895/Leyak,c24065911382638a6e28e6dd855c157042d9342d..5018ad9105cbe6363530196000e4c70d019e23aa,Codex,no-ci,False,,,,
+matanyall/ghq,9e997fcc8cf9f547230495e24a2007ee5dff1549,Cursor Agent,push-all,False,0,0,,not run (other)
+sol-kismulet/emptiness-scroll,4797c48bb534fba097d5670a46221437ae74ad63..cc22cf70e51d3cfeef1d450c1175789ae194c923,Codex,no-ci,False,,,,
+DaltonCalford/ScratchBird,1d0b5ceb90b9ed8f575f5f871466f977261f7c1b,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+toposhaba/box-salesforce-sdk,ff48eba120a31635931cbaa4fb75aabad3ad3105,Cursor Agent,no-ci,False,,,,
+explicit09/LINK-X,3d804ab7765599c62f130a78c13553c4209869a9,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+gbroseo/semanticflow-sheets-20250630_224524,76ae7926279fb500065e14ea4a9a96f2ed3ffd65,Cursor Agent,no-ci,False,,,,
+oven-sh/bun,e32fef812fdc6575d0ac98a257d2c713b569e2e2,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+thebetterco/aegis,6b2f9f46164c688cbb98a6796c9b9e456d632b5f,Codex,no-ci,False,,,,
+vognxt/commerce-cloud-tools,a12df857fc04611328c788b3200637d7e232ad5a,Cursor Agent,push-some,False,0,0,,not run (other)
+aidooonline/sabs-v2,1b3467f12b818b9b15300dc8094f0ce79208734d,Cursor Agent,repo-gone,False,,,,
+Rakkontyagi/Mahi,8ca74509f27f806c54d5e250cbc0ba1be098930f,Cursor Agent,no-ci,False,,,,
+nicetpad2/NICEXAUUSD,447ebcce020cbbce9966a8c0a230b50b6a7e916b..d416d95cb74eee2f974326383c6c18ed38aa5219,Codex,no-ci,False,,,,
+Cor9Kase/badetjommi,917590f9cbc45353cfb24c5bac24f166f31b80d1..a261feb8f703b130f22bb6ff8d03495ef7bdfecf,Codex,no-ci,False,,,,
+BibleChorus/BibleChorusNextRepl,a26614437c1481005cb19248188304a851810960,Cursor Agent,push-some,False,0,0,,not run (other)
+getsentry/launchpad,e2cf2a5d019ba6f161350e74d9bde5cf77e70ceb,Cursor Agent,push-some,False,0,0,,not run (other)
+calumjs/teloscript,e795affa094a98f2a0bd73ed8a0399f4ec593ba8,Cursor Agent,no-ci,False,,,,
+lordstyled55/shadcnui-example-project,60ac2881c7a529f6ae141c8040fc95010335e101,Cursor Agent,push-some,False,0,0,,not run (other)
+0xSMW/feedafever,dd65d64652a12bbeb9da9d1d35d4058f94185193..2bf0a51baf47858e79b511ce68bf0296360b84d1,Codex,repo-gone,False,,,,
+diegolsarmond/jus-connect,d6c1bf564d79b4390c6930a3c9b757afac7e12bf,Codex,repo-gone,False,,,,
+gdsanger/otto,7c0d83a87261458872463b69e1372328c2f8e917..cb28d7b2f5e32c89482d35a900b008f0f23b2f1a,Codex,push-some,False,0,0,,not run (other)
+DaltonCalford/ScratchBird,800b6fab6a927761960ad97fa799fd5d35cfacda,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+AlexeyPevz/n8n-ai,6ba7b182e6ea65d6eca54e673f5d5142f2afb7fa,Cursor Agent,repo-gone,False,,,,
+scrappyAI/Toka,5354a4dd8fb724ac121f53caed88810de5b065df,Cursor Agent,repo-gone,False,,,,
+sudoesnt/testone,2a1535897a60e5f9789b39f287717fdf46fdbef6..d567268b7a73a4a840747ea1e3a157011a30bcbf,Codex,repo-gone,False,,,,
+MaWay2000/wzmap,99c0e96ee19609ea1fe4b0a5e4ba05ee02b2f9cf,Codex,repo-gone,False,,,,
+Jakedismo/KuzuMem-MCP,84d52bcb9f4cf0cd06841372a6222ecc8977fb6f,Cursor Agent,no-ci,False,,,,
+nikolamin/masa,2c07c6483ea41d0527e291e2495a0fbb38a564b1,Cursor Agent,no-push,False,,,,
+jafranks662/Bio-chatbot,634805d22e06ef076b43493844d10608ac714e0c,Codex,no-ci,False,,,,
+juniorrrrr345/LANATIONV2,39cb0f0e7f48838901e1a6095e8d344a2765b6ed,Cursor Agent,repo-gone,False,,,,
+kaenozu/ClStock,17ef864b7d910b1d1383f9b861d8860acb227241,Codex,repo-gone,False,,,,
+elatd/twitter-post-genai,00f37daabd4bda04eaf6c3666e79c43e4fa79767..669dc951785283f752ab77634293bbf4585a0487,Codex,no-ci,False,,,,
+vncne/creation,8283d47dd3812d863fd7d13164f59d89301d1898,Cursor Agent,no-ci,False,,,,
+Erick-Chen1/computeruser,97006fed0eb5675f1d57b28f248b4c4d8b2e8bb9,Codex,no-ci,False,,,,
+balpomorelitm/conju2,37906ee231b3314e2e4f4f07d75bb47da6bcc4ed,Codex,repo-gone,False,,,,
+yifeihsu/Bad-Data-Detection-and-Identification-in-PSSE,d9f664ffbbf54e19e82cbbfd8d23033c88922f02..138e0efea417f1cdbf6766b4abf0815be2aee117,Codex,no-ci,False,,,,
+Duartois/Duartois,307ae54149ab6ea8c31d5dd3534b4ad20afc8e83,Codex,no-ci,False,,,,
+atcasanova/whatsappBot,1f3cb06f61a6326c121feb390cbbbbce37cf4220,Codex,repo-gone,False,,,,
+lilyxseo/HematWoi,dd16d664d7a945d8e1b81d4c00e5cae0f94bb3a6,Codex,push-some,False,0,0,,not run (other)
+csiber/aikaworld-site,a2e0bc1482bdcfef5b02ba02e29da7ea1a5203c5,Codex,no-ci,False,,,,
+Chin2411/24,6b78ecca1e911e7b87a651d017b2420b4bc92a50..3260b252cf8bd11cafc407982ac70b38f9be9e49,Codex,no-ci,False,,,,
+privatescanbv/krayin-laravel-crm,263a516ec4fa3ebae5cc640356e240831bdb0945,Cursor Agent,push-all,False,0,0,,not run (other)
+Whaleylaw/docs_crawler,c6939cee1a353fc7f35f9646f4938d714ccf48bb,Cursor Agent,repo-gone,False,,,,
+vdo89/iam-demo-aks-cnpg-keycloak-midpoint,567930c2f7deee24539d4b644149cad344238d84,Codex,no-push,False,,,,
+CryptoJym/unicornofone,311f2eea911928d66337d4579a87bfd0c9cb6ec1,Cursor Agent,push-all,False,0,0,,not run (other)
+AgronomyKiel/HUME,d36efcf8a5e7a226b27896d242576f3f7b6582fb,Codex,no-ci,False,,,,
+scottfalconer/gist-memory,d6d9f691637603a81b839bdce816024b3106c112..5f33eb9d52ca825eb534cff64520ecce3971f3e6,Codex,no-ci,False,,,,
+muratturan19/Smart_Price,2e640cc7edaa34b1d8848d87a5a62c51bc03f930..a3d686c2b70ff6f13fbe12ce4dcfe780b3042241,Codex,push-some,False,0,0,,not run (other)
+sloppymo/years-of-lead,19f582913de844799b171f093d7f8209bcda63d1,Cursor Agent,push-some,False,0,0,,not run (other)
+gavingmiller/ocr-screen-shot-app,4ea5eae5fc509228b281b4c34459fe1b59c49fd4..7224d6299ca6b3c3e4751facc191898c383715ca,Codex,no-ci,False,,,,
+Jonnnatha/cirurgias,31763527e365e5c8b6136a36fbf793d847085287,Codex,repo-gone,False,,,,
+Zion-Holdings/zion.app,251f0ffae64d0e766d8491028d07a13bdae2a719,Cursor Agent,no-push,False,,,,
+adamritter/pageql,33302980d6540b914f6b3e932b7f357852b1dbc7..b54fe9c472eb6a38d59998428d9690fa1266fc6c,Codex,push-some,False,0,0,,not run (other)
+MarlonManabat/quickgig-frontend,85615e8aa46bed24c644bf4e97d63a38997f6975,Codex,push-all,False,0,0,,config-skip (likely)
+copp1723/final_seo_hub,c6e315dc6646cd53e03eee0a0884f377710e7f08,Cursor Agent,repo-gone,False,,,,
+adamritter/pageql,f1ddb8af0425875eef429e5e4c6fa4baaf16f31a..f12d9b8182f5a5495845c489e31afebd18dc4622,Codex,push-some,False,0,0,,not run (other)
+tur4l999/boltnew,2de6088d78052c187fb24da70bc48efceb5d3422,Cursor Agent,repo-gone,False,,,,
+Zion-Holdings/zion.app,510bf14a7b949fc58ad1d812b3de56c3bfff1bd6,Cursor Agent,no-push,False,,,,
+adityachallapally/rlhf-systems-kit,85a582d0305b5764231a9597473ef1db6e72cb87,Cursor Agent,push-some,False,0,0,,not run (other)
+DragAditya/ProjectDebugger,8ebcd9eeddbb43a604f08f286f884532f51a1f05,Cursor Agent,no-ci,False,,,,
+rezahh107/SmartAlloc,de4a5e2d072c69075ecd8b971a62846be3a89b2a,Codex,push-all,False,0,0,,config-skip (likely)
+BibleChorus/BibleChorusNextRepl,e756fd667582fd61887b8d7c07d0ed4340ebe939,Cursor Agent,push-some,False,0,0,,not run (other)
+anc5557/ChartBeacon,f20f9c5cbf4c7f8b66066ce5865234bc2001abff,Cursor Agent,no-ci,False,,,,
+alex-las/SysJaky_N,f826ad5cb98bb41fb664f5aad3636875dc7efd33,Codex,repo-gone,False,,,,
+Coderedhydra/comic,9ab77643ba8dc6d8d6d788b9af59cb532877d653,Cursor Agent,no-ci,False,,,,
+alovladi007/louis-antoine-portfolio,35319ebcde92d83d95e8d0250dac94d15aa1f9e4,Cursor Agent,push-some,False,0,0,,not run (other)
+AndyJBen/finance-dashboard,626d7467e38610e42623546e2f73c51b09bc33f7..c82d6d2e22d31d4ae66ffde0142ae83e41d289e4,Codex,no-ci,False,,,,
+Zombinator85/SentientOS,175d73b11c1e748381910c9e19952a7843f99b0b..9ecb3c31563b24b14319d63782e5f314a619c4ec,Codex,push-all,False,0,0,,config-skip (likely)
+NathanBurtnett/FireGauge-Marketing,2053ceb55892938ab1a121b36d4b478b96e544ae,Cursor Agent,no-ci,False,,,,
+erokoder/vodovod,82a740d904e824623243d2494e0888734a07defe,Cursor Agent,no-ci,False,,,,
+Codehagen/Badget,a57d6be43329016eb021ffd8f6769f3b98e8df4b,Cursor Agent,no-ci,False,,,,
+CaseyRo/things-fastmcp,ca02c7f6f4c73d3e1bfe2e2fe27ec854a0d8ea38,Codex,push-some,False,0,0,,config-skip (likely)
+Grifter182/Merchant-Haus-Production,c5c3c5d1c362a3b8edbd0e32182450352fe6ef66,Codex,no-ci,False,,,,
+Arnasltlt/vibe-prototypes-tech-review,f4ea34a9b31755e028a0eedd1e9e7688446b6fdc,Cursor Agent,no-ci,False,,,,
+fozosan/Interactive-Peak-Fit-GUI,054430f0f6e804bdee555f9051d01b7842a00690,Codex,no-ci,False,,,,
+otosorapapa/takken_2,e8df86c3f4420c0b49136b88d414c6072e5ce9e9,Codex,no-ci,False,,,,
+jcbarr81/NexGen-BBPro,0f86ac1f561547c43c8fde06727c3cecc1c4417e,Codex,push-all,False,0,0,,not run (other)
+Si-36/osiris,5aa82f0112e3ac3f592663e123666944f43f791e,Cursor Agent,repo-gone,False,,,,
+gridwalks/AcceleraQA-09-09-2025,fa3167f504c1d8cd7457586154aad43e0a70de8f,Codex,no-ci,False,,,,
+Mechstalol/BridgeDelay,93f12d51719ae73926fc5493fcb7893f58e454ab,Codex,push-some,False,0,0,,not run (other)
+getsentry/sentry-docs,6435a898155ca2cee32fdbd28f84324b2ca61edd,Cursor Agent,push-some,False,0,0,,config-skip (likely)
+tmlittau/QuASAr,46c26646a25acaa338b99a5362b939b28a99e060,Codex,push-all,False,0,0,,not run (other)
+bbuchsbaum/fmriparametry,8279b2ec86c90d0f8203b395ab313a46335dc7b3..030e60518252d062b33da0fa3b65c246fbf0a156,Codex,push-some,False,0,0,,config-skip (likely)
+vosechu/lpena_neighborhood_map,955ec8b15793ce687cf226b417222e13082e9e6d,Cursor Agent,push-some,False,0,0,,not run (other)
+vasant3907/vasantmnaik-portfolio,9ce2d3c15345ae3d502195db1858a777d2f8e938,Cursor Agent,no-ci,False,,,,
+BippleDops/Veridia,9297c26c22609392046ac6a3862c61c067fb7b4a,Cursor Agent,repo-gone,False,,,,
+sxfoster/yuma-bread,ba9014c3f657714c9907f8378b1dcffa2756bef9..00c10e1fa409ee30aaabc9e1b53a8b496aa7b68e,Codex,no-ci,False,,,,
+vdo89/iam-demo-aks-cnpg-keycloak-midpoint,f037af233e2b164c3f796a0c94c029eb8cfae729,Codex,no-push,False,,,,
+terades/MEP,0f39226ffba6948af8a3ce44613222256c7b9427,Codex,no-ci,False,,,,
+usacpcheung/sims-uploader,434365e43acf7d7d4e28ffcac44c3a3566cea71c,Codex,repo-gone,False,,,,
+ZaleHack/vegeta,90d75c7544c48ec5b87cf6b2a813287b724498e6,Codex,repo-gone,False,,,,
+symbiosisnm/Sales-Wizard,9aa3201479eb96e94bf05a44ae7275bd2a9afdd7,Codex,repo-gone,False,,,,
+pyrex41/top-coder-challenge,27dcb5bd357bc4129dc33c3f68b42930317c5f42,Cursor Agent,no-ci,False,,,,
+Niravpatel129/Circuit,d5a7fa25454cadcc782fe6b6881526ceee47e7e9,Cursor Agent,no-ci,False,,,,
+Coderedhydra/comic,e13ebf232231307238711866425246bb9e4180b5,Cursor Agent,no-ci,False,,,,
+remyroche/Ares,03f1a92cd2994ee3897ab6c423f26e858fb7b25f,Cursor Agent,push-some,False,0,0,,not run (other)
+josh/lazy-nvim-nix,0598cc73e5b307e9d2be9f883200bd8e048026f8,Cursor Agent,push-all,False,0,0,,not run (other)

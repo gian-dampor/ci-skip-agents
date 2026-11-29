@@ -1,0 +1,52 @@
+repo,sha,agent,has_workflows,skip_in_message,has_paths_filter,has_concurrency_cancel,n_runs,ci_minutes,conclusions,outcome
+beegan/hosted-messenger,db7d6a7b56ad2fff6fc78f976943f409bd78b896,Claude Code,False,False,False,False,0,0,,no CI set up
+MementoRC/llm-pytest-analyzer,a3bdd1e605edb2bdf2f4700ef100237cccbafdc8,Claude Code,True,False,False,False,0,0,,not run (other reason)
+getsentry/sentry,0ff5ec32b205f81207e01871c1fdc5f88a3dc0a4,Cursor Agent,True,False,True,True,0,0,,config-skip (likely)
+MementoRC/aider-mcp-server,37cfb8a2630506d768296a4c86a115e3e0aab093,Claude Code,True,False,False,False,0,0,,not run (other reason)
+ashwinkorra3186/B-Cube1,7952b8a572f1e93b0c08df93824256dca4e96ac3,Claude Code,False,False,False,False,0,0,,no CI set up
+Pavonify/pavonify,023c3f007ed46d6de78a71540392b7777094e0a1,Codex,False,False,False,False,0,0,,no CI set up
+mhaasler/ShopwareVectorSearch,0b9646dc90554a25144f8a7c317de6aeb4caf577,Cursor Agent,False,False,False,False,0,0,,no CI set up
+sxfoster/yuma-bread,ba9014c3f657714c9907f8378b1dcffa2756bef9..c2d3809e374c37891dc93eae61b63ce71585dc7b,Codex,False,False,False,False,0,0,,no CI set up
+shubhamtaywade82/dhan_scalper,9c99c81835f55507e1103d53189a4cc39f5cd889,Cursor Agent,True,False,False,False,0,0,,not run (other reason)
+olliethedev/ui-builder,886d5dc2b332f36beb576064c987bbb6cfb71a0f,Cursor Agent,True,False,False,False,0,0,,not run (other reason)
+nicetpad2/NICEXAUUSD,1085bcda3d5741154f13ebd40073f2e05dd35b47..1f29fa65fea700a5e780dbfaa4741b00ff290b22,Codex,False,False,False,False,0,0,,no CI set up
+wang1zhen/mpv_conf,d7ee4157ef8502695dada8638ebc279f0547843e,Claude Code,False,False,False,False,0,0,,no CI set up
+risingwavelabs/risingwave,44082f221637158580d937d136c69f6206c642bc,Cursor Agent,True,False,False,False,0,0,,not run (other reason)
+arockwell/local_newsifier,4aa9e4fc7169bfde1d4aa7abf8f5e2e3ec47d968,Claude Code,True,False,False,False,0,0,,not run (other reason)
+assaka/catalyst,3353f5c1e288aece7f98b19c1a7101742f688baa,Claude Code,False,False,False,False,0,0,,no CI set up
+remyroche/Ares,0060c573e362b78ffa22bb571eb306cbf6fd048e,Cursor Agent,True,False,False,False,0,0,,not run (other reason)
+drunkenberger/briefboy2,ee8b977d873d9feb32087b28d9e3918aa87394bc,Claude Code,False,False,False,False,0,0,,no CI set up
+vladimirslife/new,67db2907b41544400ba6a3d93ab9884a024528f8,Cursor Agent,False,False,False,False,0,0,,no CI set up
+zenml-io/zenml,2781e4d345f62062dcb492747aed1810d91549a6,Claude Code,True,False,True,True,0,0,,config-skip (likely)
+Jakedismo/KuzuMem-MCP,05255ab58b055dcef13a51140f29654754dc5b05,Cursor Agent,False,False,False,False,0,0,,no CI set up
+bluzky/prana,7df709ef2e756b8a7f69e307c2112e2924e1f6f0,Claude Code,False,False,False,False,0,0,,no CI set up
+AcashaOrg/Synergy-Vantage-LLM,95c1aaf2498207e53d9cff009d0f8f6f39839085..e796ba0db0270440a9404821d6d30a055e5a2c55,Codex,False,False,False,False,0,0,,no CI set up
+compil3r/energia_mestrado,a84c6c372ba2fd6bb72118126161267e3e367dbe,Cursor Agent,False,False,False,False,0,0,,no CI set up
+NotINeverMe/stig-auto,c64d0be3d8fafd1212b594829fc93495fd6e2bfc..f656f5a26afaab63a1b3e67ecf695c37c0e1d199,Codex,False,False,False,False,0,0,,no CI set up
+dp-web4/ACT,64a5317c0334c7568511454464480f3bf938f076,Claude Code,False,False,False,False,0,0,,no CI set up
+Jaroslav-Horakovsky/firemni-asistent,7c15cf7abbc91d0a38e73d73ff8346d553c176cb,Claude Code,False,False,False,False,0,0,,no CI set up
+juniorrrrr345/LANATIONV2,bb398f1de4ab06f163fecee3e77f765ba628298f,Cursor Agent,False,False,False,False,0,0,,no CI set up
+bbody/bbody.github.io,1d9e48095cd0eaafb8ae97709de65cdd3f46b1de,Cursor Agent,True,False,False,True,0,0,,not run (other reason)
+Cor9Kase/badetjommi,483406936de61fab4d913b36abdf5da3844f5d6f..224cb76a88bdb7d7026d859ea5874dd2a6c01494,Codex,False,False,False,False,0,0,,no CI set up
+asd54035403/ad-platform,d6d98790ac48ca27985e8b534d924d6f9e6f984b,Claude Code,False,False,False,False,0,0,,no CI set up
+cicero78M/Cicero_Web,35004de64ec973271c1312a7df8ed2e9b9e09de4,Codex,False,False,False,False,0,0,,no CI set up
+invoke-ai/InvokeAI,91afe7884a9321ec2cc63cb5094ebaaa41b83aee,Cursor Agent,True,False,True,True,0,0,,config-skip (likely)
+AdrielC/graviton,ac20f2cef256750df317c2263df581fc9845cff0,Codex,True,False,False,True,0,0,,not run (other reason)
+Fr0z3nRebel/image-toolbox,b07cad715b6e1c7d38b20481eea48b9e8ce09e74,Cursor Agent,False,False,False,False,0,0,,no CI set up
+fenrick/service-ambitions,a4a3f3af60244117e9faff744a7c11bec06b61b6,Codex,True,False,True,True,0,0,,config-skip (likely)
+DavidCapener182/incommand,8b75cecd97dc405b55e37ea1f41c3424eafa8e70,Cursor Agent,False,False,False,False,0,0,,no CI set up
+sloppymo/years-of-lead,e5c3e4f28948808f664ce8750395954383cb7038,Cursor Agent,True,False,False,False,0,0,,not run (other reason)
+osmond/flora-science,930d34fa803521822428cc387e0c7965eb8f547c,Codex,True,False,False,False,0,0,,not run (other reason)
+arakawak223/family-talk,563686fed6ed2116e03f20860fd0c974e0303589,Claude Code,False,False,False,False,0,0,,no CI set up
+begoneskadedjur/kundportal,297574d8b681b96609e18d4fd4d651abb735d219,Claude Code,False,False,False,False,0,0,,no CI set up
+astroryan/shopify-sdk-graphql-java,608637603e7fbbe8c0edb263645feec8b3f3f013,Claude Code,True,False,False,False,0,0,,not run (other reason)
+erikveenhuis/ideal-octo-computing-machine,b7eadc4ad97ef9f5121bd2e109f658a8cc5c0e96,Cursor Agent,True,False,False,False,0,0,,not run (other reason)
+bbuchsbaum/imfeatures,5b314a0875028bb11bdb3ff4f4988fa9e874b558..3da4d602eae95d9ce022bd6a83c80a754486c8c8,Codex,False,False,False,False,0,0,,no CI set up
+groupthinking/self-correcting-executor,12b79ee44af80985f920a8907e51b14f1bf030a0,Cursor Agent,True,False,True,False,0,0,,config-skip (likely)
+larock22/sidekick-cli,d4266bfef68fe90c787edef5cd1bb4ccf56cf634,Claude Code,True,False,False,False,0,0,,not run (other reason)
+ist-h-i/todo-generator,d9cd95a6ec71c67cdf57f9a30d05ba7498db71d6,Codex,False,False,False,False,0,0,,no CI set up
+yiyezhilan/gaussian-splatting-lightning-difix,eca6cce6c9d5590fc44b8a6c0afff449525ab826,Codex,False,False,False,False,0,0,,no CI set up
+bg-git/auricle-next,559219966d64a8d875c415c43f9be6dd3bd51a1e,Codex,False,False,False,False,0,0,,no CI set up
+dmorazzini23/ai-trading-bot,c9c43036f1c8e2b3f6f326cd5ccbd99668efee73,Codex,True,False,False,True,0,0,,not run (other reason)
+rhicksrad/NBA,42cda6fbac78e5c3f875c66ac7f251f746f1cf12,Codex,True,False,False,True,0,0,,not run (other reason)
+b-vitamins/energy-transformer,e42d698456522bba284500c72dc01c45b8f26438..901abae4490fdda8f87dda4af2709c9bda201ff9,Codex,False,False,False,False,0,0,,no CI set up

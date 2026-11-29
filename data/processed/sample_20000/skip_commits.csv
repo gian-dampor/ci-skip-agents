@@ -1,0 +1,1610 @@
+file,agent,repo,sha,date,keyword,message
+claude-202504.jsonl.gz,Claude Code,BasixKOR/hackerspub,62370fc4490a1e14631ccddb0aef0c2172e6ef9e,2025-04-15,[ci skip],"Add new glossary terms across all languages
+
+Added the following terms to all language glossaries:
+- passkey
+- post visibility
+- instance
+- mention
+- handle
+- invitation
+- medium
+
+[ci skip]
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202504.jsonl.gz,Claude Code,inference-gateway/sdk,f889151cac10656c12fae0240bca1f91ae067e1a,2025-04-30,[skip ci],"feat: Update API spec and add reasoning format support (#6)
+
+* feat: Update to latest OpenAPI spec and model ID format
+
+Updates the SDK to use the latest OpenAPI specification with the following changes:
+- Model IDs now include provider prefixes (e.g., 'openai/gpt-4o' instead of 'gpt-4o')
+- ListModelsResponse.Data is now a required field (not a pointer)
+- Model fields are now required (not pointers)
+- FunctionParameters is now a map instead of a struct
+- Add required fields to API models
+- Add served_by field to Model
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: Add binary files to .gitignore
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: Update .gitignore to properly ignore binaries
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: Ensure newline at end of .gitignore for consistency
+
+Signed-off-by: Eden Reich <eden.reich@gmail.com>
+
+* docs: Update README.md to reflect API changes
+
+Updates examples in the README to match the latest SDK changes including:
+- Model ID format with provider prefixes
+- Non-pointer Data field usage
+- Updated FunctionParameters structure
+- Fixed variable references
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* docs: Add information about ReasoningFormat and Reasoning fields
+
+- Add explanation of reasoning capabilities in models
+- Add example showing how to access reasoning data
+- Add advanced usage example for ReasoningFormat parameter
+- Note future improvements for direct API support
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* feat: Add WithOptions method and support for reasoning formats
+
+- Add WithOptions method for customizing request options
+- Support for parsed and raw reasoning formats
+- Add table-driven tests for d"
+claude-202504.jsonl.gz,Claude Code,hackers-pub/hackerspub,62370fc4490a1e14631ccddb0aef0c2172e6ef9e,2025-04-15,[ci skip],"Add new glossary terms across all languages
+
+Added the following terms to all language glossaries:
+- passkey
+- post visibility
+- instance
+- mention
+- handle
+- invitation
+- medium
+
+[ci skip]
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202505.jsonl.gz,Claude Code,JM-Addington/RSS-TTS,5acf2b8ff01e45086b64b730983ac7d709c4315b,2025-05-17,[skip ci],"chore: Add project setup standards with CI workflows and issue templates (#4)
+
+* feat: implement project setup and coding standards
+
+- Add CODING_STANDARDS.md with detailed coding guidelines
+- Set up GitHub Actions CI workflow
+- Add pre-commit hooks configuration
+- Create setup.cfg for flake8 and mypy
+- Update README.md with project overview and development guidelines
+- Add requirements-test.txt for test dependencies
+- Document GitHub Project board structure
+- Create GitHub issue templates
+
+* docs: add references to CODING_STANDARDS.md in documentation files
+
+- Update AGENTS.md to reference coding standards
+- Update CLAUDE.md to include coding standards in required reading
+- Add project setup section to CLAUDE.md
+
+* ci: add improved workflow files with consistent naming and ordering
+
+* ci: add improved GitHub Actions workflows and documentation
+
+- Add workflows with numbered prefixes for consistent order
+- Include auto-formatting workflow that commits fixes back to PRs
+- Add documentation explaining CI/CD improvements
+- Add GitHub issue template for auto-linting implementation
+
+* chore:  align the Python version used in this workflow  with that in other workflows
+
+Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>
+
+* fix: Address PR review comments
+
+1. Add missing os import in settings.py
+2. Load SECRET_KEY from environment variable
+3. Consolidate workflow files to one location
+4. Fix Black formatting issues in Python files
+
+* ci: update CI workflow for improved consistency and reliability
+
+* fix: Address PR #4 review comments
+
+- Make SECRET_KEY environment variable mandatory
+- Default DEBUG to False for better security
+- Consolidate duplicate workflow directories
+- Standardize GitHub Actions versions to v4
+- Update environment variable names consistently
+
+* fix: Address PR review comments
+
+- Update README.md to reference new workflow files instead of ci.yml
+- Add autopep8 to pre-commit config to match CI workflow
+- Pin the PR review action to vers"
+claude-202505.jsonl.gz,Claude Code,JM-Addington/RSS-TTS,5acf2b8ff01e45086b64b730983ac7d709c4315b,2025-05-21,[skip ci],"chore: Add project setup standards with CI workflows and issue templates (#4)
+
+* feat: implement project setup and coding standards
+
+- Add CODING_STANDARDS.md with detailed coding guidelines
+- Set up GitHub Actions CI workflow
+- Add pre-commit hooks configuration
+- Create setup.cfg for flake8 and mypy
+- Update README.md with project overview and development guidelines
+- Add requirements-test.txt for test dependencies
+- Document GitHub Project board structure
+- Create GitHub issue templates
+
+* docs: add references to CODING_STANDARDS.md in documentation files
+
+- Update AGENTS.md to reference coding standards
+- Update CLAUDE.md to include coding standards in required reading
+- Add project setup section to CLAUDE.md
+
+* ci: add improved workflow files with consistent naming and ordering
+
+* ci: add improved GitHub Actions workflows and documentation
+
+- Add workflows with numbered prefixes for consistent order
+- Include auto-formatting workflow that commits fixes back to PRs
+- Add documentation explaining CI/CD improvements
+- Add GitHub issue template for auto-linting implementation
+
+* chore:  align the Python version used in this workflow  with that in other workflows
+
+Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>
+
+* fix: Address PR review comments
+
+1. Add missing os import in settings.py
+2. Load SECRET_KEY from environment variable
+3. Consolidate workflow files to one location
+4. Fix Black formatting issues in Python files
+
+* ci: update CI workflow for improved consistency and reliability
+
+* fix: Address PR #4 review comments
+
+- Make SECRET_KEY environment variable mandatory
+- Default DEBUG to False for better security
+- Consolidate duplicate workflow directories
+- Standardize GitHub Actions versions to v4
+- Update environment variable names consistently
+
+* fix: Address PR review comments
+
+- Update README.md to reference new workflow files instead of ci.yml
+- Add autopep8 to pre-commit config to match CI workflow
+- Pin the PR review action to vers"
+claude-202505.jsonl.gz,Claude Code,mattgodbolt/reveal-ce,ecda99001d74594b040af80616bcecbe84e8a479,2025-05-08,[skip ci],"chore(release): 1.0.0 [skip ci]
+
+# 1.0.0 (2025-05-08)
+
+### Bug Fixes
+
+* bypass commit hooks in semantic-release process ([f2ac10c](https://github.com/mattgodbolt/reveal-ce/commit/f2ac10c82633a07166923b792a7fe98470d62afc))
+* skip commitlint for semantic-release commits ([82fad52](https://github.com/mattgodbolt/reveal-ce/commit/82fad528d13e16549582f172392f04bdb82f86ed))
+
+### Features
+
+* improve tests using dependency injection ([ac7606f](https://github.com/mattgodbolt/reveal-ce/commit/ac7606fa27e5f71a0b808be60f4d5b18b6f285d2))
+
+### BREAKING CHANGES
+
+* The plugin now accepts an optional dependencies object for testing.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202505.jsonl.gz,Claude Code,fedify-dev/fedify,09b29f9e8e009556586dde34dd3a331afa5b0df0,2025-05-06,[ci skip],"Add LLM coding agent instructions
+
+Create instructions for LLM coding agents with guidelines for working
+with the Fedify codebase. Instructions follow the project's Markdown
+conventions and cover key aspects of development workflow.
+
+[ci skip]
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202505.jsonl.gz,Claude Code,fedify-dev/hollo,e8c79ed3b7f8821f210976809f7484b02501978f,2025-05-11,[ci skip],"Add LLM coding agent instructions
+
+Create comprehensive guidelines for AI coding assistants working with Hollo,
+including project overview, architecture, and development standards.
+Add symlinks for compatibility with different LLM tools.
+
+[ci skip]
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202506.jsonl.gz,Claude Code,aviggiano/telegram-claude-yolo-bot,0a611c6a027e8b127344e516aceda7daa891e1ec,2025-06-14,[skip ci],"Add automatic semver bumping and crates.io publishing to CI
+
+- Increment patch version on every push to main
+- Publish to crates.io after successful tests
+- Use [skip ci] to prevent infinite loops
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202506.jsonl.gz,Claude Code,aygp-dr/aygp-dr,91e7a7a411474a7b6aba498157008f95cc2643d6,2025-06-08,[skip ci],"docs: update README with latest topics [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>"
+claude-202506.jsonl.gz,Claude Code,banteg/rotki,a8db9e5a7127d2f2c92cac5195c34d989718512a,2025-06-14,[skip ci],"feat(rotki2): implement Ports & Adapters architecture for exchanges
+
+Implement the architectural refactoring outlined in EXCHANGES_V2.md:
+
+- Add abstract ports defining exchange interfaces (ports.py)
+- Create common utilities for HTTP client and authentication
+- Implement OKX adapter as reference implementation
+- Add ExchangeService orchestrator for client/mapper coordination
+- Create ExchangeManagerV2 supporting both legacy and new architectures
+
+This refactoring provides:
+- Better separation of concerns (API vs business logic)
+- Improved testability (mappers testable without network calls)
+- Code reuse through common client and auth utilities
+- Easier maintenance with isolated components
+- Clear migration path from monolithic to service-based exchanges
+
+[skip ci]
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+codex-202508.jsonl.gz,Codex,AlexBomber12/AWA-App,a690d9f2bb6eea547598ce14fd9c838af2833589,2025-08-16,[skip ci],"## Summary
+Fix the log publishing workflow so the `.logs` directory is uploaded and the artifact can be consumed by downstream jobs.
+
+## Root Cause
+`actions/upload-artifact` ignores hidden paths by default, so the `.logs` directory was skipped and the `run-logs` artifact was never created. The publish job then failed when trying to download the missing artifact.
+
+## Fix
+- Enable `include-hidden-files: true` when uploading logs so `.logs` is preserved.
+- Restrict the commit step to only add `ci-logs/**` and keep `[skip ci]` in the message.
+
+## Repro Steps
+1. Push a branch so the workflow runs. Confirm the run uploads an artifact named `run-logs` with files from `.logs`.
+2. Confirm the `publish-logs` job downloads the artifact into `ci-logs/_tmp`, moves it to `ci-logs/latest`, and pushes a commit like `ci: update persisted logs for <sha> [skip ci]`.
+3. Confirm the `[skip ci]` commit does not retrigger CI and that `paths-ignore` prevents loops.
+4. Confirm `ci-logs/latest` contains the expected files (`repo.txt`, `commit.txt`, `run_id.txt`, `ref.txt`, `generated_at_utc.txt`, and any `test-results` if present).
+
+## Risk
+Minimal: changes only affect the log publishing workflow and do not alter application code or other workflows.
+
+## Links
+- `.github/workflows/publish-logs.yml`
+
+
+------
+https://chatgpt.com/codex/tasks/task_e_68a0b874153c8333b1ede857a93f5aa0"
+codex-202508.jsonl.gz,Codex,AlexBomber12/AWA-App,7eb95dbd85b55d2f1cee8cba74a31c2bc88fe6ec,2025-08-16,[skip ci],"## Summary
+Gather full workflow logs only after CI, test, and Docs finish, then commit them once with `[skip ci]` while preventing log commits from retriggering those pipelines.
+
+## Root Cause
+Publishing logs within the original workflow captured partial output and pushed commits that could re-trigger CI, causing failures and loops.
+
+## Fix
+- Replace the `Publish logs` workflow with a post-run aggregator triggered by `workflow_run` that waits for CI, test, and Docs to complete, then downloads and commits their logs.
+- Add `ci-logs/**` to `paths-ignore` in `ci.yml`, `test.yml`, and `docs.yml` so log-only commits don't rerun main workflows.
+
+## Repro Steps
+1. Push or open a PR to trigger CI, test, and Docs.
+2. After those workflows complete, verify a `[skip ci]` commit adds their logs under `ci-logs/latest` without re-running pipelines.
+
+## Risk
+Low: changes only affect log publishing and workflow triggers.
+
+## Links
+- `.github/workflows/publish-logs.yml`
+- `.github/workflows/ci.yml`
+- `.github/workflows/test.yml`
+- `.github/workflows/docs.yml`
+
+
+------
+https://chatgpt.com/codex/tasks/task_e_68a0b874153c8333b1ede857a93f5aa0"
+claude-202510.jsonl.gz,Claude Code,nathanvale/orchestr8,8bd1d048efc38264a0505996b223cb95705744b3,2025-10-01,[skip ci],"fix(testkit): resolve critical issues after lean core refactor (#114)
+
+* chore(release): version packages 🚀 [skip ci]
+
+* chore: trigger CI for release PR
+
+This is an empty commit to trigger CI workflows on the changeset release PR.
+The automated workflows aren't triggering properly even with PAT configured.
+
+* fix(testkit): resolve critical issues after lean core refactor
+
+- Fixed MSW module imports by adding missing .js extensions
+- Enhanced createMockFn to return proper vitest mocks when available
+- Fixed retry function to implement true exponential backoff
+- Corrected withTimeout error message for consistency
+- All 781 tests now passing with zero failures
+
+Fixes critical issues from support ticket TESTKIT-003
+
+🤖 Generated with Claude Code
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+---------
+
+Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,Tsopic/battery_energy_trading,5819d33b1a46c4d8c12267a57e834c955448257f,2025-10-01,[skip ci],"ci: add automatic release workflow on main branch commits
+
+- Auto-increments version based on commit messages (feat/fix/breaking)
+- Updates manifest.json and CHANGELOG.md automatically
+- Creates git tag to trigger release workflow
+- Skips if version tag already exists
+
+[skip ci]
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,fkaminski/ddev,06209dd4093d4d2e78370a01d2c71b6c4c76ccc4,2025-10-01,[skip ci],"fix(backdrop): Fix nginx config for routes conflicting with directories, fixes #7495 (#7496) [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,alienfast/logger,d0e3135c5000adb69ffec2c152ad136d53127c22,2025-10-01,[skip ci],"switch nomenclature to typecheck to provide better context to cc [skip ci]
+
+Switch from `tsc -b` to `tsc -p tsconfig.json` for type checking, aligning with ../js project standards. This modernizes the tooling stack and improves developer experience.
+
+## Changes
+
+### Linting & Formatting
+- Migrated from ESLint/Prettier to Biome with markdownlint
+- Added `check-biome` and `check-markdown` scripts
+- Updated VSCode extensions and settings for Biome support
+
+### TypeScript Configuration
+- Simplified to single-file type checking (no project references)
+- Added `moduleResolution: ""bundler""` and `module: ""esnext""`
+- Updated `check-types` script to use `tsc -p tsconfig.json --pretty`
+
+### Build Tools
+- Confirmed migration to tsdown for all library builds
+- Vite retained only for Vitest (test runner)
+
+### Quality Checks
+- Added comprehensive `yarn check` script
+- Includes: check-types, check-biome, check-circular, check-markdown
+- All script names use hyphen separators (no colons)
+
+### VSCode Integration
+- Updated settings.json with TypeScript workspace SDK
+- Configured tasks.json with check-types as default build
+- Updated extension recommendations
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,bdb5f0ba3a8c0b2c45c9b4ff059fd3e44b2f7789,2025-10-01,[skip ci],"fix: trigger docs deployment on VERSION changes and releases (#12)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+---------
+
+Co-authored-by: rafa-dot-el <137831816+rafa-dot-el@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: GitHub Action <action@github.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,5ce6167523f3e87e434580443a1ffe1e0bd56316,2025-10-01,[skip ci],"fix: use absolute path with baseURL for hero image (#14)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+---------
+
+Co-authored-by: rafa-dot-el <137831816+rafa-dot-el@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: GitHub Action <action@github.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,d2de46e5b5205a87a83da7f49c4678a1c34012ee,2025-10-01,[skip ci],"feat: add hero background image (#15)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+* feat: add hero background image (1.1MB JPG)
+
+The hero-bg.jpg file was in the static directory but never committed to git,
+causing 404 errors on the deployed site.
+
+---------
+
+Co-authored-by: rafa-dot-el <137831816+rafa-dot-el@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: GitHub Action <action@github.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,d2de46e5b5205a87a83da7f49c4678a1c34012ee,2025-10-01,[skip ci],"feat: add hero background image (#15)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+* feat: add hero background image (1.1MB JPG)
+
+The hero-bg.jpg file was in the static directory but never committed to git,
+causing 404 errors on the deployed site.
+
+---------
+
+Co-authored-by: rafa-dot-el <137831816+rafa-dot-el@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: GitHub Action <action@github.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,5ce6167523f3e87e434580443a1ffe1e0bd56316,2025-10-01,[skip ci],"fix: use absolute path with baseURL for hero image (#14)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+---------
+
+Co-authored-by: rafa-dot-el <137831816+rafa-dot-el@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: GitHub Action <action@github.com>"
+claude-202510.jsonl.gz,Claude Code,journeyman33/dot-ai,65112417d5eb2a839e6ec93fe41f39e6315739fe,2025-10-01,[skip ci],"feat(prd-111): Complete Integration Testing Framework (#131)
+
+* feat(prd-111): implement integration testing framework foundation
+
+- Complete integration test framework with Kind + CNPG + Kyverno + Qdrant + Claude Haiku
+- Version tool integration tests with comprehensive response validation pattern
+- Infrastructure setup scripts for test cluster creation/destruction
+- Namespace-based test isolation with async cleanup
+- System status validation achieving 'healthy' state across all services
+- First unit test elimination: deleted tests/tools/version.test.ts (869 lines → 4 integration tests)
+- Updated PRD checkboxes for completed foundation items
+- Added comprehensive work log entry with progress summary
+
+Progress: 25% complete (11/42 items) - Milestone 1 Foundation nearly complete (8/12)
+
+* docs(prd-111): correct tool breakdown for integration testing
+
+- Split ManageOrgData into 3 distinct test areas: Patterns, Policies, Capabilities
+- Group workflow tools under Recommend (recommend → chooseSolution → answerQuestion → generateManifests → deployManifests)
+- Milestone 2 now reflects 8 actual tool test areas vs 5 oversimplified
+- Aligns with actual MCP server registration (9 tools) and user workflows
+
+Milestone 2: 1/8 complete (Version tool done, 7 remaining)
+
+* docs(prd-111): update Jest references to Vitest and clarify incremental unit test deletion
+
+- Replace Jest with Vitest in all configuration examples and decisions
+- Clarify that unit tests are deleted immediately when integration tests prove coverage
+- Update parallel test execution config to use Vitest maxConcurrency
+- Reflect actual implementation approach: immediate deletion vs batched phases
+
+Technical accuracy: PRD now matches actual Vitest-based implementation
+
+* feat(prd-111): complete ManageOrgData capabilities integration testing
+
+- Implement comprehensive capabilities integration tests (16/16 passing)
+- Fix timeout issues by extending to 20 minutes for long-running scans
+- Remove deleteAll race condition"
+claude-202510.jsonl.gz,Claude Code,journeyman33/dot-ai,ae5800c63e09e6b9348687161c93d0be74b8676b,2025-10-01,[skip ci],"Close PRD #3 as duplicate of PRD #97
+
+The remediate MCP tool (PRD #97) delivers all monitoring and observability
+functionality originally envisioned in PRD #3:
+- On-demand status queries via kubectl operations
+- AI-powered troubleshooting with investigation loop
+- Health checks and diagnostics
+- Performance analysis and bottleneck identification
+- Actionable remediation recommendations
+
+Moved PRD to done/ directory.
+
+[skip ci]
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,293fa61052c0f499e71062060d15b1abed9b3927,2025-10-01,[skip ci],"fix: hero background path and button icon spacing (#17)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+* feat: add hero background image (1.1MB JPG)
+
+The hero-bg.jpg file was in the static directory but never committed to git,
+causing 404 errors on the deployed site.
+
+* fix: hero background path and button icon spacing
+
+- Use relative path (../images/hero-bg.jpg) instead of absolute path
+  for hero background image. This works for both local development and
+  GitHub Pages deployment by resolving relative to the CSS file location.
+
+- Add mr-2 class to all button icons in Community section for consistent
+  spacing between icons and text, matching the pattern used in other
+  sections.
+
+Fixes:
+- Local development now shows hero background correctly
+- Button icon spacing is now consistent across all sections
+
+---------
+
+Co-authored-by: rafa-dot-el <137831816+rafa-dot-el@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: GitHub Action <action@github.com>"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,5f10b3674695ce91708f7f12d1af5596a2eb2ced,2025-10-01,[skip ci],"fix: pin GitHub Actions tools to Go 1.23 compatible versions (#19)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+* feat: add hero background image (1.1MB JPG)
+
+The hero-bg.jpg file was in the static directory but never committed to git,
+causing 404 errors on the deployed site.
+
+* fix: pin gosec and gotestsum to Go 1.23 compatible versions (#18)
+
+* fix: pin gosec and gotestsum to Go 1.23 compatible versions
+
+Pin tool versions to avoid breakage:
+- gosec: @v2.22.0 (v2.22.9+ requires Go 1.24)
+- gotestsum: @v1.12.0 (v1.13.0+ requires Go 1.24)
+
+These tools released versions requiring Go 1.24 which doesn't exist yet
+(latest stable is Go 1.23). Pinning to last compatible versions ensures
+CI pipeline stability.
+
+Fixes:
+- Security job failing with gosec installation error
+- Test job failing with gotestsum installation error
+- Test report job failing due to missing tests.xml file
+
+* fix: pin gosec and gotestsum in pr-feedback and release workflows
+
+Extend version pinning to all workflows using these tools:
+- pr-feedback.yml: pin gote"
+claude-202510.jsonl.gz,Claude Code,vfarcic/dot-ai,fe13d82107d69ae727677f675de91525e7f84680,2025-10-01,[skip ci],"feat: Unified Deployment Tool (PRD 114) (#133)
+
+* feat(prd-114): write TDD integration tests for unified recommend tool
+
+- Added Decision 5: Use 'recommend' tool name instead of 'deploy'
+- Updated all PRD references from deploy to recommend throughout
+- Wrote integration tests with stage-based routing (answerQuestion:required format)
+- Updated test expectations for unified tool responses and agent instructions
+- Completed Milestone 4 test suite updates (4/5 items)
+
+Progress: 13% complete - TDD preparation phase done, ready for implementation
+
+* fix(tests): update test infrastructure to avoid port conflicts
+
+- Remove ports 80/443 from Kind cluster (not needed for tests)
+- Use port 6335 for test Qdrant instance (avoid conflict with main instance)
+- Update test server to connect to Qdrant on port 6335
+- Add @tests/integration/README.md reference to CLAUDE.md for setup instructions
+
+* feat(prd-114): implement stage-based routing for unified recommend tool
+
+Implement stage routing in recommend tool to handle complete deployment
+workflow through single MCP tool with stage parameter.
+
+Changes:
+- Add stage routing logic in recommend.ts to dispatch to appropriate handlers
+- Support stage formats: recommend, chooseSolution, answerQuestion:required, etc.
+- Add QDRANT_CAPABILITIES_COLLECTION env var to support test data collection
+- Update nextAction responses to use unified stage-based format
+- Configure test environment to use pre-populated capabilities-policies collection
+
+Implementation:
+- recommend.ts: Added stage routing dispatcher at handler entry point
+- schema.ts: Made capability collection configurable via environment variable
+- answer-question.ts: Updated nextAction to use stage:answerQuestion:<stage> format
+- choose-solution.ts: Updated nextAction to use stage:answerQuestion:required format
+- package.json: Added QDRANT_CAPABILITIES_COLLECTION to test server env vars
+
+Testing:
+- Integration tests pass with complete workflow validation
+- Test uses capabilities-policie"
+claude-202510.jsonl.gz,Claude Code,5mehulhelp5/ddev,40fad69ebe05ef2e86c9778c2423ecb3a158946c,2025-10-01,[skip ci],"feat(postgres): Support postgres:18, fixes #7661 (#7662) [skip ci]
+
+Co-authored-by: Stanislav Zhuk <stasadev@gmail.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: ChatGPT <chatgpt@openai.com>"
+claude-202510.jsonl.gz,Claude Code,green-coding-solutions/green-metrics-tool,44bed80423be653bec18a1a14c36f1a8a3493334,2025-10-01,[skip ci],"Add container dependency collection (#1297)
+
+* Add dependency resolver integration for container dependency tracking
+
+Implements parallel dependency collection after BOOT phase with asyncio execution,
+10-second timeout per container, and all-or-nothing storage policy. Includes
+comprehensive testing with 100% test coverage.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* Minor test improvements
+
+* Fix usage_scenario_dependencies NULL constraint violations
+
+- Add NOT NULL DEFAULT '{}' constraint to usage_scenario_dependencies columns in structure.sql
+- Update migration to handle existing NULL values before applying constraints
+- Initialize __usage_scenario_dependencies as empty dict instead of None
+- Remove conditional NULL checks when inserting dependency data
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* Fix --dev-no-metrics causing phase stats error
+
+Add missing --dev-no-metrics check in _process_phase_stats() to prevent
+""Metrics was empty and no phase_stats could be created"" error when using
+--dev-no-metrics flag. Phase stats cannot be calculated without metrics data.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* Fix dependency resolver path and enhance dependency output display
+
+- Updated hardcoded path from incorrect 'gcs' to 'green-coding-solutions'
+- Fixed path expansion to use ~/ instead of $HOME for proper resolution
+- Enhanced dependency collection output to show container name, image, and full hash
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* Revert ""Fix usage_scenario_dependencies NULL constraint violations""
+
+This reverts commit eacea2fff1e4ecdd993cff5769414b7d7f555d37.
+
+* Fix dependency collection timing issue and improve test quality
+
+* Add new column only in runs table
+
+* Add dependencies variable to api
+
+* Replac"
+claude-202510.jsonl.gz,Claude Code,rafa-dot-el/mcp-shell,138fa46f2c70ec5d092daec8747647c6553a8494,2025-10-02,[skip ci],"fix: hero button spacing using flexbox gap (#23)
+
+* feat: enhance landing page with modern tech design (#2)
+
+All pipeline fixes and landing page improvements merged.
+
+* feat: add attestation links to release notes
+
+Automatically include SLSA attestation verification instructions
+in GitHub release notes with direct links to attestation page.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore: bump version to 0.1.6 [skip ci]
+
+* fix: docs workflow now triggers on VERSION changes and releases
+
+* Update coverage badge [skip ci]
+
+* fix: correct image and link paths for subdirectory deployment
+
+- Change hero image path from /images/ to images/ (relative path)
+- Update internal links to use relref shortcode for proper baseURL handling
+- Fixes 404 error on hero background image
+
+* fix: use absolute path with baseURL for hero image
+
+The image needs the full path including /mcp-shell/ subdirectory since the site
+is deployed to GitHub Pages at that subdirectory, not the root domain.
+
+* feat: add hero background image (1.1MB JPG)
+
+The hero-bg.jpg file was in the static directory but never committed to git,
+causing 404 errors on the deployed site.
+
+* fix: pin gosec and gotestsum to Go 1.23 compatible versions (#18)
+
+* fix: pin gosec and gotestsum to Go 1.23 compatible versions
+
+Pin tool versions to avoid breakage:
+- gosec: @v2.22.0 (v2.22.9+ requires Go 1.24)
+- gotestsum: @v1.12.0 (v1.13.0+ requires Go 1.24)
+
+These tools released versions requiring Go 1.24 which doesn't exist yet
+(latest stable is Go 1.23). Pinning to last compatible versions ensures
+CI pipeline stability.
+
+Fixes:
+- Security job failing with gosec installation error
+- Test job failing with gotestsum installation error
+- Test report job failing due to missing tests.xml file
+
+* fix: pin gosec and gotestsum in pr-feedback and release workflows
+
+Extend version pinning to all workflows using these tools:
+- pr-feedback.yml: pin gotestsum@v1.12.0 and "
+claude-202510.jsonl.gz,Claude Code,raphaelportmann/ddev,40fad69ebe05ef2e86c9778c2423ecb3a158946c,2025-10-02,[skip ci],"feat(postgres): Support postgres:18, fixes #7661 (#7662) [skip ci]
+
+Co-authored-by: Stanislav Zhuk <stasadev@gmail.com>
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: ChatGPT <chatgpt@openai.com>"
+claude-202510.jsonl.gz,Claude Code,shapeshift/web,185dd785236556432836a8ba926483a5f32cdab1,2025-10-02,[skip ci],"wip: display both withdraw and claim transactions for completed Arbitrum bridges [skip ci]
+
+- Fix race condition where action subscriber was overwriting claimTxHash
+- Add backfill logic for historical claim transaction hashes
+- Improve transaction labels: ""Withdraw Tx"" (L2) and ""Claim Tx"" (L1)
+- Add claimTx translation key for clarity
+- Preserve claimTxHash in all action subscriber updates
+
+Now shows both transactions correctly:
+- Withdraw Tx → Arbitrum transaction (withdrawal initiation)
+- Claim Tx → Ethereum transaction (claim finalization)
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,ilan-pinto/alc-lite,b5dd6183c07d8a4384eb5b63fb9507a1f6b160af,2025-10-02,[skip ci],"fix: modify CI auto-increment to create PR instead of direct commit
+
+The auto-increment version step now creates a pull request instead of
+committing directly to the protected master branch. This change:
+
+- Creates a new branch (auto-version-bump-v{VERSION})
+- Commits the version change to that branch
+- Uses GitHub CLI to create a PR to master
+- Respects branch protection rules requiring PRs
+- Prevents recursive CI runs with [skip ci] tag
+
+This resolves the ""protected branch hook declined"" error while
+maintaining automated version management through the PR workflow.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,shapeshift/web,e128b2315d44cd85be3bf7029b3de73b8dd42f65,2025-10-02,[skip ci],"[skip ci] wip: refactor ArbitrumBridge action subscriber
+
+- Fix infinite loop with early returns and proper dependencies
+- Replace imperative forEach with functional chain pattern
+- Remove unnecessary destructuring and AI spew comments
+- Use proper state access patterns (useAppSelector vs store.getState)
+- Remove eslint-disable by including honest dependencies
+- Clean up code style to match codebase patterns
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202510.jsonl.gz,Claude Code,shapeshift/web,3ef3a7115cd13093e1c23992adcb4dfd81840a47,2025-10-02,[skip ci],"fix: cleanup arbitrum bridge action components [skip ci]
+
+- Fix modal redundant claimDetails check
+- Rename handleSubmit to onConfirm for clarity
+- Add proper early returns for missing assets
+- Fix Amount.Fiat fallback value from '0.00' to '0'
+- Fix defaultIsOpen logic to only open for ClaimAvailable
+- Add logical newlines between const groups
+- Fix TypeScript optional chaining issues
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+cursor-202509.jsonl.gz,Cursor Agent,Zion-Holdings/zion.app,e4121159119a44f1d0f84054ff6465b55bdafbf2,2025-09-09,[skip ci],chore(netlify): trigger deploy by touching config [skip ci]
+cursor-202509.jsonl.gz,Cursor Agent,Zion-Holdings/zion.app,6aa3cb1ef14f7f1d73d6628d2ef537b05007a955,2025-09-09,[skip ci],chore(netlify): bump trigger comment to force fresh deploy [skip ci]
+claude-202509.jsonl.gz,Claude Code,adobe/aem-status,7f730547b00592b563cb6579ef352596f339e522,2025-09-01,[skip ci],"feat: auto-commit incidents index after update
+
+- Added automatic commit and push of incidents/index.json after updates
+- Added proper permissions for GitHub Actions to write to repository
+- Implemented safeguards to prevent infinite loops:
+  - paths-ignore for incidents/index.json to prevent workflow triggering on its own commits
+  - [skip ci] in commit message as additional safeguard
+  - Check for actual changes before committing
+- Workflow will only commit if there are actual changes to index.json
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+Signed-off-by: Lars Trieloff <lars@trieloff.net>"
+claude-202509.jsonl.gz,Claude Code,adobe/aem-status,7f730547b00592b563cb6579ef352596f339e522,2025-09-01,[skip ci],"feat: auto-commit incidents index after update
+
+- Added automatic commit and push of incidents/index.json after updates
+- Added proper permissions for GitHub Actions to write to repository
+- Implemented safeguards to prevent infinite loops:
+  - paths-ignore for incidents/index.json to prevent workflow triggering on its own commits
+  - [skip ci] in commit message as additional safeguard
+  - Check for actual changes before committing
+- Workflow will only commit if there are actual changes to index.json
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+Signed-off-by: Lars Trieloff <lars@trieloff.net>"
+claude-202509.jsonl.gz,Claude Code,ddev-test/ddev,06209dd4093d4d2e78370a01d2c71b6c4c76ccc4,2025-09-01,[skip ci],"fix(backdrop): Fix nginx config for routes conflicting with directories, fixes #7495 (#7496) [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>"
+claude-202509.jsonl.gz,Claude Code,Comfy-Org/ComfyUI_frontend,2a5e0d231edca54d2078fdefc7165af056f398cc,2025-09-01,[skip ci],"Decouple link and slot hit-testing out of Litegraph (#5134)
+
+* [feat] TransformPane - Viewport synchronization layer for Vue nodes (#4304)
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Benjamin Lu <benceruleanlu@proton.me>
+Co-authored-by: github-actions <github-actions@github.com>
+
+* Update locales [skip ci]
+
+* Update locales [skip ci]
+
+* Add vue node feature flag (#4927)
+
+* feat: Implement CRDT-based layout system for Vue nodes (#4959)
+
+* feat: Implement CRDT-based layout system for Vue nodes
+
+Major refactor to solve snap-back issues and create single source of truth for node positions:
+
+- Add Yjs-based CRDT layout store for conflict-free position management
+- Implement layout mutations service with clean API
+- Create Vue composables for layout access and node dragging
+- Add one-way sync from layout store to LiteGraph
+- Disable LiteGraph dragging when Vue nodes mode is enabled
+- Add z-index management with bring-to-front on node interaction
+- Add comprehensive TypeScript types for layout system
+- Include unit tests for layout store operations
+- Update documentation to reflect CRDT architecture
+
+This provides a solid foundation for both single-user performance and future real-time collaboration features.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* style: Apply linter fixes to layout system
+
+* fix: Remove unnecessary README files and revert services README
+
+- Remove unnecessary types/README.md file
+- Revert unrelated changes to services/README.md
+- Keep only relevant documentation for the layout system implementation
+
+These were issues identified during PR review that needed to be addressed.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* refactor: Clean up layout store and implement proper CRDT operations
+
+- Created dedicated layoutOperations.ts with production-grade CRDT interfaces
+- Integrated existing QuadTree spatial index instead of simple cache
+- Split composables into separate"
+claude-202509.jsonl.gz,Claude Code,Comfy-Org/ComfyUI_frontend,2a5e0d231edca54d2078fdefc7165af056f398cc,2025-09-01,[skip ci],"Decouple link and slot hit-testing out of Litegraph (#5134)
+
+* [feat] TransformPane - Viewport synchronization layer for Vue nodes (#4304)
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Benjamin Lu <benceruleanlu@proton.me>
+Co-authored-by: github-actions <github-actions@github.com>
+
+* Update locales [skip ci]
+
+* Update locales [skip ci]
+
+* Add vue node feature flag (#4927)
+
+* feat: Implement CRDT-based layout system for Vue nodes (#4959)
+
+* feat: Implement CRDT-based layout system for Vue nodes
+
+Major refactor to solve snap-back issues and create single source of truth for node positions:
+
+- Add Yjs-based CRDT layout store for conflict-free position management
+- Implement layout mutations service with clean API
+- Create Vue composables for layout access and node dragging
+- Add one-way sync from layout store to LiteGraph
+- Disable LiteGraph dragging when Vue nodes mode is enabled
+- Add z-index management with bring-to-front on node interaction
+- Add comprehensive TypeScript types for layout system
+- Include unit tests for layout store operations
+- Update documentation to reflect CRDT architecture
+
+This provides a solid foundation for both single-user performance and future real-time collaboration features.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* style: Apply linter fixes to layout system
+
+* fix: Remove unnecessary README files and revert services README
+
+- Remove unnecessary types/README.md file
+- Revert unrelated changes to services/README.md
+- Keep only relevant documentation for the layout system implementation
+
+These were issues identified during PR review that needed to be addressed.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* refactor: Clean up layout store and implement proper CRDT operations
+
+- Created dedicated layoutOperations.ts with production-grade CRDT interfaces
+- Integrated existing QuadTree spatial index instead of simple cache
+- Split composables into separate"
+claude-202509.jsonl.gz,Claude Code,stasadev/ddev,e15433c067f81905b6360629779fb1212d68ca2b,2025-09-02,[skip ci],"fix: report MariaDB/MySQL/PostgreSQL client install failures and refactor timeout logic (#7542) [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Stanislav Zhuk <stasadev@gmail.com>"
+claude-202509.jsonl.gz,Claude Code,stasadev/ddev,e15433c067f81905b6360629779fb1212d68ca2b,2025-09-02,[skip ci],"fix: report MariaDB/MySQL/PostgreSQL client install failures and refactor timeout logic (#7542) [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Stanislav Zhuk <stasadev@gmail.com>"
+claude-202509.jsonl.gz,Claude Code,ddev/ddev,e15433c067f81905b6360629779fb1212d68ca2b,2025-09-02,[skip ci],"fix: report MariaDB/MySQL/PostgreSQL client install failures and refactor timeout logic (#7542) [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Stanislav Zhuk <stasadev@gmail.com>"
+claude-202509.jsonl.gz,Claude Code,Cybonto/violentUTF,6c289cceb23f12268b032508065c4095574e5f65,2025-09-02,[skip ci],"Dev nightly push to Main (#77)
+
+* Fix most critical security issues #24
+
+  1. XSS Vulnerability (B701) - Fixed by enabling Jinja2 autoescape
+  2. Weak Hash Usage (B324) - Fixed by adding usedforsecurity=False to MD5
+  3. Request Timeouts (B113) - Fixed all 10 instances with 30-second timeouts
+
+* Fix high impact security issues
+
+  1. SQL Injection Prevention - Added identifier quoting for dynamic table names
+  2. Network Binding Security - Implemented secure defaults with environment variable control
+  3. Bare Except Clauses - Fixed all 41 instances with proper except Exception: handling
+
+* Fix E402 issues #24
+
+* Fix F541 #24
+
+* Add exceptions to E402
+
+* Fix lingering issues with Black and Isort
+
+* Fix Bandit issues #24
+
+* fix bugs in codes #24
+
+* Fix CI/CD issues
+
+* update GH action cache details
+
+* Fix bugs in files
+
+* Update ViolentUTF setup with current configuration
+
+- Added APISIX nginx.conf configuration file
+- Added Zscaler certificate for enterprise environments
+- Current working state after successful setup completion
+- All services running and configured properly
+- Configuration files (config.yaml, dashboard.yaml, .env) properly ignored for security
+
+* minor update
+
+* Update setup_macos.sh
+
+* Fix CI/CD fails
+
+* Fix Keycloak 403 issue: Remove hardcoded nginx.conf and add to .gitignore
+
+- Remove apisix/conf/nginx.conf that contained Docker-specific DNS config (127.0.0.11)
+- Add nginx.conf to .gitignore as it should be auto-generated at runtime
+- This fixes 403 Forbidden errors when Streamlit (host) tries to access Keycloak directly
+
+The hardcoded DNS resolver 127.0.0.11 was interfering with host-to-container
+communication, causing DNS resolution failures for localhost requests.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore(api): bump pyjwt[crypto] in /violentutf_api/fastapi_app (#57)
+
+Bumps [pyjwt[crypto]](https://github.com/jpadilla/pyjwt) from 2.8.0 to 2.10.1.
+- [Release notes](https://gith"
+claude-202509.jsonl.gz,Claude Code,Cybonto/violentUTF,6c289cceb23f12268b032508065c4095574e5f65,2025-09-02,[skip ci],"Dev nightly push to Main (#77)
+
+* Fix most critical security issues #24
+
+  1. XSS Vulnerability (B701) - Fixed by enabling Jinja2 autoescape
+  2. Weak Hash Usage (B324) - Fixed by adding usedforsecurity=False to MD5
+  3. Request Timeouts (B113) - Fixed all 10 instances with 30-second timeouts
+
+* Fix high impact security issues
+
+  1. SQL Injection Prevention - Added identifier quoting for dynamic table names
+  2. Network Binding Security - Implemented secure defaults with environment variable control
+  3. Bare Except Clauses - Fixed all 41 instances with proper except Exception: handling
+
+* Fix E402 issues #24
+
+* Fix F541 #24
+
+* Add exceptions to E402
+
+* Fix lingering issues with Black and Isort
+
+* Fix Bandit issues #24
+
+* fix bugs in codes #24
+
+* Fix CI/CD issues
+
+* update GH action cache details
+
+* Fix bugs in files
+
+* Update ViolentUTF setup with current configuration
+
+- Added APISIX nginx.conf configuration file
+- Added Zscaler certificate for enterprise environments
+- Current working state after successful setup completion
+- All services running and configured properly
+- Configuration files (config.yaml, dashboard.yaml, .env) properly ignored for security
+
+* minor update
+
+* Update setup_macos.sh
+
+* Fix CI/CD fails
+
+* Fix Keycloak 403 issue: Remove hardcoded nginx.conf and add to .gitignore
+
+- Remove apisix/conf/nginx.conf that contained Docker-specific DNS config (127.0.0.11)
+- Add nginx.conf to .gitignore as it should be auto-generated at runtime
+- This fixes 403 Forbidden errors when Streamlit (host) tries to access Keycloak directly
+
+The hardcoded DNS resolver 127.0.0.11 was interfering with host-to-container
+communication, causing DNS resolution failures for localhost requests.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore(api): bump pyjwt[crypto] in /violentutf_api/fastapi_app (#57)
+
+Bumps [pyjwt[crypto]](https://github.com/jpadilla/pyjwt) from 2.8.0 to 2.10.1.
+- [Release notes](https://gith"
+claude-202509.jsonl.gz,Claude Code,Cybonto/violentUTF,6c289cceb23f12268b032508065c4095574e5f65,2025-09-02,[skip ci],"Dev nightly push to Main (#77)
+
+* Fix most critical security issues #24
+
+  1. XSS Vulnerability (B701) - Fixed by enabling Jinja2 autoescape
+  2. Weak Hash Usage (B324) - Fixed by adding usedforsecurity=False to MD5
+  3. Request Timeouts (B113) - Fixed all 10 instances with 30-second timeouts
+
+* Fix high impact security issues
+
+  1. SQL Injection Prevention - Added identifier quoting for dynamic table names
+  2. Network Binding Security - Implemented secure defaults with environment variable control
+  3. Bare Except Clauses - Fixed all 41 instances with proper except Exception: handling
+
+* Fix E402 issues #24
+
+* Fix F541 #24
+
+* Add exceptions to E402
+
+* Fix lingering issues with Black and Isort
+
+* Fix Bandit issues #24
+
+* fix bugs in codes #24
+
+* Fix CI/CD issues
+
+* update GH action cache details
+
+* Fix bugs in files
+
+* Update ViolentUTF setup with current configuration
+
+- Added APISIX nginx.conf configuration file
+- Added Zscaler certificate for enterprise environments
+- Current working state after successful setup completion
+- All services running and configured properly
+- Configuration files (config.yaml, dashboard.yaml, .env) properly ignored for security
+
+* minor update
+
+* Update setup_macos.sh
+
+* Fix CI/CD fails
+
+* Fix Keycloak 403 issue: Remove hardcoded nginx.conf and add to .gitignore
+
+- Remove apisix/conf/nginx.conf that contained Docker-specific DNS config (127.0.0.11)
+- Add nginx.conf to .gitignore as it should be auto-generated at runtime
+- This fixes 403 Forbidden errors when Streamlit (host) tries to access Keycloak directly
+
+The hardcoded DNS resolver 127.0.0.11 was interfering with host-to-container
+communication, causing DNS resolution failures for localhost requests.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore(api): bump pyjwt[crypto] in /violentutf_api/fastapi_app (#57)
+
+Bumps [pyjwt[crypto]](https://github.com/jpadilla/pyjwt) from 2.8.0 to 2.10.1.
+- [Release notes](https://gith"
+claude-202509.jsonl.gz,Claude Code,Cybonto/violentUTF,6c289cceb23f12268b032508065c4095574e5f65,2025-09-02,[skip ci],"Dev nightly push to Main (#77)
+
+* Fix most critical security issues #24
+
+  1. XSS Vulnerability (B701) - Fixed by enabling Jinja2 autoescape
+  2. Weak Hash Usage (B324) - Fixed by adding usedforsecurity=False to MD5
+  3. Request Timeouts (B113) - Fixed all 10 instances with 30-second timeouts
+
+* Fix high impact security issues
+
+  1. SQL Injection Prevention - Added identifier quoting for dynamic table names
+  2. Network Binding Security - Implemented secure defaults with environment variable control
+  3. Bare Except Clauses - Fixed all 41 instances with proper except Exception: handling
+
+* Fix E402 issues #24
+
+* Fix F541 #24
+
+* Add exceptions to E402
+
+* Fix lingering issues with Black and Isort
+
+* Fix Bandit issues #24
+
+* fix bugs in codes #24
+
+* Fix CI/CD issues
+
+* update GH action cache details
+
+* Fix bugs in files
+
+* Update ViolentUTF setup with current configuration
+
+- Added APISIX nginx.conf configuration file
+- Added Zscaler certificate for enterprise environments
+- Current working state after successful setup completion
+- All services running and configured properly
+- Configuration files (config.yaml, dashboard.yaml, .env) properly ignored for security
+
+* minor update
+
+* Update setup_macos.sh
+
+* Fix CI/CD fails
+
+* Fix Keycloak 403 issue: Remove hardcoded nginx.conf and add to .gitignore
+
+- Remove apisix/conf/nginx.conf that contained Docker-specific DNS config (127.0.0.11)
+- Add nginx.conf to .gitignore as it should be auto-generated at runtime
+- This fixes 403 Forbidden errors when Streamlit (host) tries to access Keycloak directly
+
+The hardcoded DNS resolver 127.0.0.11 was interfering with host-to-container
+communication, causing DNS resolution failures for localhost requests.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore(api): bump pyjwt[crypto] in /violentutf_api/fastapi_app (#57)
+
+Bumps [pyjwt[crypto]](https://github.com/jpadilla/pyjwt) from 2.8.0 to 2.10.1.
+- [Release notes](https://gith"
+claude-202509.jsonl.gz,Claude Code,Cybonto/violentUTF,6c289cceb23f12268b032508065c4095574e5f65,2025-09-02,[skip ci],"Dev nightly push to Main (#77)
+
+* Fix most critical security issues #24
+
+  1. XSS Vulnerability (B701) - Fixed by enabling Jinja2 autoescape
+  2. Weak Hash Usage (B324) - Fixed by adding usedforsecurity=False to MD5
+  3. Request Timeouts (B113) - Fixed all 10 instances with 30-second timeouts
+
+* Fix high impact security issues
+
+  1. SQL Injection Prevention - Added identifier quoting for dynamic table names
+  2. Network Binding Security - Implemented secure defaults with environment variable control
+  3. Bare Except Clauses - Fixed all 41 instances with proper except Exception: handling
+
+* Fix E402 issues #24
+
+* Fix F541 #24
+
+* Add exceptions to E402
+
+* Fix lingering issues with Black and Isort
+
+* Fix Bandit issues #24
+
+* fix bugs in codes #24
+
+* Fix CI/CD issues
+
+* update GH action cache details
+
+* Fix bugs in files
+
+* Update ViolentUTF setup with current configuration
+
+- Added APISIX nginx.conf configuration file
+- Added Zscaler certificate for enterprise environments
+- Current working state after successful setup completion
+- All services running and configured properly
+- Configuration files (config.yaml, dashboard.yaml, .env) properly ignored for security
+
+* minor update
+
+* Update setup_macos.sh
+
+* Fix CI/CD fails
+
+* Fix Keycloak 403 issue: Remove hardcoded nginx.conf and add to .gitignore
+
+- Remove apisix/conf/nginx.conf that contained Docker-specific DNS config (127.0.0.11)
+- Add nginx.conf to .gitignore as it should be auto-generated at runtime
+- This fixes 403 Forbidden errors when Streamlit (host) tries to access Keycloak directly
+
+The hardcoded DNS resolver 127.0.0.11 was interfering with host-to-container
+communication, causing DNS resolution failures for localhost requests.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* chore(api): bump pyjwt[crypto] in /violentutf_api/fastapi_app (#57)
+
+Bumps [pyjwt[crypto]](https://github.com/jpadilla/pyjwt) from 2.8.0 to 2.10.1.
+- [Release notes](https://gith"
+claude-202509.jsonl.gz,Claude Code,punkrock34/ddev,e15433c067f81905b6360629779fb1212d68ca2b,2025-09-02,[skip ci],"fix: report MariaDB/MySQL/PostgreSQL client install failures and refactor timeout logic (#7542) [skip ci]
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Stanislav Zhuk <stasadev@gmail.com>"
+claude-202509.jsonl.gz,Claude Code,mkirkup/mike-kirkup-blog,48ad3b7fadbff8a4bb68d10817ffb88ea0ed6be0,2025-09-02,[skip ci],"Fix duplicate email issue by persisting sent posts to repository
+
+- Changed workflow to commit sent-posts.json back to repository
+- Pre-populated sent-posts.json with already sent blog posts
+- Removed broken cache implementation that wasn't persisting
+- Added [skip ci] to automated commits to avoid triggering workflows
+
+This ensures the sent posts list persists between workflow runs,
+preventing Buttondown from blocking duplicate emails every hour.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202509.jsonl.gz,Claude Code,trieloff/as-a-bot,6923150b10fb17396451ff2afb2a9845f44fa286,2025-09-02,[skip ci],"demo: create file using token from broker [skip ci]
+
+Successfully demonstrated the token broker functionality:
+- Created a demo file via GitHub API using app token
+- Posted comment on PR #1 as the GitHub App
+- Token obtained from https://as-bot-worker.minivelos.workers.dev
+- App: as-a-bot-app (ID: 1881227)
+
+This proves the token broker is fully operational and can facilitate
+all GitHub App actions with proper authentication.
+
+🤖 Generated with Claude Code (https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202509.jsonl.gz,Claude Code,shapeshift/web,c0bc2a2debdfa144f589d21b06c688375bde6214,2025-09-03,[skip ci],"[skip ci] wip: navigation dropdown active state working
+
+- Add useLocation hook and isActive logic for Trade dropdown
+- Implement active state detection for /trade, /limit, /claim, /buy-crypto routes
+- Fix styling by using unstyled MenuButton with inner Box for text styling
+- Navigation clicks and active state styling both working
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202508.jsonl.gz,Claude Code,graphistry/louie-py,c35e416a9cba5f19ba398c77045b8e4b9ba92f0f,2025-08-02,[skip ci],"feat(notebook): Add notebook-friendly API with lui() interface (#12)
+
+* docs: enhance AI task plan template with detailed structure and protocol
+
+- Add comprehensive meta section with clear usage instructions
+- Introduce critical meta-goals emphasizing plan as single source of truth
+- Add anti-drift protocol with three commandments for memory management
+- Expand status legend with more granular states (FAILED, SKIPPED, BLOCKED)
+- Include quick reference section with key commands and paths
+- Add detailed step protocol with rules for atomic, verifiable steps
+- Include context preservation sections for decisions and lessons learned
+- Structure template for better self-documentation and AI resumability
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* feat(notebook): add notebook-friendly API with lui() interface
+
+Implements a streamlined notebook interface based on comprehensive usability studies:
+
+Features:
+- Global cursor with implicit thread management
+- DataFrame shortcuts (lui.df, lui.dfs, lui.text)
+- Configurable traces (not hard-coded)
+- User-friendly error messages with helpful suggestions
+- History navigation (lui[-1], lui[-2])
+- Rich Jupyter display with quick help
+- Graceful handling of missing data (returns None/empty, no exceptions)
+
+Implementation:
+- Created louieai.notebook module with GlobalCursor class
+- Added ResponseProxy for historical data access
+- Fixed hard-coded traces in client.py
+- Created 61 unit tests with 100% pass rate
+- Added 4 comprehensive example notebooks
+
+Security:
+- All credentials use environment variables
+- No hardcoded secrets in code or notebooks
+- Passed security audit
+
+Based on usability roleplay studies with 8 personas that validated
+the global cursor pattern as most intuitive for notebook workflows.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+
+* fix: resolve CI issues for notebook API
+
+- Fix all linting issues"
+claude-202508.jsonl.gz,Claude Code,petems/terraform-provider-extip,22881062fc03afd7937f9db90c3f2a72d56c9302,2025-08-02,[skip ci],"fix: remove [skip ci] from semantic release commits to enable Release workflow
+
+This change ensures that when semantic-release creates new version commits,
+they will trigger the Release workflow to run GoReleaser for proper artifact
+generation and GitHub releases.
+
+🤖 Generated with [Claude Code](https://claude.ai/code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+claude-202508.jsonl.gz,Claude Code,tnorlund/Portfolio,70a8067bcce3556ea757771b00877f4709e6e9b0,2025-08-02,[skip ci],"Fix/pylint improvements final (#291)
+
+* fix: resolve cyclic imports and remove unused imports
+
+- Fixed cyclic imports in services layer (6 files)
+- Fixed cyclic imports in data layer (18 files)
+- Removed unused imports from several files
+- Improved pylint score from 8.00 to 8.02
+
+* docs: add prompts for fixing line-too-long pylint errors
+
+- Created comprehensive prompt templates for AI-assisted fixing
+- Added file-specific prompts for top 20 files with most errors
+- Included common patterns and examples
+- Added workflow instructions and progress tracking
+
+* Fix pylint line length issues (#229)
+
+* Fix pylint line length issues in instance data (#230)
+
+* [receipt_dynamo] Fix line length in GPT module (#231)
+
+* fix: resolve pylint line length issues (#232)
+
+* Fix pylint line-too-long errors (#233)
+
+* docs: update pylint line-length prompts with progress and new prompts
+
+- Mark 5 files as fixed (273 errors total)
+- Add prompts for next 4 files (30 errors each)
+- Update progress tracking with current status
+
+* docs: add prompts for all remaining line-too-long files
+
+- Mark completed files with ✅ FIXED
+- Add prompts for 16 more files (files 10-25)
+- Total of 25 files with ready-to-use prompts
+- Covers all files with 16+ line-too-long errors
+
+* Fix pylint line length issues (#234)
+
+* Fix pylint line length issues (#235)
+
+* [receipt_dynamo] Fix pylint line length issues (#236)
+
+* Fix pylint line length issues (#237)
+
+* [receipt_dynamo] fix pylint line length (#242)
+
+* Fix pylint line length issues (#243)
+
+* Fix pylint line length errors in job metric (#246)
+
+* Fix pylint line-too-long errors in job_dependency (#247)
+
+* Fix pylint line-too-long issues (#251)
+
+* Fix pylint line length in receipt entity (#250)
+
+* Fix pylint line length in word entity (#249)
+
+* fix: shorten job data docstrings (#248)
+
+* fix: shorten lines in receipt_letter (#239)
+
+* Fix pylint line length errors in batch summary (#241)
+
+* fix line length issues (#244)
+
+* Fix pylint line-too-long issues in job c"
