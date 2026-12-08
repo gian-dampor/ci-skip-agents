@@ -1,0 +1,9 @@
+group,who,prs,skips,skip_pct
+Agent,Claude_Code,459,0,0.0
+Agent,Copilot,4970,1,0.02
+Agent,Cursor,1541,0,0.0
+Agent,Devin,4827,0,0.0
+Agent,OpenAI_Codex,21799,0,0.0
+Human,Human,6618,9,0.136
+Agent,ALL Agent,33596,1,0.003
+Human,ALL Human,6618,9,0.136
