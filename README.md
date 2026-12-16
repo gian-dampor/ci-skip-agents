@@ -46,21 +46,8 @@ Before we had the CISkip data, we tried AgentPack. We dropped it as main data be
 | Codex | 669,900 | 7 | 0.001% |
 
 Agents almost never skip CI on purpose (370 `[skip ci]`, 38 `[ci skip]`, 0 for the other keywords).
-Full results are in `data/processed/`.
+Full results are in `data/processed/`. This is only a pilot: our final results use the CISkip data above.
 
-**Next (new direction from the prof and TA, Nov 27):** the prof is collecting a new 2026 AIDev
-dataset with agent and human PRs **and their CI runs**. When it's ready, we compare agent vs human PRs on:
-CI failure rate, CI cost (time and runs per PR), which jobs fail (test / lint / build),
-how many PRs could have safely skipped CI, and maybe a model that predicts CI pass/fail.
-
-| Step | What | Status | Who |
-|---|---|---|---|
-| 1 | Scan all AgentPack commit messages for skip keywords (`scripts/07_scan_skip_keywords.py`) | done | Gian |
-| 2 | Check the "possible" skips by hand (`data/processed/skip_possible.csv`) | to do | |
-| 3 | Wait for the prof's 2026 AIDev dataset | waiting | |
-| 4 | Agents vs humans: CI failure rate, cost, skip-safety | to do (needs step 3) | |
-
-**Want to help? Put your name in the "Who" column and tell the group.**
 
 ---
 
