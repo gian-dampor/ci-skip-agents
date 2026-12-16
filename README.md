@@ -21,23 +21,37 @@ built from the AIDev v5 repos. It has the last 90 days of PRs, commits and CI ru
 | RQ4 | To what extent can we predict safe CI skips? (SmartBuildSkip) | Joe |
 
 ### Getting the CISkip data
-1. Download it from the SharePoint link in the group chat (README + `data/` folder with 3 files).
-2. Put the 3 files here: `data/raw/ciskip/prs.csv.gz`, `commits.csv.gz`, `runs.csv.gz`.
-3. They are **not uploaded to GitHub** (too big, `runs.csv.gz` is over 200 MB). `.gitignore` already blocks `data/raw/`.
+**Easiest:** download the **cleaned** files from the link in the group chat and put them in `data/raw/ciskip/`
+(`prs.csv.gz`, `commits.csv.gz`, `runs.csv.gz`). It's okay to replace what's there. They're already cleaned:
+bots removed, plus a `who` column (human or agent). Commits also have `change_type`
+(doc-only, test-only, source changed, other) and `ci_ran` (1 if CI ran).
+You can tell the cleaned files apart from the originals because they have the `who` column.
 
-4. Clean it once (takes about 3 minutes):
-   ```
-   python scripts/10_clean_ciskip.py
-   ```
-   This makes `data/raw/ciskip/clean/` with `prs_clean.csv.gz`, `commits_clean.csv.gz` and `runs_clean.csv.gz`.
-   Bots are removed, and it adds a `who` column (human or agent). Commits also get `change_type`
-   (doc-only, test-only, source changed, other) and `ci_ran` (1 if CI ran).
+**Or clean it yourself** from the original files (SharePoint link from Daniel):
+1. Put the 3 original files in `data/raw/ciskip/`.
+2. Run `python scripts/10_clean_ciskip.py` (about 3 minutes). It saves the cleaned files in `data/raw/ciskip/clean/`.
 
-**Two rules (the cleaning script already does the first one):**
-- Drop rows labelled `bot_other` (bots like Dependabot, not humans).
+The data is **not uploaded to GitHub** (too big, `runs.csv.gz` is over 200 MB). `.gitignore` already blocks `data/raw/`.
+Don't unzip the files (Python reads `.gz` directly) and don't open them in Excel (it stops at about 1 million rows).
+
+**Two rules:**
+- No `bot_other` rows (bots like Dependabot, not humans). The cleaned files already have them removed.
 - For CI questions, keep only commits where CI ran (`ci_ran == 1`, same as `n_runs > 0`).
 
 Compare agents and humans **inside the same repo**, then combine the repos.
+
+### Scripts
+| Script | RQ | What it does | Who |
+|---|---|---|---|
+| `scripts/10_clean_ciskip.py` | all | Cleans the original data: removes bots, adds `who`, `change_type` and `ci_ran` | Gian |
+| `scripts/09_rq3_safe_skip.py` | RQ3 | CI failure rate by change type (doc-only, test-only, source, other), agents vs humans: across all repos, inside the same repo, a test for whether the gaps are real, and whether bigger changes fail more | Gian |
+| _add yours_ | RQ1 | | Henry |
+| _add yours_ | RQ2 | | Kirsh |
+| _add yours_ | RQ4 | | Joe |
+
+Run any script from the main folder, for example `python scripts/09_rq3_safe_skip.py`.
+When you add your script, put a row in this table with one line on what it does.
+Pilot scripts (not used for the final results): `07_scan_skip_keywords.py` searches AgentPack commits for skip keywords (Henry can reuse its keyword list for RQ1), and `08_aidev_human_vs_agent.py` was the first human vs agent skip comparison. The first approach is in `scripts/old/`. More on the pilot further down.
 
 ---
 
