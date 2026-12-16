@@ -9,10 +9,12 @@ Or give the path yourself:
 import sys
 import numpy as np
 import pandas as pd
+from scipy.stats import chi2_contingency
 
 path = sys.argv[1] if len(sys.argv) > 1 else "data/raw/ciskip/commits.csv.gz"
 cols = ["repo", "agent_label", "cat_doc", "cat_test", "cat_config", "cat_ci",
-        "cat_source", "cat_other", "doc_only", "source_changed", "n_runs", "any_failure"]
+        "cat_source", "cat_other", "doc_only", "source_changed", "n_runs", "any_failure",
+        "n_files", "additions", "deletions"]
 c = pd.read_csv(path, usecols=cols)
 
 # Rule 1: drop bots that are not named agents (e.g. Dependabot)
@@ -45,3 +47,22 @@ for typ, d in c.groupby("type"):
                  "% repos agents fail more": round((diff > 0).mean() * 100, 1),
                  "% repos humans fail more": round((diff < 0).mean() * 100, 1)})
 print(pd.DataFrame(rows).to_string(index=False))
+
+# Step 3: is the agent vs human gap real or just luck? (chi-square test)
+# p-value = chance of seeing a gap this big if it were only luck. Under 0.05 = real.
+# Note: with this much data even small gaps come out "real", so also look at how big the gap is.
+print("\n== Step 3: agents vs humans, is the gap real? (chi-square p-value) ==")
+for typ, d in c.groupby("type"):
+    _, p_val, _, _ = chi2_contingency(pd.crosstab(d.who, d.any_failure))
+    print(f"{typ:15s} p = {p_val:.1e}  {'real' if p_val < 0.05 else 'could be luck'}")
+
+# Step 4: do bigger changes fail more?
+print("\n== Step 4: % of commits where CI failed, by number of files changed ==")
+c["files"] = pd.cut(c.n_files, [0, 1, 3, 10, 50, float("inf")],
+                    labels=["1", "2-3", "4-10", "11-50", "51+"])
+print((c.groupby(["files", "who"], observed=True).any_failure.mean().unstack() * 100).round(1))
+
+print("\n== Step 4b: by lines changed (additions + deletions) ==")
+c["lines"] = pd.cut(c.additions + c.deletions, [-1, 10, 100, 1000, float("inf")],
+                    labels=["0-10", "11-100", "101-1000", "1000+"])
+print((c.groupby(["lines", "who"], observed=True).any_failure.mean().unstack() * 100).round(1))
