@@ -3,12 +3,39 @@
 **CI** (Continuous Integration) = GitHub automatically runs tests every time someone pushes code.
 Developers can tell GitHub to **skip** that, for example by writing `[skip ci]` in the commit message.
 
-We study **how AI coding agents (Claude Code, Codex, Cursor) use CI compared with humans**:
-how often they skip it, and (next) how often their CI fails and how much it costs.
+We study **how AI coding agents (Claude Code, Copilot, Cursor, Devin...) use CI compared with humans**:
+when they skip it, how often their CI fails, how much it costs, and when skipping would be safe.
 
 ---
 
-## Where we are now (Nov 29, 2026)
+## Where we are now (Dec 16, 2026)
+
+We now use **one dataset for every RQ**: the **CISkip dataset** from Prof. Ghaleb (shared Dec 8),
+built from the AIDev v5 repos. It has the last 90 days of PRs, commits and CI runs for **agents and humans**.
+
+| RQ | Question | Who | Status |
+|---|---|---|---|
+| RQ1 | To what extent do AI coding agents skip CI compared to humans? | Henry | to do |
+| RQ2 | How do CI reliability and execution costs inform CI-skipping decisions for agents and humans? | Kirsh | to do |
+| RQ3 | What makes a CI skip safe? (`scripts/09_rq3_safe_skip.py`) | Gian | first results |
+| RQ4 | To what extent can we predict safe CI skips? (SmartBuildSkip) | Joe | to do |
+
+### Getting the CISkip data
+1. Download it from the SharePoint link in the group chat (README + `data/` folder with 3 files).
+2. Put the 3 files here: `data/raw/ciskip/prs.csv.gz`, `commits.csv.gz`, `runs.csv.gz`.
+3. They are **not uploaded to GitHub** (too big, `runs.csv.gz` is over 200 MB). `.gitignore` already blocks `data/raw/`.
+
+**Two rules when you use it:**
+- Drop rows labelled `bot_other` (bots like Dependabot, not humans).
+- For CI questions, keep only commits where CI ran (`n_runs > 0`).
+
+Compare agents and humans **inside the same repo**, then combine the repos.
+
+---
+
+## Pilot (Nov 29, 2026): AgentPack scan
+
+Before we had the CISkip data, we tried AgentPack. We dropped it as main data because it has no humans and no CI runs.
 
 **Done:** we scanned **all 1,876,164 AgentPack commits** for official skip keywords.
 
