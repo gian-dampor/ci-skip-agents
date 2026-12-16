@@ -15,10 +15,10 @@ built from the AIDev v5 repos. It has the last 90 days of PRs, commits and CI ru
 
 | RQ | Question | Who | 
 |---|---|---|---|---|
-| RQ1 | To what extent do AI coding agents skip CI compared to humans? | Henry | 
-| RQ2 | How do CI reliability and execution costs inform CI-skipping decisions for agents and humans? | Kirsh |
-| RQ3 | What makes a CI skip safe? (`scripts/09_rq3_safe_skip.py`) | Gian |
-| RQ4 | To what extent can we predict safe CI skips? (SmartBuildSkip) | Joe |
+| RQ1 | To what extent do AI coding agents skip CI compared to humans? | Henry  
+| RQ2 | How do CI reliability and execution costs inform CI-skipping decisions for agents and humans? | Kirsh 
+| RQ3 | What makes a CI skip safe? (`scripts/09_rq3_safe_skip.py`) | Gian 
+| RQ4 | To what extent can we predict safe CI skips? (SmartBuildSkip) | Joe 
 
 ### Getting the CISkip data
 1. Download it from the SharePoint link in the group chat (README + `data/` folder with 3 files).
