@@ -25,9 +25,17 @@ built from the AIDev v5 repos. It has the last 90 days of PRs, commits and CI ru
 2. Put the 3 files here: `data/raw/ciskip/prs.csv.gz`, `commits.csv.gz`, `runs.csv.gz`.
 3. They are **not uploaded to GitHub** (too big, `runs.csv.gz` is over 200 MB). `.gitignore` already blocks `data/raw/`.
 
-**Two rules when you use it:**
+4. Clean it once (takes about 3 minutes):
+   ```
+   python scripts/10_clean_ciskip.py
+   ```
+   This makes `data/raw/ciskip/clean/` with `prs_clean.csv.gz`, `commits_clean.csv.gz` and `runs_clean.csv.gz`.
+   Bots are removed, and it adds a `who` column (human or agent). Commits also get `change_type`
+   (doc-only, test-only, source changed, other) and `ci_ran` (1 if CI ran).
+
+**Two rules (the cleaning script already does the first one):**
 - Drop rows labelled `bot_other` (bots like Dependabot, not humans).
-- For CI questions, keep only commits where CI ran (`n_runs > 0`).
+- For CI questions, keep only commits where CI ran (`ci_ran == 1`, same as `n_runs > 0`).
 
 Compare agents and humans **inside the same repo**, then combine the repos.
 
