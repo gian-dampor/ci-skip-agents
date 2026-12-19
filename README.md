@@ -16,7 +16,7 @@ built from the AIDev v5 repos. It has the last 90 days of PRs, commits and CI ru
 | RQ | Question | Who |
 |---|---|---|
 | RQ1 | To what extent do AI coding agents skip CI compared to humans? (`scripts/rq1_analysis.py`) | Henry Lee |
-| RQ2 | How do CI reliability and execution costs inform CI-skipping decisions for agents and humans? | Kirsh Chougule |
+| RQ2 | How do CI reliability and execution costs inform CI-skipping decisions for agents and humans? | Krish Chougule |
 | RQ3 | What makes a CI skip safe? (`scripts/09_rq3_safe_skip.py`) | Gian Dampor |
 | RQ4 | To what extent can we predict safe CI skips? (SmartBuildSkip) | Joseph Gosselin |
 
@@ -56,7 +56,7 @@ The cleaned commits also have `change_type` (doc-only, test-only, source changed
 | `scripts/10_clean_ciskip.py` | all | Cleans the original data: removes bots, adds `who`, `change_type` and `ci_ran` | Gian Dampor |
 | `scripts/09_rq3_safe_skip.py` | RQ3 | CI failure rate by change type (doc-only, test-only, source, other), agents vs humans: across all repos, inside the same repo, a test for whether the gaps are real, and whether bigger changes fail more | Gian Dampor |
 | `scripts/rq1_analysis.py` | RQ1 | How often agents and humans skip CI: skip keywords in PR titles, recorded skipped runs and PRs with no CI, across all repos and inside the same repo. Also skips by change type. Saves tables and 4 charts in `results/rq1/` | Henry Lee |
-| _add yours_ | RQ2 | | Kirsh Chougule |
+| _add yours_ | RQ2 | | Krish Chougule |
 | _add yours_ | RQ4 | | Joseph Gosselin |
 
 Run any script from the main folder, for example `python scripts/09_rq3_safe_skip.py`.
