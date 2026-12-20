@@ -115,7 +115,7 @@ def make_chart(results, out_dir):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="data/raw/ciskip/clean")
+    ap.add_argument("--data", default="data")
     ap.add_argument("--commits", default="commits.csv.gz")
     ap.add_argument("--min-n", type=int, default=5,
                     help="min units (commits or PRs) per group in a repo")
