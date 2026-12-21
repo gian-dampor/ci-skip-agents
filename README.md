@@ -76,6 +76,7 @@ Run these from the main folder:
 ```
 python scripts/rq1_analysis.py
 python scripts/rq2_analysis.py
+python scripts/rq2_cost.py
 python scripts/09_rq3_safe_skip.py
 ```
 
@@ -83,6 +84,7 @@ python scripts/09_rq3_safe_skip.py
 |---|---|---|---|---|
 | `rq1_analysis.py` | RQ1 | How often agents and humans skip CI: skip keywords in PR titles, recorded skipped runs and PRs with no CI. Also skips by change type. | Tables and 4 charts in `results/rq1/` | Henry Lee |
 | `rq2_analysis.py` | RQ2 | How often CI fails for agents and humans, for commits and for PRs, across all repos and inside the same repo. | Tables and 1 chart in `results/rq2/` | Krish Chougule |
+| `rq2_cost.py` | RQ2 | How much CI time agents and humans use per commit, inside the same repo, and how much CI time went to commits where nothing failed. | Printed on screen | Krish Chougule, Gian Dampor |
 | `09_rq3_safe_skip.py` | RQ3 | CI failure rate by change type and by size, agents vs humans, with a test for whether the gaps are real. | Printed on screen | Gian Dampor |
 | _add yours_ | RQ4 | | | Joseph Gosselin |
 | `10_clean_ciskip.py` | all | Cleans the original data (already done). | `data/` | Gian Dampor |
