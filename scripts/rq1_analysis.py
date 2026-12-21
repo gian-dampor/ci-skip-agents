@@ -28,7 +28,7 @@ def chart(df, group, metric, path, title, ylabel='PRs per 10,000'):
     ax.figure.tight_layout(); ax.figure.savefig(path,dpi=180); plt.close(ax.figure)
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--data',type=Path,default=Path('data/raw/ciskip')); ap.add_argument('--out',type=Path,default=Path('results/rq1')); ap.add_argument('--prs',default='prs.csv.gz'); ap.add_argument('--commits',default='commits.csv.gz'); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--data',type=Path,default=Path('data')); ap.add_argument('--out',type=Path,default=Path('results/rq1')); ap.add_argument('--prs',default='prs.csv.gz'); ap.add_argument('--commits',default='commits.csv.gz'); a=ap.parse_args()
     o=a.out; o.mkdir(parents=True,exist_ok=True)
     p=pd.read_csv(a.data/a.prs,usecols=['repo','number','who','pr_label','title','n_commits'])
     p=matched(p[p.who.isin(['human','agent'])]); assert not p.duplicated(['repo','number']).any()

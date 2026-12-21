@@ -2,7 +2,7 @@
 Compares CI failure rates by change type, agents vs humans.
 Data: CISkip dataset (commits.csv.gz) from Prof. Ghaleb.
 Works with the original data (commits.csv.gz) or the cleaned data (commits_clean.csv.gz).
-Put it in data/raw/ciskip/ or data/raw/ciskip/clean/ (see README), then run:
+Put it in data/ (see README), then run:
     python scripts/09_rq3_safe_skip.py
 Or give the path yourself:
     python scripts/09_rq3_safe_skip.py path/to/commits.csv.gz
@@ -15,6 +15,8 @@ from scipy.stats import chi2_contingency
 
 # Use the path you give, or find the data by itself (cleaned or original, either works)
 CANDIDATES = [
+    "data/commits.csv.gz",                         # cleaned, see README
+    # older places we used before
     "data/raw/ciskip/clean/commits_clean.csv.gz",  # cleaned, made by 10_clean_ciskip.py
     "data/raw/ciskip/commits_clean.csv.gz",        # cleaned, put straight in ciskip/
     "data/raw/ciskip/commits.csv.gz",              # original from Daniel's link
@@ -24,7 +26,7 @@ if len(sys.argv) > 1:
 else:
     path = next((p for p in CANDIDATES if os.path.exists(p)), None)
     if path is None:
-        sys.exit("Can't find the data. Put commits.csv.gz or commits_clean.csv.gz in data/raw/ciskip/ (see README).")
+        sys.exit("Can't find the data. Put commits.csv.gz in data/ (see README).")
 print(f"Using: {path}\n")
 cols = ["repo", "agent_label", "cat_doc", "cat_test", "cat_config", "cat_ci",
         "cat_source", "cat_other", "doc_only", "source_changed", "n_runs", "any_failure",

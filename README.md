@@ -8,82 +8,17 @@ when they skip it, how often their CI fails, how much it costs, and when skippin
 
 ---
 
-## Where we are now (Dec 16, 2026)
+## Research questions
 
-We now use **one dataset for every RQ**: the **CISkip dataset** from Prof. Ghaleb (shared Dec 8),
-built from the AIDev v5 repos. It has the last 90 days of PRs, commits and CI runs for **agents and humans**.
+We use **one dataset for every RQ**: the **CISkip dataset** from Prof. Ghaleb, built from the AIDev v5 repos.
+It has the last 90 days of PRs, commits and CI runs for **agents and humans**.
 
 | RQ | Question | Who |
 |---|---|---|
-| RQ1 | To what extent do AI coding agents skip CI compared to humans? (`scripts/rq1_analysis.py`) | Henry Lee |
+| RQ1 | To what extent do AI coding agents skip CI compared to humans? | Henry Lee |
 | RQ2 | How do CI reliability and execution costs inform CI-skipping decisions for agents and humans? | Krish Chougule |
-| RQ3 | What makes a CI skip safe? (`scripts/09_rq3_safe_skip.py`) | Gian Dampor |
+| RQ3 | What makes a CI skip safe? | Gian Dampor |
 | RQ4 | To what extent can we predict safe CI skips? (SmartBuildSkip) | Joseph Gosselin |
-
-### Getting the CISkip data
-
-| File | What's in it |
-|---|---|
-| `prs.csv.gz` | One row per PR |
-| `commits.csv.gz` | One row per commit, with the change type and CI results |
-| `runs.csv.gz` | One row per CI run |
-
-**Option 1 (easiest): use the cleaned files**
-1. Download the 3 cleaned files from the link in the group chat.
-2. Put them in `data/raw/ciskip/`.
-
-**Option 2: clean the original files yourself**
-1. Put the 3 original files (SharePoint link from Daniel) in `data/raw/ciskip/`.
-2. Run `python scripts/10_clean_ciskip.py` (about 3 minutes).
-3. The cleaned files are saved in `data/raw/ciskip/clean/`, with `_clean` in their names.
-
-**Cleaned or original?** Only the cleaned files have a `who` column (human or agent).
-The cleaned commits also have `change_type` (doc-only, test-only, source changed, other) and `ci_ran` (1 if CI ran).
-
-**Good to know**
-- The data is not on GitHub because it's too big.
-- Don't unzip the files. Python reads `.gz` directly.
-- Don't open them in Excel. It stops at about 1 million rows.
-
-**Rules for every RQ**
-- No `bot_other` rows (bots like Dependabot). The cleaned files already have them removed.
-- For CI results, use only commits where CI ran (`ci_ran == 1`).
-- Compare agents and humans **inside the same repo**, then combine the repos.
-
-### Scripts
-| Script | RQ | What it does | Who |
-|---|---|---|---|
-| `scripts/10_clean_ciskip.py` | all | Cleans the original data: removes bots, adds `who`, `change_type` and `ci_ran` | Gian Dampor |
-| `scripts/09_rq3_safe_skip.py` | RQ3 | CI failure rate by change type (doc-only, test-only, source, other), agents vs humans: across all repos, inside the same repo, a test for whether the gaps are real, and whether bigger changes fail more | Gian Dampor |
-| `scripts/rq1_analysis.py` | RQ1 | How often agents and humans skip CI: skip keywords in PR titles, recorded skipped runs and PRs with no CI, across all repos and inside the same repo. Also skips by change type. Saves tables and 4 charts in `results/rq1/` | Henry Lee |
-| _add yours_ | RQ2 | | Krish Chougule |
-| _add yours_ | RQ4 | | Joseph Gosselin |
-
-Run any script from the main folder, for example `python scripts/09_rq3_safe_skip.py`.
-If you used Option 2 for the data, run RQ1 like this:
-```
-python scripts/rq1_analysis.py --data data/raw/ciskip/clean --prs prs_clean.csv.gz --commits commits_clean.csv.gz
-```
-When you add your script, put a row in this table with one line on what it does.
-Pilot scripts (not used for the final results): `07_scan_skip_keywords.py` searches AgentPack commits for skip keywords, and `08_aidev_human_vs_agent.py` was the first human vs agent skip comparison. The first approach is in `scripts/old/`. More on the pilot further down.
-
----
-
-## Pilot (Nov 29, 2026): AgentPack scan
-
-Before we had the CISkip data, we tried AgentPack. We dropped it as main data because it has no humans and no CI runs.
-
-**Done:** we scanned **all 1,876,164 AgentPack commits** for official skip keywords.
-
-| Agent | Commits | Explicit skips | Rate |
-|---|---|---|---|
-| Claude Code | 1,070,995 | 387 | 0.036% |
-| Cursor | 135,269 | 14 | 0.010% |
-| Codex | 669,900 | 7 | 0.001% |
-
-Agents almost never skip CI on purpose (370 `[skip ci]`, 38 `[ci skip]`, 0 for the other keywords).
-Full results are in `data/processed/`. This is only a pilot: our final results use the CISkip data above.
-
 
 ---
 
@@ -114,7 +49,75 @@ Full results are in `data/processed/`. This is only a pilot: our final results u
 
 ---
 
-## How to run it
+## Get the data
+
+1. Download the 3 cleaned files. The link is in our report.
+2. Put them in the `data/` folder.
+
+| File | What's in it |
+|---|---|
+| `data/prs.csv.gz` | One row per PR |
+| `data/commits.csv.gz` | One row per commit, with the change type and CI results |
+| `data/runs.csv.gz` | One row per CI run |
+
+The files are **already cleaned**, so you don't need to run `10_clean_ciskip.py`. That script shows how we did it:
+- Removed `bot_other` rows (bots like Dependabot).
+- Added `who` (human or agent).
+- Added `change_type` to commits (doc-only, test-only, source changed, other).
+- Added `ci_ran` to commits (1 if CI ran).
+
+**Good to know:** the data is too big for GitHub. Don't unzip the files, Python reads `.gz` directly. Don't open them in Excel, it stops at about 1 million rows.
+
+---
+
+## Run the scripts
+
+Run these from the main folder:
+```
+python scripts/rq1_analysis.py
+python scripts/rq2_analysis.py
+python scripts/09_rq3_safe_skip.py
+```
+
+| Script | RQ | What it does | Results | Who |
+|---|---|---|---|---|
+| `rq1_analysis.py` | RQ1 | How often agents and humans skip CI: skip keywords in PR titles, recorded skipped runs and PRs with no CI. Also skips by change type. | Tables and 4 charts in `results/rq1/` | Henry Lee |
+| `rq2_analysis.py` | RQ2 | How often CI fails for agents and humans, for commits and for PRs, across all repos and inside the same repo. | Tables and 1 chart in `results/rq2/` | Krish Chougule |
+| `09_rq3_safe_skip.py` | RQ3 | CI failure rate by change type and by size, agents vs humans, with a test for whether the gaps are real. | Printed on screen | Gian Dampor |
+| _add yours_ | RQ4 | | | Joseph Gosselin |
+| `10_clean_ciskip.py` | all | Cleans the original data (already done). | `data/` | Gian Dampor |
+
+**Rules for every RQ**
+- For CI results, use only commits where CI ran (`ci_ran == 1`).
+- Compare agents and humans **inside the same repo**, then combine the repos.
+
+---
+
+## Rules for the repo
+- **Result tables and charts go on GitHub** in `results/`. The big data files in `data/` stay out.
+- **Never upload your `.env` file or any token.** (It's already blocked by `.gitignore`.)
+- Before you change anything: `git pull`. After: `git add .`, `git commit -m "what you did"`, `git push`.
+
+---
+
+## Pilot (Nov 29, 2026): AgentPack scan
+
+Before we had the CISkip data, we tried AgentPack. We dropped it as main data because it has no humans and no CI runs.
+
+**Done:** we scanned **all 1,876,164 AgentPack commits** for official skip keywords.
+
+| Agent | Commits | Explicit skips | Rate |
+|---|---|---|---|
+| Claude Code | 1,070,995 | 387 | 0.036% |
+| Cursor | 135,269 | 14 | 0.010% |
+| Codex | 669,900 | 7 | 0.001% |
+
+Agents almost never skip CI on purpose (370 `[skip ci]`, 38 `[ci skip]`, 0 for the other keywords).
+Full results are in `data/processed/`. This is only a pilot: our final results use the CISkip data above.
+
+`08_aidev_human_vs_agent.py` was our first human vs agent skip comparison. It's also part of the pilot.
+
+### Run the pilot again (optional)
 
 **See the results** (no login needed, uses the files already in `data/processed/`):
 ```
@@ -150,13 +153,6 @@ Official skip keywords (from [GitHub's docs](https://docs.github.com/en/actions/
 **Notes on the data:**
 - For Codex, AgentPack stores the PR description, not the commit message.
 - We read 135,269 Cursor commits; the AgentPack paper reports 186,044. Still checking why.
-
----
-
-## Rules for the repo
-- **Result tables go on GitHub** (`data/processed/`). Raw data (`data/raw/`) stays out, it's too big.
-- **Never upload your `.env` file or any token.** (It's already blocked by `.gitignore`.)
-- Before you change anything: `git pull`. After: `git add .`, `git commit -m "what you did"`, `git push`.
 
 ---
 

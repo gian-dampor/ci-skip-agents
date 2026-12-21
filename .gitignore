@@ -6,5 +6,7 @@ __pycache__/
 # raw data stays out of git (big, can be re-downloaded); share it as a zip.
 # data/processed/ (small result tables) IS pushed so everyone can see the results.
 data/raw/*
-# the CISkip data goes in data/raw/ciskip/ (also ignored by the line above)
+# the CISkip data (prs, commits, runs) goes in data/ and is too big for GitHub
+data/*.csv.gz
+data/original/
 !data/raw/.gitkeep
