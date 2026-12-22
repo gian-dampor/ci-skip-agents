@@ -11,7 +11,7 @@ import os
 import sys
 import numpy as np
 import pandas as pd
-from scipy.stats import chi2_contingency
+from scipy.stats import chi2_contingency, wilcoxon
 
 # Use the path you give, or find the data by itself (cleaned or original, either works)
 CANDIDATES = [
@@ -58,8 +58,10 @@ for typ, d in c.groupby("type"):
     r = d.groupby(["repo", "who"]).any_failure.agg(["mean", "size"]).unstack()
     r = r[(r[("size", "agent")] >= MIN) & (r[("size", "human")] >= MIN)]
     diff = (r[("mean", "agent")] - r[("mean", "human")]) * 100
+    # Wilcoxon: do the per-repo gaps lean one way more than luck? Under 0.05 = real.
     rows.append({"type": typ, "repos": len(r),
                  "median diff (pts)": round(diff.median(), 1),
+                 "wilcoxon p": f"{wilcoxon(diff).pvalue:.1e}",
                  "% repos agents fail more": round((diff > 0).mean() * 100, 1),
                  "% repos humans fail more": round((diff < 0).mean() * 100, 1)})
 print(pd.DataFrame(rows).to_string(index=False))
