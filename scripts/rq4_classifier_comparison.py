@@ -50,7 +50,9 @@ Needs: pandas, numpy, scikit-learn.
 """
 
 import numpy as np
+import os
 import pandas as pd
+os.makedirs("results/rq4_results", exist_ok=True)
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import (precision_score, recall_score, f1_score,
                              average_precision_score, precision_recall_curve)
@@ -107,8 +109,8 @@ def load(path):
     return df
 
 
-train     = load("human_train.csv")
-test_sets = {"human": load("human_test.csv"), "agent": load("agent_test.csv")}
+train     = load("data/rq4/human_train.csv")
+test_sets = {"human": load("data/rq4/human_test.csv"), "agent": load("data/rq4/agent_test.csv")}
 
 
 # =============================================================================
@@ -195,7 +197,7 @@ print(f"\nWithout {FLAGS}: val PR-AUC {ap_nf:.4f} vs {c2_ap:.4f} with them -> "
 c2_final = no_flags if drop_flags else C2_FEATURES
 models["C2_tuned"] = (m_nf if drop_flags else c2_model, c2_final)
 
-pd.DataFrame(tuning).to_csv("tuning_v2b.csv", index=False)
+pd.DataFrame(tuning).to_csv("results/rq4_results/tuning_v2b.csv", index=False)
 
 
 # =============================================================================
@@ -222,7 +224,7 @@ settings = pd.DataFrame([
     {"model": "C2_tuned", "min_samples_leaf": c2_leaf, "weight": c2_weight,
      "features": "+".join(c2_final), "threshold": thresholds["C2_tuned"]},
 ])
-settings.to_csv("chosen_settings_v2b.csv", index=False)
+settings.to_csv("results/rq4_results/chosen_settings_v2b.csv", index=False)
 print("\nChosen settings and thresholds:")
 print(settings.drop(columns="features").to_string(index=False), flush=True)
 
@@ -247,7 +249,7 @@ for name, (model, feats) in models.items():
         parts.append(out)
 
 preds = pd.concat(parts, ignore_index=True)
-preds.to_csv("c2_test_predictions_per_build.csv", index=False)
+preds.to_csv("results/rq4_results/c2_test_predictions_per_build.csv", index=False)
 print(f"\nSaved {len(preds):,} rows -> c2_test_predictions_per_build.csv", flush=True)
 
 # Each target uses its own rows and its own prediction column.
@@ -302,7 +304,7 @@ for (name, tname), d_all in preds.groupby(["classifier", "test_set"], sort=False
                              "precision": precision, "recall": recall, "f1": f1})
 
 per_repo = pd.DataFrame(rows_out)
-per_repo.to_csv("c2_per_repo_scores_all_repos.csv", index=False)
+per_repo.to_csv("results/rq4_results/c2_per_repo_scores_all_repos.csv", index=False)
 print(f"\nSaved per-repo scores -> c2_per_repo_scores_all_repos.csv", flush=True)
 
 
@@ -327,7 +329,7 @@ keep = pd.concat(keep, ignore_index=True)
 sk_input = per_repo.merge(keep, on=["target", "repo"])
 sk_input = sk_input[["repo", "test_set", "target", "classifier",
                      "precision", "recall", "f1"]]
-sk_input.to_csv("c2_per_repo_f1_for_scott_knott.csv", index=False)
+sk_input.to_csv("results/rq4_results/c2_per_repo_f1_for_scott_knott.csv", index=False)
 print("Saved -> c2_per_repo_f1_for_scott_knott.csv (input for scott_knott.R)", flush=True)
 
 
@@ -340,7 +342,7 @@ medians = (sk_input.groupby(["test_set", "target", "classifier"])
 counts = sk_input.groupby(["test_set", "target", "classifier"])["repo"].nunique()
 medians = medians.merge(counts.rename("n_repos").reset_index(),
                         on=["test_set", "target", "classifier"])
-medians.to_csv("c2_per_repo_medians.csv", index=False)
+medians.to_csv("results/rq4_results/c2_per_repo_medians.csv", index=False)
 print("\nMedian per-repo scores (filtered repos):")
 print(medians.round(3).to_string(index=False))
 print("Saved -> c2_per_repo_medians.csv")

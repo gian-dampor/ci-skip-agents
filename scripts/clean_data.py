@@ -1,10 +1,15 @@
 
 
+import os
 import pandas as pd
 import numpy as np
 
+# Reads the cleaned data from data/ (see README) and saves the RQ4 files to data/rq4/
+OUT = "data/rq4"
+os.makedirs(OUT, exist_ok=True)
 
-df = pd.read_csv("commits_clean.csv") # Not the actual clean data set
+
+df = pd.read_csv("data/commits.csv.gz")
 
 
 df.columns = (
@@ -33,8 +38,8 @@ ai_data    = df[df["agent_label"] != "human"].copy()
 
 human_data.drop_duplicates(inplace=True)
 ai_data.drop_duplicates(inplace=True)
-human_data.to_csv("cleaned_human_data.csv", index=False)
-ai_data.to_csv("cleaned_agent_data.csv", index=False)
+human_data.to_csv(os.path.join(OUT, "cleaned_human_data.csv"), index=False)
+ai_data.to_csv(os.path.join(OUT, "cleaned_agent_data.csv"), index=False)
 
 
 #Training and testing using temporal split
@@ -50,10 +55,10 @@ for name, part in [("human_train", human_train), ("human_test", human_test),
                    ("ai_train", ai_train), ("ai_test", ai_test)]:
     print(name, len(part), round(part["any_failure"].mean(), 3))
 
-human_train.to_csv("human_train.csv", index=False)
-human_test.to_csv("human_test.csv", index=False)
-ai_train.to_csv("agent_train.csv", index=False)
-ai_test.to_csv("agent_test.csv", index=False)
+human_train.to_csv(os.path.join(OUT, "human_train.csv"), index=False)
+human_test.to_csv(os.path.join(OUT, "human_test.csv"), index=False)
+ai_train.to_csv(os.path.join(OUT, "agent_train.csv"), index=False)
+ai_test.to_csv(os.path.join(OUT, "agent_test.csv"), index=False)
 
 
 

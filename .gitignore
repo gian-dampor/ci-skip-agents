@@ -10,3 +10,5 @@ data/raw/*
 data/*.csv.gz
 data/original/
 !data/raw/.gitkeep
+
+data/rq4/
