@@ -1,0 +1,13 @@
+keyword,who,matches
+[skip ci],agent,33
+[skip ci],human,50
+[ci skip],agent,0
+[ci skip],human,6
+[no ci],agent,0
+[no ci],human,0
+[skip actions],agent,0
+[skip actions],human,0
+[actions skip],agent,0
+[actions skip],human,0
+skip-checks: true,agent,0
+skip-checks: true,human,0
