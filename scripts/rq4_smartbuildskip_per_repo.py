@@ -41,6 +41,7 @@ Needs: pandas, numpy, scikit-learn, scipy.
 import os
 import numpy as np
 import pandas as pd
+os.makedirs("results/rq4_results", exist_ok=True)
 from scipy.stats import wilcoxon
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import precision_score, recall_score, f1_score
@@ -51,8 +52,8 @@ from sklearn.metrics import precision_score, recall_score, f1_score
 #    Model settings are identical to smartbuildskip.py so the classifier is the same.
 #    The repo filter decides which repos are used in the paired test.
 # =============================================================================
-TRAIN_FILE = "human_train.csv"
-TEST_FILES = {"human": "human_test.csv", "agent": "agent_test.csv"}
+TRAIN_FILE = "data/rq4/human_train.csv"
+TEST_FILES = {"human": "data/rq4/human_test.csv", "agent": "data/rq4/agent_test.csv"}
 
 FEATURES     = ["SC", "cat_source", "cat_test"]   # paper's SC, FC, TC
 CLASS_WEIGHT = {0: 1, 1: 20}                      # paper §3: 20:1 in favour of failing builds
@@ -123,7 +124,7 @@ for name, t in test_sets.items():
     pred_parts.append(out)
 
 preds = pd.concat(pred_parts, ignore_index=True)
-preds.to_csv("c1_test_predictions_per_build.csv", index=False)
+preds.to_csv("results/rq4_results/c1_test_predictions_per_build.csv", index=False)
 print(f"Saved {len(preds):,} test predictions -> c1_test_predictions_per_build.csv")
 
 
@@ -158,8 +159,8 @@ pooled = pd.DataFrame(pooled)
 print("\nPooled results (should match results_prediction.csv):")
 print(pooled.round(3).to_string(index=False))
 
-if os.path.exists("results_prediction.csv"):
-    orig = pd.read_csv("results_prediction.csv")
+if os.path.exists("results/rq4_results/results_prediction.csv"):
+    orig = pd.read_csv("results/rq4_results/results_prediction.csv")
     m = pooled.merge(orig, on=["test_set", "target"], suffixes=("", "_orig"))
     same = all(np.isclose(m[c], m[c + "_orig"]).all() for c in ["precision", "recall", "f1"])
     print("Matches results_prediction.csv:", same)
@@ -196,7 +197,7 @@ for name in TEST_FILES:
                              "precision": precision, "recall": recall, "f1": f1})
 
 per_repo = pd.DataFrame(rows_out)
-per_repo.to_csv("c1_per_repo_scores_all_repos.csv", index=False)
+per_repo.to_csv("results/rq4_results/c1_per_repo_scores_all_repos.csv", index=False)
 print(f"\nSaved per-repo scores for {per_repo['repo'].nunique():,} repos "
       f"-> c1_per_repo_scores_all_repos.csv")
 
@@ -222,7 +223,7 @@ for target in TARGETS:
     wide = wide.reset_index()
     paired[target] = wide
 
-    fname = "c1_per_repo_scores_paired_" + target.replace(" ", "_") + ".csv"
+    fname = "results/rq4_results/c1_per_repo_scores_paired_" + target.replace(" ", "_") + ".csv"
     wide.to_csv(fname, index=False)
     print(f"{target}: {len(wide)} paired repos -> {fname}")
 
@@ -278,7 +279,7 @@ for target, wide in paired.items():
 # 9. SAVE AND PRINT THE TEST RESULTS
 # =============================================================================
 tests = pd.DataFrame(tests)
-tests.to_csv("c1_per_repo_wilcoxon_results.csv", index=False)
+tests.to_csv("results/rq4_results/c1_per_repo_wilcoxon_results.csv", index=False)
 print("\nPaired human vs agent, per repo:")
 print(tests.round(4).to_string(index=False))
 print("Saved -> c1_per_repo_wilcoxon_results.csv")

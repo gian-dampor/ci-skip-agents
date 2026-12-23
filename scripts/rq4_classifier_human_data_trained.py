@@ -13,7 +13,9 @@ Recipe from the paper:
 """
 
 import numpy as np
+import os
 import pandas as pd
+os.makedirs("results/rq4_results", exist_ok=True)
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import precision_score, recall_score, f1_score
 
@@ -36,8 +38,8 @@ def load(path):
 
 
 # ----------------------------------------------------------------------------- data
-train      = load("human_train.csv")
-test_sets  = {"human": load("human_test.csv"), "agent": load("agent_test.csv")}
+train      = load("data/rq4/human_train.csv")
+test_sets  = {"human": load("data/rq4/human_test.csv"), "agent": load("data/rq4/agent_test.csv")}
 
 # ----------------------------------------------------------------------------- the classifier
 tr = train[train["subsequent_failure"] == 0]                      # first failures + passes
@@ -68,7 +70,7 @@ for name, t in test_sets.items():
                      **scores(t["failed"], two_phase)})
 results1 = pd.DataFrame(results1)
 print(results1.round(3).to_string(index=False))
-results1.to_csv("results_prediction.csv", index=False)
+results1.to_csv("results/rq4_results/results_prediction.csv", index=False)
 
 
 # ----------------------------------------------------------------------------- evaluation 2 (paper §8)
@@ -129,4 +131,4 @@ for thr in THRESHOLDS:
         results2.append({"test_set": name, "threshold_pct": thr, **simulate(t, thr)})
 results2 = pd.DataFrame(results2)
 print(results2.round(3).to_string(index=False))
-results2.to_csv("results_savings.csv", index=False)
+results2.to_csv("results/rq4_results/results_savings.csv", index=False)
