@@ -1,0 +1,17 @@
+"test_set","target","classifier","sk_group","median_f1","n_repos"
+"human","first failures","C1_tuned",1,0.347852389594676,184
+"human","first failures","C2_tuned",1,0.343145500420521,184
+"human","first failures","C2_paper",1,0.333333333333333,184
+"human","first failures","C1_paper",1,0.319090909090909,184
+"human","all failures","C2_tuned",1,0.538562953197099,240
+"human","all failures","C1_tuned",1,0.537200245952039,240
+"human","all failures","C2_paper",1,0.533438267813268,240
+"human","all failures","C1_paper",1,0.532291666666667,240
+"agent","first failures","C1_tuned",1,0.3840885142255,184
+"agent","first failures","C2_tuned",1,0.368283776734481,184
+"agent","first failures","C2_paper",1,0.344288793103448,184
+"agent","first failures","C1_paper",1,0.328828828828829,184
+"agent","all failures","C2_tuned",1,0.525452976704055,240
+"agent","all failures","C1_tuned",1,0.521739130434782,240
+"agent","all failures","C2_paper",1,0.5,240
+"agent","all failures","C1_paper",1,0.495614035087719,240
