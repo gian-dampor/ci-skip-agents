@@ -1,0 +1,154 @@
+repo,number,who,pr_label,title,title_keyword,possible_only
+airbytehq/airbyte,75989,agent,devin,fix(connectors): add [skip ci] to first commit and fix author identity,True,False
+airbytehq/airbyte,39120,human,human,[skip ci] fix airbyte/python-connector-base sha,True,False
+AztecProtocol/aztec-packages,25903,human,human,fix(ci): skip CI for a pull request that is already closed,False,True
+Azure/azure-sdk-for-go,28135,human,human,[skip ci] [Automation] Regenerate SDK based on typespec-go (main),True,False
+Azure/azure-sdk-for-go,28111,human,human,[skip ci] [Automation] Regenerate SDK based on typespec-go (main),True,False
+Azure/azure-sdk-for-go,28053,human,human,[skip ci] [Automation] Regenerate SDK based on typespec-go (main),True,False
+Azure/azure-sdk-for-java,51479,human,human,[skip ci] Increment versions for servicefabricmanagedclusters auto-releases,True,False
+Azure/azure-sdk-for-java,51474,human,human,[skip ci] Increment versions for digitalassets auto-releases,True,False
+Azure/azure-sdk-for-java,51458,human,human,[skip ci] Increment versions for spring releases,True,False
+Azure/azure-sdk-for-java,51455,human,human,[skip ci] Increment versions for mongocluster auto-releases,True,False
+Azure/azure-sdk-for-java,51451,human,human,[skip ci] [Automation] Generate SDK based on TypeSpec 0.49.2 DEV (typespec-azure 6205),True,False
+Azure/azure-sdk-for-java,51446,human,human,[skip ci] Increment versions for relay auto-releases,True,False
+Azure/azure-sdk-for-java,51432,human,human,[skip ci] Increment versions for consumption auto-releases,True,False
+Azure/azure-sdk-for-java,51409,human,human,[skip ci] Increment versions for spring releases,True,False
+Azure/azure-sdk-for-java,51392,human,human,[skip ci] Increment versions for spring releases,True,False
+Azure/azure-sdk-for-java,51394,human,human,[skip ci] Increment versions for search auto-releases,True,False
+Azure/azure-sdk-for-java,51382,human,human,[skip ci] Increment versions for servicebus/azure-resourcemanager-servicebus auto-releases,True,False
+Azure/azure-sdk-for-java,51427,human,human,[skip ci] Increment versions for postgresqlflexibleserver releases,True,False
+Azure/azure-sdk-for-java,51426,human,human,[skip ci] Increment versions for netapp auto-releases,True,False
+Azure/azure-sdk-for-java,51379,human,human,[skip ci] Increment versions for machinelearning auto-releases,True,False
+Azure/azure-sdk-for-java,51399,human,human,[skip ci] Increment versions for containerregistry releases,True,False
+Azure/azure-sdk-for-java,51421,human,human,[skip ci] Increment versions for appconfiguration releases,True,False
+Azure/azure-sdk-for-java,51376,human,human,[skip ci] Increment versions for appconfiguration releases,True,False
+Azure/azure-sdk-for-java,50511,human,human,[skip ci] [Automation] Generate SDK based on TypeSpec 0.47.1,True,False
+Azure/azure-sdk-for-java,51403,human,human,[skip ci] [Automation] Generate SDK based on TypeSpec 0.49.2,True,False
+Azure/azure-sdk-for-java,51401,human,human,[skip ci] [Automation] Generate SDK based on TypeSpec 0.49.1 DEV (typespec-azure 6151),True,False
+Azure/azure-sdk-for-net,63067,human,human,[skip ci] Update azure-typespec/http-client-csharp-provisioning version to prerelease 1.0.0-alpha.20260915.1,True,False
+Azure/azure-sdk-for-net,63068,human,human,[skip ci] Update azure-typespec/http-client-csharp-mgmt version to prerelease 1.0.0-alpha.20260915.2,True,False
+Azure/azure-sdk-for-net,63069,human,human,[skip ci] Update azure-typespec/http-client-csharp version to prerelease 1.0.0-alpha.20260915.3,True,False
+Azure/azure-sdk-for-net,63082,human,human,[skip ci] Update azure-typespec/http-client-csharp-provisioning version to prerelease 1.0.0-alpha.20260916.1,True,False
+Azure/azure-sdk-for-net,63111,human,human,[skip ci] Update azure-typespec/http-client-csharp-provisioning version to prerelease 1.0.0-alpha.20260916.2,True,False
+Azure/azure-sdk-for-net,63116,human,human,[skip ci] Update azure-typespec/http-client-csharp-mgmt version to prerelease 1.0.0-alpha.20260916.1,True,False
+Azure/bicep-registry-modules,7658,human,human,fix: skip CI utility tests for module-only changes,False,True
+bionic-gpt/bionic-gpt,1049,human,human,[ci skip] New home page,True,False
+bionic-gpt/bionic-gpt,1042,human,human,[ci skip] Gpt evals,True,False
+bionic-gpt/bionic-gpt,1040,human,human,[ci skip] More skills,True,False
+bionic-gpt/bionic-gpt,1039,human,human,[ci skip] Make skills,True,False
+Card-Forge/forge,12852,agent,claude,Skip CI test categories a PR cannot affect,False,True
+cerul-ai/cerul,251,agent,claude,"Make releases self-contained: permanent install redirect, no CI credential",False,True
+chalk-lab/Mooncake.jl,1367,human,human,Improve Claude review action [skip ci],True,False
+cloudposse/atmos,2350,agent,claude,fix(describe-affected): skip CI base auto-detect when --repo-path is set,False,True
+cockroachdb/cockroach,15505,human,human,acceptance: re-enabled disabled tests,False,True
+cockroachdb/cockroach,5609,human,human,WIP: cannot insert a time.Time value through pgwire [ci skip],True,False
+cockroachdb/cockroach,169977,human,human,spanconfig: skip test under race detector,False,True
+DataDog/dd-trace-js,11542,human,human,perf(test-optimization): skip ci/init in Jest 28 node:fs eval probe,False,True
+davila7/claude-code-templates,1806,human,human,Skip workflow routing on unsupported Claude Code versions,False,True
+ddev/ddev,9248,agent,claude,ci(buildkite): keep macOS testbots below the Icinga disk warning [skip ci],True,False
+ddev/ddev,9231,agent,claude,"ci: check that perf-collect.yml runs, not the last-ran index age [skip ci]",True,False
+ddev/ddev,9229,agent,claude,test(share): skip TestShareCmdCloudflared when Cloudflare returns 429 [skip ci],True,False
+ddev/ddev,9178,agent,claude,"ci: report Go tests and subtests that ran in no CI job, weekly",False,True
+ddev/ddev,9162,agent,claude,fix(podman): check DDEV's buildx builder and exec in the rootless script [skip ci],True,False
+ddev/ddev,9144,agent,claude,ci(wsl2): split WSL setup into one step per WSL boot [skip ci],True,False
+ddev/ddev,9119,agent,claude,"ci(perf): skip socktainer perf leg until ddev supports it, for #7372 [skip ci]",True,False
+ddev/ddev,9091,agent,claude,"chore(claude): explain denied go build, point to make [skip ci]",True,False
+ddev/ddev,9060,agent,claude,"ci(perf): file issues for sustained nightly regressions, make perf-start-time a failing PR check (#9060) [skip ci]",True,False
+ddev/ddev,9062,agent,claude,ci: limit disk use in container tests for smaller ubuntu-26.04 runners (#9062) [skip ci],True,False
+ddev/ddev,9059,agent,claude,ci(wsl2): time out the WSL2 install step after 15 minutes (#9059) [skip ci],True,False
+ddev/ddev,9051,agent,claude,fix: use filepath for Windows host paths and lint path misuse (#9051) [skip ci],True,False
+ddev/ddev,9041,agent,claude,"fix: skip start-chown for volumes a running container holds, for #8895 (#9041) [skip ci]",True,False
+ddev/ddev,9042,agent,claude,"fix: clean up router files through the running router on stop, for #8895 (#9042) [skip ci]",True,False
+ddev/ddev,9050,agent,claude,ci: lint Go files for macOS and Windows too (#9050) [skip ci],True,False
+ddev/ddev,9029,agent,claude,"refactor: omit the project name in WriteConfig's copy, not in app.Name (#9029) [skip ci]",True,False
+ddev/ddev,8772,human,human,"feat: add ddev launch --print-url flag and DDEV_LAUNCH_PRINT_URL env var, fixes #8771 (#8772) [skip ci]",True,False
+ddev/ddev,9019,agent,claude,fix: stop a stale healthy marker from delaying restarted web and xhgui containers by 59s (#9019) [skip ci],True,False
+dotnet/runtime,137997,human,human,[HTTP] Skip test on 32 bit process in general - fails on Win x86 as well,False,True
+emberjs/ember.js,21770,human,human,"[CLEANUP] Remove more dead browser guards, re-enable IE-disabled tests",False,True
+ethereum-optimism/optimism,24252,agent,claude,circleci: skip test-only jobs on develop pushes the merge queue already verified,False,True
+fern-api/fern,18300,human,human,fix(cli-generator): skip build attestations on private repos,False,True
+garrytan/gstack,4934,human,human,Clear a macOS or Windows check when CI skipped every one of its jobs on purpose (GBRA-963),False,True
+getsentry/sentry-dart,743,human,human,Skip tests on macOS due to timeout,False,True
+getsentry/sentry-python,5889,agent,claude,ci: Skip test suite when no code files changed,False,True
+getsentry/sentry-react-native,7005,agent,claude,ci: Skip CI for warden.toml-only changes,False,True
+github/gh-aw,75794,agent,copilot,Retire schedules from manually disabled workflows,False,True
+gojue/ecapture,1086,human,human,docs: prioritize pcapng for core TLS modules [skip ci],True,False
+helmfile/helmfile,2888,human,human,fix: skip build chartification for dependencies and namespace overrides,False,True
+inference-gateway/inference-gateway,848,human,human,revert: chore(release): 🔖 0.63.5 [skip ci],True,False
+jcputney/scorm-again,1638,human,human,[skip ci] Bump version to 3.1.3,True,False
+jdx/mise,16250,agent,claude,fix(bootstrap): skip build dependencies of brew formulae that are already installed,False,True
+jdx/mise,13545,agent,claude,test(lockfile): make the python provenance-skip test use its locked tarball,False,True
+kexa-io/Kexa,763,human,human,chore: update version files to v2.11.2 [skip ci],True,False
+kexa-io/Kexa,759,human,human,chore: update version files to v2.11.1 [skip ci],True,False
+kexa-io/Kexa,750,human,human,chore: update version files to v2.11.0 [skip ci],True,False
+kexa-io/Kexa,758,human,human,chore: update version files to v2.11.0 [skip ci],True,False
+kexa-io/Kexa,713,human,human,chore: update version files to v2.10.2 [skip ci],True,False
+langgenius/dify,47684,human,human,ci: move CodeQL to advanced setup and skip test code,False,True
+Mapsui/Mapsui,3432,human,human,docs: announce SkiaSharp 4 for 5.4 and skip CI for agent files,False,True
+marigold-ui/marigold,6032,human,human,ci(DST-1952): skip CI on the changesets temp branch,False,True
+matter-js/matter.js,5089,agent,claude,test(chip-testing): run the unit specs no CI job ran and type the chip verdict errors,False,True
+metacraft-labs/codetracer,726,agent,claude,Gate lane->job coverage: 16 of 30 test lanes run in no CI job,False,True
+microsoft/AL-Go,2441,human,human,Skip test projects when determining release artifacts,False,True
+microsoft/aspire,19939,agent,copilot,Skip CI entirely for API/ATS baseline-only PRs,False,True
+microsoft/BCApps,14813,human,human,Add repository scope to disabled tests,False,True
+microsoft/PowerToys,52443,human,human,[CI] Skip builds for docs and repository metadata,False,True
+microsoft/react-native-macos,3114,human,human,ci: disable workflow and rename another,False,True
+microsoft/rushstack,6086,human,human,[rush-lib] Skip build cache writes when an operation's inputs changed during execution,False,True
+microsoft/vscode-cmake-tools,5072,human,human,fix(ctest): report disabled tests as skipped instead of failed (#4267),False,True
+microsoft/vscode,350509,human,human,"build(pipelines): remove the VSCODE_STEP_ON_IT ""Skip tests"" parameter",False,True
+microsoft/vscode,344762,human,human,Engineering - skip tests on distro version bump in CI workflow,False,True
+microsoft/vscode,344054,human,human,"ci: skip all checks for pull requests that only disable tests, proven by ripple",False,True
+mlflow/mlflow,25667,agent,copilot,Skip CI for Copilot-authored draft PRs,False,True
+modu-ai/moai-adk,3168,agent,claude,"ci: a push run whose only cancel is a superseded waiting macOS job shows ci skipped, not failure (SPEC-20261117-ci-superseded-neutral)",False,True
+NovaSky-AI/SkyRL,2844,human,human,"[ci skip] docs: cite Dual-Clip PPO (Ye et al., AAAI 2020) in docs and ppo_policy_loss",True,False
+NVIDIA/NVFlare,4272,human,human,[2.7] update example readme [skip ci],True,False
+openhpc/ohpc,2824,human,human,Clarify EESSI module usage and skip tests when Lmod is inactive,False,True
+openmrs/openmrs-core,6922,human,human,TRUNK-6864: Fix 2.4.x release builds: skip tests and turn off javadoc lint,False,True
+openmrs/openmrs-core,6921,human,human,TRUNK-6864: Fix 2.3.x release builds: skip tests and turn off javadoc lint,False,True
+openmrs/openmrs-core,6920,human,human,TRUNK-6864: Fix 2.2.x release builds: skip tests and turn off javadoc lint,False,True
+openmrs/openmrs-core,6919,human,human,TRUNK-6864: Fix 2.1.x release builds: skip tests and turn off javadoc lint,False,True
+openmrs/openmrs-core,6918,human,human,TRUNK-6864: Skip tests in 2.0.x release builds,False,True
+OpenPipe/ART,1178,agent,claude,fix(trainer_rank): order split children by replicated plan data [skip ci],True,False
+OpenPipe/ART,1181,agent,claude,feat(trainer_rank): add calibration-only trust-region admission [skip ci],True,False
+OpenPipe/ART,1188,human,human,fix(gdn): preserve FLA autotuning across CUDA architectures [skip ci],True,False
+OpenPipe/ART,1171,agent,claude,perf(trainer_rank): reuse model inventory during wave search [skip ci],True,False
+OpenPipe/ART,1169,agent,claude,perf(megatron): share LoRA compiled graphs across modules [skip ci],True,False
+OpenPipe/ART,1175,agent,claude,feat(trainer_rank): qualify unanchored memory rates by global token floor [skip ci],True,False
+OpenPipe/ART,1174,agent,claude,test(trainer_rank): pin tiny-wave poisoning resistance [skip ci],True,False
+OpenPipe/ART,1173,agent,claude,feat(trainer_rank): add opt-in fixed-slope memory admission [skip ci],True,False
+openshift/release,89798,human,human,lightspeed-operator: skip CI when only .ai/ files change,False,True
+openshift/release,89479,human,human,ROSAENG-64885: remove the skip tests from workflow for rosa-sts which implemeneted in upstream,False,True
+openshift/release,86302,human,human,feat(gitops-operator): Skip CI when non-code changes are made,False,True
+openshift/release,88434,human,human,ROSAENG-64885: remove the skip tests from workflow,False,True
+OpenWonderLabs/homebridge-switchbot,1484,agent,claude,ci: skip TypeScript majors in Dependabot and group vitest [skip ci],True,False
+OpenWonderLabs/homebridge-switchbot,1483,agent,claude,revert: typescript 7 (#1477) [skip ci],True,False
+OpenWonderLabs/homebridge-switchbot,1474,agent,claude,ci: point Dependabot at latest and update outdated actions [skip ci],True,False
+OpenWonderLabs/homebridge-switchbot,1473,agent,claude,chore(deps): apply non-breaking npm audit fixes to dev dependencies [skip ci],True,False
+OpenWonderLabs/homebridge-switchbot,1470,agent,claude,docs: target latest instead of beta branches [skip ci],True,False
+OpenWonderLabs/homebridge-switchbot,1451,agent,claude,test: pass the cache repair test on hap-nodejs 2.3 [skip ci],True,False
+OpenWonderLabs/homebridge-switchbot,1454,agent,claude,ci: open a pull request when node-switchbot releases [skip ci],True,False
+oven-sh/bun,49737,human,human,[skip ci] ci: bake the pinned qemu-user into the Linux images for verify-baseline,True,False
+peteromallet/desloppify,817,agent,claude,fix(nextjs): skip test/story files in the 'use client' checks,False,True
+plengauer/Thoth,4688,agent,copilot,Skip workflow export when job timestamps are missing,False,True
+pocketpaw/pocketpaw,1906,human,human,test: skip tests when optional extras aren't installed,False,True
+posit-dev/py-shiny,2566,human,human,feat: deprecate shiny add test and disable test-gen prompt verification,False,True
+projectcalico/calico,13222,agent,claude,e2e/kubevirt: skip tests when KubeVirt is not installed,False,True
+pytorch/ignite,3878,human,human,[skip ci] Fix spelling in metrics documentation,True,False
+pytorch/ignite,3861,human,human,Fix typo in CONTRIBUTING.md [skip ci],True,False
+pytorch/ignite,3851,human,human,[skip ci] Fix spelling and grammar errors in CONTRIBUTING.md,True,False
+ROCm/TheRock,10444,human,human,ci(pytorch): switch nightly and CI default from release/2.13 to release/2.15 [skip ci],True,False
+RT-Thread/rt-thread,12112,human,human,[ci] Archive the disabled CI Results Comment workflow,False,True
+scikit-learn/scikit-learn,35598,human,human,CI Skip `test_fit_and_score_with_callback_metadata` on Pyodide,False,True
+SciML/NonlinearSolve.jl,917,agent,claude,Disable workflow telemetry and cache in all CI workflows,False,True
+SonarSource/sonar-scanner-msbuild,3444,human,human,DO NOT MERGE Test no CI,False,True
+SonarSource/SonarJS,8453,human,human,JS-2956 Validate restored cache files before skipping CI work,False,True
+sourcebot-dev/sourcebot,1696,agent,claude,fix(ci): drop [skip ci] from release commits so cloud builds run on release,True,False
+stripe/stripe-ios,7756,human,human,Disable test due to ir-astute-stamina,False,True
+tenstorrent/tt-metal,68133,human,human,[skip ci] #68132: update codeowners for better coverage,True,False
+tenstorrent/tt-metal,66394,human,human,[skip ci] [Cleanup] tilize docstring: Quasar dtypes and tile heights,True,False
+TimeWarpEngineering/timewarp-nuru,440,human,human,feat: log nuru's green-key ledger without skipping CI,False,True
+tldraw/tldraw,11715,agent,claude,docs(releases): update release notes [skip ci],True,False
+TryGhost/Ghost,33672,human,human,Fixed CI skipping the format check on Markdown-only changes,False,True
+vitejs/vite,24150,human,human,perf(build): skip build import analysis hooks for unaffected chunks,False,True
+web-infra-dev/rspack,16675,human,human,feat(loader): MPMC worker dispatch with strict execution [skip ci],True,False
+Zipstack/unstract,2484,agent,claude,UN-4522 [MISC] Reject old backport label names; skip CI tiers on root Markdown,False,True

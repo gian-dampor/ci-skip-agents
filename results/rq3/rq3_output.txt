@@ -1,0 +1,39 @@
+Using: data/commits.csv.gz
+
+== Step 1: % of commits where CI failed (all repos) ==
+who             agent  human
+type                        
+doc-only         21.3   24.4
+other            33.1   28.2
+source changed   25.7   28.9
+test-only        27.0   28.1 
+
+== Step 2: same-repo, agent minus human failure rate (repos with >= 10 of each) ==
+          type  repos  median diff (pts) wilcoxon p  % repos agents fail more  % repos humans fail more
+      doc-only    540               -3.1    1.0e-06                      39.4                      58.3
+         other    509               -1.8    2.8e-02                      42.6                      55.0
+source changed   1389               -1.8    3.7e-04                      42.3                      57.1
+     test-only    357               -2.6    4.1e-05                      38.9                      58.8
+
+== Step 3: agents vs humans, is the gap real? (chi-square p-value) ==
+doc-only        p = 6.6e-32  real
+other           p = 3.0e-56  real
+source changed  p = 8.9e-167  real
+test-only       p = 3.3e-03  real
+
+== Step 4: % of commits where CI failed, by number of files changed ==
+who    agent  human
+files              
+1       24.1   26.7
+2-3     24.5   27.4
+4-10    25.7   27.8
+11-50   28.3   29.9
+51+     34.8   33.9
+
+== Step 4b: by lines changed (additions + deletions) ==
+who       agent  human
+lines                 
+0-10       25.9   26.3
+11-100     24.0   26.8
+101-1000   26.8   28.7
+1000+      31.7   32.9
