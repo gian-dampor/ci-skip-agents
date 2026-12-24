@@ -90,6 +90,13 @@ python scripts/rq4_classifier_comparison.py
 1. `clean_data.py` makes the train and test files in `data/rq4/` (takes about 30 seconds).
 2. The other 3 train the models and save their results in `results/rq4_results/`. They can take a while (several minutes each), so let them finish.
 
+### Extra: does repo history help RQ4? (future work, not in the report)
+`rq4_repo_history_experiment.py` uses the same data, split and settings as RQ4, but adds 3 repo history features: the repo's past failure rate, failures in its last 10 builds, and builds since its last failure. These only use builds **before** each commit, so nothing from the future leaks in. Run it after `clean_data.py`:
+```
+python scripts/rq4_repo_history_experiment.py
+```
+It saves `results/rq4_results/repo_history_experiment.csv`. In our run, repo history raised the AUC on first failures from about 0.49 to 0.70 for humans and 0.64 for agents. A check with shuffled labels gave AUC 0.49 to 0.50, as expected.
+
 | Script | RQ | What it does | Results | Who |
 |---|---|---|---|---|
 | `rq1_analysis.py` | RQ1 | How often agents and humans skip CI: skip keywords in PR titles, recorded skipped runs and PRs with no CI. Also skips by change type. | Tables and 4 charts in `results/rq1/` | Henry Lee |
