@@ -1,5 +1,5 @@
 """
-Step 1: take a sample of agent commits from AgentPack (the prof's dataset).
+Step 1: take a sample of agent commits from AgentPack.
 
 AgentPack: https://huggingface.co/datasets/nuprl/AgentPack
 Columns: event_id, agent, repo, sha, description (commit message), patch (diff), date

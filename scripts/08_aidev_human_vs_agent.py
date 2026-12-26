@@ -1,5 +1,5 @@
 """
-Step 08 (prof's Deliverable 3 feedback): compare CI-skip habits of AI agents vs humans,
+Step 08: compare CI-skip habits of AI agents vs humans,
 and look at which TYPES OF TASKS get CI skipped.
 
 Data: AIDev v3 on Hugging Face (hao-li/AIDev, revision "v3"). It has:

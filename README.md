@@ -1,4 +1,4 @@
-# Do AI coding agents skip CI? (COIS-3060H group project)
+# Do AI coding agents skip CI?
 
 **CI** (Continuous Integration) = GitHub automatically runs tests every time someone pushes code.
 Developers can tell GitHub to **skip** that, for example by writing `[skip ci]` in the commit message.
@@ -10,7 +10,7 @@ when they skip it, how often their CI fails, how much it costs, and when skippin
 
 ## Research questions
 
-We use **one dataset for every RQ**: the **CISkip dataset** from Prof. Ghaleb, built from the AIDev v5 repos.
+We use **one dataset for every RQ**: the **CISkip dataset** from Taher Ghaleb, built from the AIDev v5 repos.
 It has the last 90 days of PRs, commits and CI runs for **agents and humans**.
 
 | RQ | Question | Who |
@@ -180,7 +180,7 @@ Official skip keywords (from [GitHub's docs](https://docs.github.com/en/actions/
 
 ## Old approach (on hold): `scripts/old/`
 
-Before the prof's advice, we tried to get **CI run records** from GitHub for agent commits.
+At first, we tried to get **CI run records** from GitHub for agent commits.
 
 What we learned:
 - **GitHub deletes CI run records after 90 days** on public repos (since Oct 1, 2026,

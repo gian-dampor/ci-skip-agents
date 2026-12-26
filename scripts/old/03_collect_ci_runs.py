@@ -2,7 +2,7 @@
 Step 4: download the CI run records, but ONLY for commits in repos where CI can
 actually start on a push (class push-all or push-some from script 02).
 
-WHY filter: the TA's point. A repo that only runs CI on pull requests will never
+WHY filter: a repo that only runs CI on pull requests will never
 have runs for loose AgentPack commits, so asking GitHub is a waste of API calls.
 
 API: GET /repos/{repo}/actions/runs?head_sha={sha}
