@@ -1,6 +1,6 @@
 """RQ3: What makes a CI skip safe?
 Compares CI failure rates by change type, agents vs humans.
-Data: CISkip dataset (commits.csv.gz) from Prof. Ghaleb.
+Data: CISkip dataset (commits.csv.gz) from Taher Ghaleb.
 Works with the original data (commits.csv.gz) or the cleaned data (commits_clean.csv.gz).
 Put it in data/ (see README), then run:
     python scripts/09_rq3_safe_skip.py
@@ -19,7 +19,7 @@ CANDIDATES = [
     # older places we used before
     "data/raw/ciskip/clean/commits_clean.csv.gz",  # cleaned, made by 10_clean_ciskip.py
     "data/raw/ciskip/commits_clean.csv.gz",        # cleaned, put straight in ciskip/
-    "data/raw/ciskip/commits.csv.gz",              # original from Daniel's link
+    "data/raw/ciskip/commits.csv.gz",              # original, before cleaning
 ]
 if len(sys.argv) > 1:
     path = sys.argv[1]

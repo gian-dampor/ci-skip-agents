@@ -3,7 +3,7 @@
 You don't need to run this. The cleaned files are already shared (see README).
 It's here to show how the data was cleaned.
 
-Input  (from Daniel's link): data/original/prs.csv.gz, commits.csv.gz, runs.csv.gz
+Input  (original CISkip files): data/original/prs.csv.gz, commits.csv.gz, runs.csv.gz
 Output: data/  (not uploaded to GitHub, too big)
 
 Run:  python scripts/10_clean_ciskip.py

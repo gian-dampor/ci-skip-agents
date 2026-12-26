@@ -1,7 +1,7 @@
 """
 Step 3: sort every repo by WHEN its CI starts (the `on:` part of each workflow).
 
-This is the TA's idea: AgentPack commits are often on side branches, so CI only
+WHY: AgentPack commits are often on side branches, so CI only
 runs on them if the repo runs CI on pushes to ALL branches.
 
 Each repo gets one class:

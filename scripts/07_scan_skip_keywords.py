@@ -1,7 +1,7 @@
 """
-Step (new, prof's advice Nov 24): search ALL of AgentPack's commit messages for CI-skip keywords.
+Search ALL of AgentPack's commit messages for CI-skip keywords.
 
-WHY: the prof said to stick with AgentPack and look at the commit MESSAGES.
+WHY: we use the commit MESSAGES instead of CI run records.
 GitHub deletes old CI records, but commit messages are kept forever, and AgentPack
 already has them. So this needs no GitHub calls and no CI runs.
 
@@ -28,7 +28,7 @@ Output:
   data/processed/skip_commits.csv    every commit with an official skip keyword
   data/processed/skip_possible.csv   other skip-like wording, to check by hand
 
-Run:  python scripts/07_scan_skip_keywords.py                  (ALL of AgentPack: for the prof / Daniel)
+Run:  python scripts/07_scan_skip_keywords.py                  (ALL of AgentPack)
       python scripts/07_scan_skip_keywords.py --limit 20000     (small run: first 20,000 commits per file)
       python scripts/07_scan_skip_keywords.py --summary         (just print the results so far)
 

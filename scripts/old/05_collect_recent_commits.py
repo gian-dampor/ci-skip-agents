@@ -4,7 +4,7 @@ Step 6: collect RECENT commits (last 85 days) from the repos AgentPack found.
 WHY: GitHub deletes CI records on public repos after 90 days (since Oct 1, 2026).
 AgentPack's own commits are from 2025, so their CI history is gone. But the REPOS
 are still useful: we know agents work there. So we take those repos and grab their
-recent commits, whose CI records still exist. (Approved by the TA, Nov 22.)
+recent commits, whose CI records still exist.
 
 We only use repos where CI can start on a push (push-all / push-some from script 02).
 GitHub's commit list gives the repo's MAIN branch, which is what push-some repos test.
